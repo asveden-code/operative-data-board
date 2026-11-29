@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T10:20Z",
+ "generated_at": "2026-11-29T20:15Z",
  "window_days": {
   "press": 14,
   "think_tanks": 60
@@ -218,6 +218,19 @@
     "link": "https://www.bbc.co.uk/news/articles/c6jreyqgw4e9o#:~:text=The%20new%20youth%20experience%20scheme%20will%20allow,people%20by%20no%20later%20than%20January%202030."
    },
    {
+    "source": "Bruegel",
+    "title": "Moving closer: the EU-UK economic and security relationship",
+    "url": "https://www.bruegel.org/first-glance/moving-closer-eu-uk-economic-and-security-relationship",
+    "date": "2026-11-24",
+    "quote": "The youth mobility plan will apply to up to 100,000 18 to 31 year-olds annually. They will be able to spend up to three years working, studying, volunteering or travelling across the 28 countries, with reciprocal rights (except for in Denmark).",
+    "tag": null,
+    "verified": "page text",
+    "pieces": [
+     "The youth mobility plan will apply to up to 100,000 18 to 31 year-olds annually. They will be able to spend up to three years working, studying, volunteering or travelling across the 28 countries, with reciprocal rights (except for in Denmark)."
+    ],
+    "link": "https://www.bruegel.org/first-glance/moving-closer-eu-uk-economic-and-security-relationship#:~:text=The%20youth%20mobility%20plan%20will%20apply%20to,with%20reciprocal%20rights%20%28except%20for%20in%20Denmark%29."
+   },
+   {
     "source": "Institute for Government",
     "title": "Andy Burnham’s EU ‘reset’ deal highlights the problems of incrementalism",
     "url": "https://www.instituteforgovernment.org.uk/comment/andy-burnhams-eu-reset-deal",
@@ -429,6 +442,22 @@
   "cpi": [
    {
     "source": "BBC Business",
+    "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
+    "url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo",
+    "date": "2026-11-29",
+    "quote": "The head of the International Energy Agency has warned \"even higher\" energy prices could be on the way if there is a \"harsh winter\" in Europe. […] Speaking to the BBC's Sunday with Laura Kuenssberg, Fatih Birol said it was \"impossible\" to imagine the energy system returning to how it was before the Iran war. […] Energy bills are set to soar by 26% for millions of UK households in January 2027 after a surge in gas prices since the war began in February this year pushed up the cap for domestic customers. […] However, Birol warned wholesale prices could go even higher if the conflict, which he called \"the largest energy security threat in history\", is not resolved.",
+    "tag": "Even higher prices",
+    "verified": "page text",
+    "pieces": [
+     "The head of the International Energy Agency has warned \"even higher\" energy prices could be on the way if there is a \"harsh winter\" in Europe.",
+     "Speaking to the BBC's Sunday with Laura Kuenssberg, Fatih Birol said it was \"impossible\" to imagine the energy system returning to how it was before the Iran war.",
+     "Energy bills are set to soar by 26% for millions of UK households in January 2027 after a surge in gas prices since the war began in February this year pushed up the cap for domestic customers.",
+     "However, Birol warned wholesale prices could go even higher if the conflict, which he called \"the largest energy security threat in history\", is not resolved."
+    ],
+    "link": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo#:~:text=The%20head%20of%20the%20International%20Energy%20Agency,security%20threat%20in%20history%22%2C%20is%20not%20resolved."
+   },
+   {
+    "source": "BBC Business",
     "title": "Energy bills to rise by 26% from January after gas prices surge",
     "url": "https://www.bbc.co.uk/news/articles/cm20qnq33e90o",
     "date": "2026-11-25",
@@ -612,6 +641,18 @@
   ],
   "brent": [
    {
+    "source": "CNBC Economy",
+    "title": "The Iran war could shatter rising expectations of surplus oil supply in coming months",
+    "url": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html",
+    "date": "2026-11-28",
+    "quote": "The Iran war could shatter rising expectations of surplus oil supply in coming months. Oil prices have sold off in November as investors see a recovery in Middle East exports leading to surpluses for the first time since the war began.",
+    "tag": "Surplus priced in",
+    "verified": "publisher feed",
+    "headline": "The Iran war could shatter rising expectations of surplus oil supply in coming months",
+    "standfirst": "Oil prices have sold off in November as investors see a recovery in Middle East exports leading to surpluses for the first time since the war began.",
+    "link": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html#:~:text=The%20Iran%20war%20could%20shatter%20rising%20expectations%20of%20surplus%20oil%20supply%20in%20coming%20months"
+   },
+   {
     "source": "Oxford Economics",
     "title": "GCC recovery tracker shows worsening conditions",
     "url": "https://www.oxfordeconomics.com/resource/gcc-recovery-tracker-shows-worsening-conditions/",
@@ -674,19 +715,36 @@
     "link": "https://www.cnbc.com/2026/11/18/iea-strait-hormuz-energy-risk.html#:~:text=IEA%20chief%20sees%20no%20%27credible%20pathway%27%20back%20to%20pre%2Dwar%20normality%20in%20the%20Strait%20of%20Hormuz"
    },
    {
-    "source": "CNBC Economy",
-    "title": "Iran escalates threats as third U.S. carrier arrives in Middle East, tanker struck in Hormuz",
-    "url": "https://www.cnbc.com/2026/11/17/iran-war-trump-hormuz-oil-.html",
-    "date": "2026-11-17",
-    "quote": "Iran escalates threats as third U.S. carrier arrives in Middle East, tanker struck in Hormuz. Iran has ratcheted up threats against U.S. forces as a third American aircraft carrier arrived in the Gulf, stoking fears of a resumption of military tensions.",
-    "tag": "Hormuz tanker struck",
-    "verified": "publisher feed",
-    "headline": "Iran escalates threats as third U.S. carrier arrives in Middle East, tanker struck in Hormuz",
-    "standfirst": "Iran has ratcheted up threats against U.S. forces as a third American aircraft carrier arrived in the Gulf, stoking fears of a resumption of military tensions.",
-    "link": "https://www.cnbc.com/2026/11/17/iran-war-trump-hormuz-oil-.html#:~:text=Iran%20escalates%20threats%20as%20third%20U.S.%20carrier%20arrives%20in%20Middle%20East%2C%20tanker%20struck%20in%20Hormuz"
+    "source": "Bruegel",
+    "title": "A constrained Trump is good news for the world economy",
+    "url": "https://www.bruegel.org/first-glance/constrained-trump-good-news-world-economy",
+    "date": "2026-11-05",
+    "quote": "In particular, China and Russia could find their dealings with President Trump much more constrained. The main impact will be on energy prices. Pump prices in the US in the context of the war in Iran had a major influence on midterm voters. A Democrat-majority Congress cannot end a war on its own, but from January it will control new funding, oversight hearings and the legislative calendar, potentially constraining further escalation over Iran. A negotiated exit from the conflict has become more likely. Energy importers, including Europe, will benefit from a reduced oil risk premium.",
+    "tag": null,
+    "verified": "page text",
+    "pieces": [
+     "In particular, China and Russia could find their dealings with President Trump much more constrained. The main impact will be on energy prices. Pump prices in the US in the context of the war in Iran had a major influence on midterm voters. A Democrat-majority Congress cannot end a war on its own, but from January it will control new funding, oversight hearings and the legislative calendar, potentially constraining further escalation over Iran. A negotiated exit from the conflict has become more likely. Energy importers, including Europe, will benefit from a reduced oil risk premium."
+    ],
+    "link": "https://www.bruegel.org/first-glance/constrained-trump-good-news-world-economy#:~:text=In%20particular%2C%20China%20and%20Russia%20could%20find,benefit%20from%20a%20reduced%20oil%20risk%20premium."
    }
   ],
   "gas": [
+   {
+    "source": "BBC Business",
+    "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
+    "url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo",
+    "date": "2026-11-29",
+    "quote": "The head of the International Energy Agency has warned \"even higher\" energy prices could be on the way if there is a \"harsh winter\" in Europe. […] Speaking to the BBC's Sunday with Laura Kuenssberg, Fatih Birol said it was \"impossible\" to imagine the energy system returning to how it was before the Iran war. […] Energy bills are set to soar by 26% for millions of UK households in January 2027 after a surge in gas prices since the war began in February this year pushed up the cap for domestic customers. […] However, Birol warned wholesale prices could go even higher if the conflict, which he called \"the largest energy security threat in history\", is not resolved.",
+    "tag": "Even higher prices",
+    "verified": "page text",
+    "pieces": [
+     "The head of the International Energy Agency has warned \"even higher\" energy prices could be on the way if there is a \"harsh winter\" in Europe.",
+     "Speaking to the BBC's Sunday with Laura Kuenssberg, Fatih Birol said it was \"impossible\" to imagine the energy system returning to how it was before the Iran war.",
+     "Energy bills are set to soar by 26% for millions of UK households in January 2027 after a surge in gas prices since the war began in February this year pushed up the cap for domestic customers.",
+     "However, Birol warned wholesale prices could go even higher if the conflict, which he called \"the largest energy security threat in history\", is not resolved."
+    ],
+    "link": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo#:~:text=The%20head%20of%20the%20International%20Energy%20Agency,security%20threat%20in%20history%22%2C%20is%20not%20resolved."
+   },
    {
     "source": "BBC Business",
     "title": "Energy bills to rise by 26% from January after gas prices surge",
@@ -767,22 +825,21 @@
      "One of the Chancellor’s big choices was to use some of his insurance policy (letting the current budget that he has promised to balance fall from £24bn to £15bn). If things turn out better than expected this will prove a wise move. So far, however, it looks like the Chancellor’s chips are down. The OBR took economic data up to mid-August into account in its forecast. By Budget day, gas prices were far above the OBR’s central forecast and looked dangerously close to its “severe” shock scenario, while oil had climbed two-thirds of the way there. On energy prices, the OBR’s downside scenario is starting to look like the central case (though at our event this week Haskel explained that how long high prices are sustained for will be crucial). In that scenario, inflation tops 5 per cent next year. But the Government does get a sliver of good news. Although the severe scenario does show higher borrowing overall, that’s entirely down to a one percentage point rise in gilt yields that has not yet materialised. So while households are facing something like the severe scenario, the Treasury (for now at least) is not."
     ],
     "link": "https://www.resolutionfoundation.org/comment/budget-2026-special/#:~:text=One%20of%20the%20Chancellor%E2%80%99s%20big%20choices%20was,Treasury%20%28for%20now%20at%20least%29%20is%20not."
-   },
-   {
-    "source": "NIESR",
-    "title": "The Return of the Energy Shock",
-    "url": "https://niesr.ac.uk/blog/return-energy-shock",
-    "date": "2026-10-20",
-    "quote": "We must state two things about this path clearly. The first is that the peak has moved up by almost a full percentage point since July, from 4.5 per cent to 5.4 per cent, while its timing has stayed put in the first quarter of 2027. That revision is almost entirely the energy channel doing what it is designed to do: the price of Brent crude oil is 50 per cent higher than when the July models were trained, UK wholesale gas prices have risen 78 per cent since the Bank’s July Report, and the Ofgem energy price cap has gone from £1,477 in Q2 to £1,663 in Q3 and £1,723 for October–December, with Cornwall Insight now forecasting £1,999, a 16 per cent rise, for January 2027. The second is that part of the January step is arithmetic rather than economics. The CPI fell by 0.5 per cent month-on-month in January 2026; so, roughly half a point of the first quarter peak is that base effect. It is real, in the sense that the headline rate will print it, but it does not imply a fresh burst of price pressure in that month.",
-    "pieces": [
-     "We must state two things about this path clearly. The first is that the peak has moved up by almost a full percentage point since July, from 4.5 per cent to 5.4 per cent, while its timing has stayed put in the first quarter of 2027. That revision is almost entirely the energy channel doing what it is designed to do: the price of Brent crude oil is 50 per cent higher than when the July models were trained, UK wholesale gas prices have risen 78 per cent since the Bank’s July Report, and the Ofgem energy price cap has gone from £1,477 in Q2 to £1,663 in Q3 and £1,723 for October–December, with Cornwall Insight now forecasting £1,999, a 16 per cent rise, for January 2027. The second is that part of the January step is arithmetic rather than economics. The CPI fell by 0.5 per cent month-on-month in January 2026; so, roughly half a point of the first quarter peak is that base effect. It is real, in the sense that the headline rate will print it, but it does not imply a fresh burst of price pressure in that month."
-    ],
-    "tag": "Supply shock",
-    "verified": "page text",
-    "link": "https://niesr.ac.uk/blog/return-energy-shock#:~:text=We%20must%20state%20two%20things%20about%20this,burst%20of%20price%20pressure%20in%20that%20month."
    }
   ],
   "gulf": [
+   {
+    "source": "CNBC Economy",
+    "title": "Saudi-led coalition strikes Houthi targets as the Iran-backed group vows to hit key ports",
+    "url": "https://www.cnbc.com/2026/11/29/saudi-houthi-ras-isa-jeddah-hormuz-tanker.html",
+    "date": "2026-11-29",
+    "quote": "Saudi-led coalition strikes Houthi targets as the Iran-backed group vows to hit key ports. The latest attacks and hostile rhetoric signaled that the war initiated by the U.S. and Israel in February continues to smolder across the Middle East.",
+    "tag": "Escalation",
+    "verified": "publisher feed",
+    "headline": "Saudi-led coalition strikes Houthi targets as the Iran-backed group vows to hit key ports",
+    "standfirst": "The latest attacks and hostile rhetoric signaled that the war initiated by the U.S. and Israel in February continues to smolder across the Middle East.",
+    "link": "https://www.cnbc.com/2026/11/29/saudi-houthi-ras-isa-jeddah-hormuz-tanker.html#:~:text=Saudi%2Dled%20coalition%20strikes%20Houthi%20targets%20as%20the%20Iran%2Dbacked%20group%20vows%20to%20hit%20key%20ports"
+   },
    {
     "source": "CNBC Economy",
     "title": "Saudi Arabia shifts Vision 2030 spending amid economic and security pressure",
@@ -856,18 +913,6 @@
     "headline": "The Gulf survived a short, hot war. A long, cold one will be harder",
     "standfirst": "Conflict could continue until 2029",
     "link": "https://www.economist.com/middle-east-and-africa/2026/11/24/the-gulf-survived-a-short-hot-war-a-long-cold-one-will-be-harder#:~:text=The%20Gulf%20survived%20a%20short%2C%20hot%20war.%20A%20long%2C%20cold%20one%20will%20be%20harder"
-   },
-   {
-    "source": "CNBC Economy",
-    "title": "Iran says three tankers hit mines in Hormuz despite U.S. escort, as Treasury widens sanctions",
-    "url": "https://www.cnbc.com/2026/11/24/iran-trump-hormuz-crude-.html",
-    "date": "2026-11-24",
-    "quote": "Iran says three tankers hit mines in Hormuz despite U.S. escort, as Treasury widens sanctions. Iran said three oil tankers caught fire after hitting naval mines in the Strait of Hormuz, as the U.S. escalates sanctions aimed at cutting off Tehran's financial lifelines.",
-    "tag": "Escalation",
-    "verified": "publisher feed",
-    "headline": "Iran says three tankers hit mines in Hormuz despite U.S. escort, as Treasury widens sanctions",
-    "standfirst": "Iran said three oil tankers caught fire after hitting naval mines in the Strait of Hormuz, as the U.S. escalates sanctions aimed at cutting off Tehran's financial lifelines.",
-    "link": "https://www.cnbc.com/2026/11/24/iran-trump-hormuz-crude-.html#:~:text=Iran%20says%20three%20tankers%20hit%20mines%20in%20Hormuz%20despite%20U.S.%20escort%2C%20as%20Treasury%20widens%20sanctions"
    }
   ],
   "ecb": [
@@ -1028,6 +1073,19 @@
      "Recent declines in oil prices bode well for our forecast for headline inflation to peak in Q4, and the pass-through from higher energy prices to core inflation will ease over 2027. Muted equity markets, lower demand for homebuying, and modest wage growth should keep services inflation benign."
     ],
     "link": "https://www.oxfordeconomics.com/resource/us-pce-nowcast-broadening-pressures-lock-in-december-rate-hike/#:~:text=Our%20nowcast%20is%20for%20headline%20PCE%20inflation,wage%20growth%20should%20keep%20services%20inflation%20benign."
+   },
+   {
+    "source": "Bruegel",
+    "title": "A constrained Trump is good news for the world economy",
+    "url": "https://www.bruegel.org/first-glance/constrained-trump-good-news-world-economy",
+    "date": "2026-11-05",
+    "quote": "The third impact of the midterm results is the least visible but probably the most important. Kevin Warsh was confirmed as Federal Reserve chair in May without Democrat support as Democrats remained wary of a White House that has made no secret of wanting lower rates. With the Senate now in Democrat hands, it will be more difficult for Trump to fill the Fed board with loyalists, or to remove sitting governors. That should help anchor US inflation expectations and the term premium on Treasuries. The dollar remains the backbone of global finance and a credible Fed is therefore a global public good, not a domestic US matter.",
+    "tag": null,
+    "verified": "page text",
+    "pieces": [
+     "The third impact of the midterm results is the least visible but probably the most important. Kevin Warsh was confirmed as Federal Reserve chair in May without Democrat support as Democrats remained wary of a White House that has made no secret of wanting lower rates. With the Senate now in Democrat hands, it will be more difficult for Trump to fill the Fed board with loyalists, or to remove sitting governors. That should help anchor US inflation expectations and the term premium on Treasuries. The dollar remains the backbone of global finance and a credible Fed is therefore a global public good, not a domestic US matter."
+    ],
+    "link": "https://www.bruegel.org/first-glance/constrained-trump-good-news-world-economy#:~:text=The%20third%20impact%20of%20the%20midterm%20results,public%20good%2C%20not%20a%20domestic%20US%20matter."
    }
   ],
   "ust": [
@@ -1083,6 +1141,19 @@
     "headline": "Bond yields are rising everywhere—except China",
     "standfirst": "The Chinese central bank has cut interest rates despite itself",
     "link": "https://www.economist.com/finance-and-economics/2026/11/19/bond-yields-are-rising-everywhere-except-china#:~:text=Bond%20yields%20are%20rising%20everywhere%E2%80%94except%20China"
+   },
+   {
+    "source": "Bruegel",
+    "title": "A constrained Trump is good news for the world economy",
+    "url": "https://www.bruegel.org/first-glance/constrained-trump-good-news-world-economy",
+    "date": "2026-11-05",
+    "quote": "The third impact of the midterm results is the least visible but probably the most important. Kevin Warsh was confirmed as Federal Reserve chair in May without Democrat support as Democrats remained wary of a White House that has made no secret of wanting lower rates. With the Senate now in Democrat hands, it will be more difficult for Trump to fill the Fed board with loyalists, or to remove sitting governors. That should help anchor US inflation expectations and the term premium on Treasuries. The dollar remains the backbone of global finance and a credible Fed is therefore a global public good, not a domestic US matter.",
+    "tag": null,
+    "verified": "page text",
+    "pieces": [
+     "The third impact of the midterm results is the least visible but probably the most important. Kevin Warsh was confirmed as Federal Reserve chair in May without Democrat support as Democrats remained wary of a White House that has made no secret of wanting lower rates. With the Senate now in Democrat hands, it will be more difficult for Trump to fill the Fed board with loyalists, or to remove sitting governors. That should help anchor US inflation expectations and the term premium on Treasuries. The dollar remains the backbone of global finance and a credible Fed is therefore a global public good, not a domestic US matter."
+    ],
+    "link": "https://www.bruegel.org/first-glance/constrained-trump-good-news-world-economy#:~:text=The%20third%20impact%20of%20the%20midterm%20results,public%20good%2C%20not%20a%20domestic%20US%20matter."
    },
    {
     "source": "Tax Foundation",
@@ -1430,6 +1501,20 @@
     "link": "https://www.bbc.co.uk/news/articles/c6r7g4e3yep1o#:~:text=The%20Chinese%20rate%20of%2020%25%20is%20the,two%20years%20ago%2C%20and%2019%25%20in%202018."
    },
    {
+    "source": "Bruegel",
+    "title": "Moving closer: the EU-UK economic and security relationship",
+    "url": "https://www.bruegel.org/first-glance/moving-closer-eu-uk-economic-and-security-relationship",
+    "date": "2026-11-24",
+    "quote": "The second European Union-United Kingdom summit on 20 November 2026 was notable for the clarity it created. Negotiations were completed on a veterinary agreement, which will mean an easing of border checks on animals, plants and food, and on linking emissions trading schemes. A youth mobility scheme was also agreed. The broader political context has also turned more positive, with British Prime Minister Andy Burnham extolling the value of closer UK-EU ties and even raising the possibility of reversing Brexit. […] The agreements at the summit determine the workplan for 2027: implement the agreements, while also reaching a deal on university fees and electricity trade, and finding a solution to include the UK in ‘Made in EU’ requirements that will be a condition of public contracts and support. An EU/UK Common Sanitary and Phytosanitary Area will eliminate certificates and checks on most agriculture and fisheries trade. The emission trading link will provide for the mutual recognition of emission allowances and eliminate border carbon measures on EU-UK trade.",
+    "tag": "Deal agreed",
+    "verified": "page text",
+    "pieces": [
+     "The second European Union-United Kingdom summit on 20 November 2026 was notable for the clarity it created. Negotiations were completed on a veterinary agreement, which will mean an easing of border checks on animals, plants and food, and on linking emissions trading schemes. A youth mobility scheme was also agreed. The broader political context has also turned more positive, with British Prime Minister Andy Burnham extolling the value of closer UK-EU ties and even raising the possibility of reversing Brexit.",
+     "The agreements at the summit determine the workplan for 2027: implement the agreements, while also reaching a deal on university fees and electricity trade, and finding a solution to include the UK in ‘Made in EU’ requirements that will be a condition of public contracts and support. An EU/UK Common Sanitary and Phytosanitary Area will eliminate certificates and checks on most agriculture and fisheries trade. The emission trading link will provide for the mutual recognition of emission allowances and eliminate border carbon measures on EU-UK trade."
+    ],
+    "link": "https://www.bruegel.org/first-glance/moving-closer-eu-uk-economic-and-security-relationship#:~:text=The%20second%20European%20Union%2DUnited%20Kingdom%20summit%20on,eliminate%20border%20carbon%20measures%20on%20EU%2DUK%20trade."
+   },
+   {
     "source": "BBC Business",
     "title": "Faisal Islam: This cost-cutting UK-EU deal doesn't mean lower prices will follow",
     "url": "https://www.bbc.co.uk/news/articles/cm1wr029evnqo",
@@ -1442,19 +1527,6 @@
      "Some, though not all of the 24% hit since 2019 to the real value of agrifood exports, could be regained by a bonfire of this red tape."
     ],
     "link": "https://www.bbc.co.uk/news/articles/cm1wr029evnqo#:~:text=No%20longer%20will%20hundreds%20of%20pages%20of,by%20a%20bonfire%20of%20this%20red%20tape."
-   },
-   {
-    "source": "Institute for Government",
-    "title": "Andy Burnham’s EU ‘reset’ deal highlights the problems of incrementalism",
-    "url": "https://www.instituteforgovernment.org.uk/comment/andy-burnhams-eu-reset-deal",
-    "date": "2026-11-20",
-    "quote": "Since then, negotiations have focussed on easing life for most agri-food exporters, through an agreement to “dynamically align” UK sanitary and phytosanitary laws with the EU, removing the need for checks at the EU border which have seen UK exports decline very substantially since Brexit. The UK will also link its emissions trading scheme (ETS) with the EU’s, allowing UK exporters to avoid the bureaucracy and costs of the EU’s Carbon Border. And there will be a new Youth Experience Scheme (YES) which will allow up to 100,000 young EU citizens (aged 18-31) to work or study in the UK every year for a maximum of three years – with the same number of young Brits able to move to individual EU countries. The prime minister explicitly lauded this scheme as bringing hope to a generation that policy-makers had neglected (and who, by implication, were victims of a Brexit vote they could not participate in).",
-    "tag": "Deal agreed",
-    "verified": "page text",
-    "pieces": [
-     "Since then, negotiations have focussed on easing life for most agri-food exporters, through an agreement to “dynamically align” UK sanitary and phytosanitary laws with the EU, removing the need for checks at the EU border which have seen UK exports decline very substantially since Brexit. The UK will also link its emissions trading scheme (ETS) with the EU’s, allowing UK exporters to avoid the bureaucracy and costs of the EU’s Carbon Border. And there will be a new Youth Experience Scheme (YES) which will allow up to 100,000 young EU citizens (aged 18-31) to work or study in the UK every year for a maximum of three years – with the same number of young Brits able to move to individual EU countries. The prime minister explicitly lauded this scheme as bringing hope to a generation that policy-makers had neglected (and who, by implication, were victims of a Brexit vote they could not participate in)."
-    ],
-    "link": "https://www.instituteforgovernment.org.uk/comment/andy-burnhams-eu-reset-deal#:~:text=Since%20then%2C%20negotiations%20have%20focussed%20on%20easing,Brexit%20vote%20they%20could%20not%20participate%20in%29."
    },
    {
     "source": "Tax Foundation",
