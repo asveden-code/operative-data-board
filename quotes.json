@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T20:15Z",
+ "generated_at": "2026-11-30T10:27Z",
  "window_days": {
   "press": 14,
   "think_tanks": 60
@@ -442,6 +442,21 @@
   "cpi": [
    {
     "source": "BBC Business",
+    "title": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
+    "url": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o",
+    "date": "2026-11-30",
+    "quote": "Although forecasts suggest the price cap for variable tariffs will stay at a similar level in April, it is extremely difficult to tell what will happen to prices after that. The majority of gas is used in the colder months so January's price rise will have a significant impact on variable bills. […] Ofgem's energy price cap, adjusted four times a year, aims to protect customers by limiting how much household energy prices can rise in one go. […] Wholesale gas prices, paid by suppliers, were up 33% in the last three months, the period used to set the January to March cap. They have more than doubled since late 2025.",
+    "tag": "April cap similar",
+    "verified": "page text",
+    "pieces": [
+     "Although forecasts suggest the price cap for variable tariffs will stay at a similar level in April, it is extremely difficult to tell what will happen to prices after that. The majority of gas is used in the colder months so January's price rise will have a significant impact on variable bills.",
+     "Ofgem's energy price cap, adjusted four times a year, aims to protect customers by limiting how much household energy prices can rise in one go.",
+     "Wholesale gas prices, paid by suppliers, were up 33% in the last three months, the period used to set the January to March cap. They have more than doubled since late 2025."
+    ],
+    "link": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o#:~:text=Although%20forecasts%20suggest%20the%20price%20cap%20for,have%20more%20than%20doubled%20since%20late%202025."
+   },
+   {
+    "source": "BBC Business",
     "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
     "url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo",
     "date": "2026-11-29",
@@ -525,19 +540,6 @@
      "Start with the central projection. It is conditioned on the path for Bank Rate implied by market prices, which rises to 4.9 per cent by the end of 2027 and is still 4.7 per cent at the end of 2029. On that path, CPI inflation peaks at around 5 per cent next summer, returns rapidly to the 2 per cent target in the second half of 2028 and ends the forecast at 1.8 per cent, with output about 1 per cent below potential throughout (Figure 1)."
     ],
     "link": "https://niesr.ac.uk/blog/how-worried-mpc-about-risk-sticky-inflation#:~:text=Start%20with%20the%20central%20projection.%20It%20is,per%20cent%20below%20potential%20throughout%20%28Figure%201%29."
-   },
-   {
-    "source": "NIESR",
-    "title": "The Return of the Energy Shock",
-    "url": "https://niesr.ac.uk/blog/return-energy-shock",
-    "date": "2026-10-20",
-    "quote": "We must state two things about this path clearly. The first is that the peak has moved up by almost a full percentage point since July, from 4.5 per cent to 5.4 per cent, while its timing has stayed put in the first quarter of 2027. That revision is almost entirely the energy channel doing what it is designed to do: the price of Brent crude oil is 50 per cent higher than when the July models were trained, UK wholesale gas prices have risen 78 per cent since the Bank’s July Report, and the Ofgem energy price cap has gone from £1,477 in Q2 to £1,663 in Q3 and £1,723 for October–December, with Cornwall Insight now forecasting £1,999, a 16 per cent rise, for January 2027. The second is that part of the January step is arithmetic rather than economics. The CPI fell by 0.5 per cent month-on-month in January 2026; so, roughly half a point of the first quarter peak is that base effect. It is real, in the sense that the headline rate will print it, but it does not imply a fresh burst of price pressure in that month.",
-    "pieces": [
-     "We must state two things about this path clearly. The first is that the peak has moved up by almost a full percentage point since July, from 4.5 per cent to 5.4 per cent, while its timing has stayed put in the first quarter of 2027. That revision is almost entirely the energy channel doing what it is designed to do: the price of Brent crude oil is 50 per cent higher than when the July models were trained, UK wholesale gas prices have risen 78 per cent since the Bank’s July Report, and the Ofgem energy price cap has gone from £1,477 in Q2 to £1,663 in Q3 and £1,723 for October–December, with Cornwall Insight now forecasting £1,999, a 16 per cent rise, for January 2027. The second is that part of the January step is arithmetic rather than economics. The CPI fell by 0.5 per cent month-on-month in January 2026; so, roughly half a point of the first quarter peak is that base effect. It is real, in the sense that the headline rate will print it, but it does not imply a fresh burst of price pressure in that month."
-    ],
-    "tag": "Supply shock",
-    "verified": "page text",
-    "link": "https://niesr.ac.uk/blog/return-energy-shock#:~:text=We%20must%20state%20two%20things%20about%20this,burst%20of%20price%20pressure%20in%20that%20month."
    }
   ],
   "gilt": [
@@ -642,15 +644,39 @@
   "brent": [
    {
     "source": "CNBC Economy",
-    "title": "The Iran war could shatter rising expectations of surplus oil supply in coming months",
+    "title": "Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting",
+    "url": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html",
+    "date": "2026-11-30",
+    "quote": "Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting. Brent and WTI edged higher Monday but were on track to fall about 20% in November, ending a four-month run of monthly gains.",
+    "tag": "Down 20% in November",
+    "verified": "publisher feed",
+    "headline": "Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting",
+    "standfirst": "Brent and WTI edged higher Monday but were on track to fall about 20% in November, ending a four-month run of monthly gains.",
+    "link": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html#:~:text=Oil%20prices%20set%20for%20first%20monthly%20decline%20since%20June%20as%20rifts%20emerge%20at%20OPEC%2B%20meeting"
+   },
+   {
+    "source": "CNBC Economy",
+    "title": "Third tanker hits naval mine in Strait of Hormuz, IRGC claims",
+    "url": "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html",
+    "date": "2026-11-30",
+    "quote": "Third tanker hits naval mine in Strait of Hormuz, IRGC claims. Iran's Revolutionary Guard said a third tanker struck a naval mine in the Strait of Hormuz, as shipping traffic remained below prewar levels.",
+    "tag": "Tanker mined",
+    "verified": "publisher feed",
+    "headline": "Third tanker hits naval mine in Strait of Hormuz, IRGC claims",
+    "standfirst": "Iran's Revolutionary Guard said a third tanker struck a naval mine in the Strait of Hormuz, as shipping traffic remained below prewar levels.",
+    "link": "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html#:~:text=Third%20tanker%20hits%20naval%20mine%20in%20Strait%20of%20Hormuz%2C%20IRGC%20claims"
+   },
+   {
+    "source": "CNBC Economy",
+    "title": "Iran war could shatter rising expectations of surplus oil supply in coming months",
     "url": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html",
     "date": "2026-11-28",
-    "quote": "The Iran war could shatter rising expectations of surplus oil supply in coming months. Oil prices have sold off in November as investors see a recovery in Middle East exports leading to surpluses for the first time since the war began.",
+    "quote": "Iran war could shatter rising expectations of surplus oil supply in coming months. Oil prices have sold off in November as investors see a recovery in Middle East exports leading to surpluses for the first time since the war began.",
     "tag": "Surplus priced in",
     "verified": "publisher feed",
-    "headline": "The Iran war could shatter rising expectations of surplus oil supply in coming months",
+    "headline": "Iran war could shatter rising expectations of surplus oil supply in coming months",
     "standfirst": "Oil prices have sold off in November as investors see a recovery in Middle East exports leading to surpluses for the first time since the war began.",
-    "link": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html#:~:text=The%20Iran%20war%20could%20shatter%20rising%20expectations%20of%20surplus%20oil%20supply%20in%20coming%20months"
+    "link": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html#:~:text=Iran%20war%20could%20shatter%20rising%20expectations%20of%20surplus%20oil%20supply%20in%20coming%20months"
    },
    {
     "source": "Oxford Economics",
@@ -680,18 +706,6 @@
    },
    {
     "source": "CNBC Economy",
-    "title": "Iran says three tankers hit mines in Hormuz despite U.S. escort, as Treasury widens sanctions",
-    "url": "https://www.cnbc.com/2026/11/24/iran-trump-hormuz-crude-.html",
-    "date": "2026-11-24",
-    "quote": "Iran says three tankers hit mines in Hormuz despite U.S. escort, as Treasury widens sanctions. Iran said three oil tankers caught fire after hitting naval mines in the Strait of Hormuz, as the U.S. escalates sanctions aimed at cutting off Tehran's financial lifelines.",
-    "tag": "Tankers mined",
-    "verified": "publisher feed",
-    "headline": "Iran says three tankers hit mines in Hormuz despite U.S. escort, as Treasury widens sanctions",
-    "standfirst": "Iran said three oil tankers caught fire after hitting naval mines in the Strait of Hormuz, as the U.S. escalates sanctions aimed at cutting off Tehran's financial lifelines.",
-    "link": "https://www.cnbc.com/2026/11/24/iran-trump-hormuz-crude-.html#:~:text=Iran%20says%20three%20tankers%20hit%20mines%20in%20Hormuz%20despite%20U.S.%20escort%2C%20as%20Treasury%20widens%20sanctions"
-   },
-   {
-    "source": "CNBC Economy",
     "title": "Yemen's Houthis claim attacks on Saudi oil refinery as Trump warns of new strikes next year",
     "url": "https://www.cnbc.com/2026/11/23/trump-iran-war-hormuz-saudi-.html",
     "date": "2026-11-23",
@@ -713,22 +727,24 @@
     "headline": "IEA chief sees no 'credible pathway' back to pre-war normality in the Strait of Hormuz",
     "standfirst": "The Iran war has 'crushed' confidence in the Strait of Hormuz as a reliable energy and goods corridor, the IEA's chief warned.",
     "link": "https://www.cnbc.com/2026/11/18/iea-strait-hormuz-energy-risk.html#:~:text=IEA%20chief%20sees%20no%20%27credible%20pathway%27%20back%20to%20pre%2Dwar%20normality%20in%20the%20Strait%20of%20Hormuz"
-   },
-   {
-    "source": "Bruegel",
-    "title": "A constrained Trump is good news for the world economy",
-    "url": "https://www.bruegel.org/first-glance/constrained-trump-good-news-world-economy",
-    "date": "2026-11-05",
-    "quote": "In particular, China and Russia could find their dealings with President Trump much more constrained. The main impact will be on energy prices. Pump prices in the US in the context of the war in Iran had a major influence on midterm voters. A Democrat-majority Congress cannot end a war on its own, but from January it will control new funding, oversight hearings and the legislative calendar, potentially constraining further escalation over Iran. A negotiated exit from the conflict has become more likely. Energy importers, including Europe, will benefit from a reduced oil risk premium.",
-    "tag": null,
-    "verified": "page text",
-    "pieces": [
-     "In particular, China and Russia could find their dealings with President Trump much more constrained. The main impact will be on energy prices. Pump prices in the US in the context of the war in Iran had a major influence on midterm voters. A Democrat-majority Congress cannot end a war on its own, but from January it will control new funding, oversight hearings and the legislative calendar, potentially constraining further escalation over Iran. A negotiated exit from the conflict has become more likely. Energy importers, including Europe, will benefit from a reduced oil risk premium."
-    ],
-    "link": "https://www.bruegel.org/first-glance/constrained-trump-good-news-world-economy#:~:text=In%20particular%2C%20China%20and%20Russia%20could%20find,benefit%20from%20a%20reduced%20oil%20risk%20premium."
    }
   ],
   "gas": [
+   {
+    "source": "BBC Business",
+    "title": "Warm hub expecting more users after energy bill rise",
+    "url": "https://www.bbc.co.uk/news/articles/cqp86z46l0gro",
+    "date": "2026-11-30",
+    "quote": "The cap is set by Ofgem every three months, based on the costs faced by suppliers as well as the cost of running the energy system. […] It is based on a three-month period that ends about six weeks before the new cap comes into force. […] A recent fall in international wholesale prices will not be reflected in January's cap, but will be in April's.",
+    "tag": "Wholesale falling",
+    "verified": "page text",
+    "pieces": [
+     "The cap is set by Ofgem every three months, based on the costs faced by suppliers as well as the cost of running the energy system.",
+     "It is based on a three-month period that ends about six weeks before the new cap comes into force.",
+     "A recent fall in international wholesale prices will not be reflected in January's cap, but will be in April's."
+    ],
+    "link": "https://www.bbc.co.uk/news/articles/cqp86z46l0gro#:~:text=The%20cap%20is%20set%20by%20Ofgem%20every,January%27s%20cap%2C%20but%20will%20be%20in%20April%27s."
+   },
    {
     "source": "BBC Business",
     "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
@@ -799,21 +815,6 @@
     "link": "https://www.cnbc.com/2026/11/21/polar-vortex-europe-gas-prices.html#:~:text=An%20early%20breakdown%20in%20the%20polar%20vortex%20is%20threatening%20already%20depleted%20gas%20stocks"
    },
    {
-    "source": "BBC Business",
-    "title": "Gas starts flowing from Jackdaw after government green light",
-    "url": "https://www.bbc.co.uk/news/articles/c9x2elzm047po",
-    "date": "2026-11-16",
-    "quote": "Adura has said Jackdaw will provide about 6% of UK gas production, enough to power 1.4 million homes. After imports are included, that amounts to about 2% of total UK demand. […] The gas will be pumped to the existing Shearwater platform for processing – known as a tie-back in industry terms – before being piped to the St Fergus gas terminal in Aberdeenshire. […] The UK government said that over its expected 11-year lifespan, Jackdaw would support the UK's gas supply, protect hundreds of jobs and add £2.9bn to the economy.",
-    "tag": "Jackdaw onstream",
-    "verified": "page text",
-    "pieces": [
-     "Adura has said Jackdaw will provide about 6% of UK gas production, enough to power 1.4 million homes. After imports are included, that amounts to about 2% of total UK demand.",
-     "The gas will be pumped to the existing Shearwater platform for processing – known as a tie-back in industry terms – before being piped to the St Fergus gas terminal in Aberdeenshire.",
-     "The UK government said that over its expected 11-year lifespan, Jackdaw would support the UK's gas supply, protect hundreds of jobs and add £2.9bn to the economy."
-    ],
-    "link": "https://www.bbc.co.uk/news/articles/c9x2elzm047po#:~:text=Adura%20has%20said%20Jackdaw%20will%20provide%20about,jobs%20and%20add%20%C2%A32.9bn%20to%20the%20economy."
-   },
-   {
     "source": "Resolution Foundation",
     "title": "Budget 2026 special",
     "url": "https://www.resolutionfoundation.org/comment/budget-2026-special/",
@@ -828,6 +829,18 @@
    }
   ],
   "gulf": [
+   {
+    "source": "CNBC Economy",
+    "title": "Third tanker hits naval mine in Strait of Hormuz, IRGC claims",
+    "url": "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html",
+    "date": "2026-11-30",
+    "quote": "Third tanker hits naval mine in Strait of Hormuz, IRGC claims. Iran's Revolutionary Guard said a third tanker struck a naval mine in the Strait of Hormuz, as shipping traffic remained below prewar levels.",
+    "tag": "Escalation",
+    "verified": "publisher feed",
+    "headline": "Third tanker hits naval mine in Strait of Hormuz, IRGC claims",
+    "standfirst": "Iran's Revolutionary Guard said a third tanker struck a naval mine in the Strait of Hormuz, as shipping traffic remained below prewar levels.",
+    "link": "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html#:~:text=Third%20tanker%20hits%20naval%20mine%20in%20Strait%20of%20Hormuz%2C%20IRGC%20claims"
+   },
    {
     "source": "CNBC Economy",
     "title": "Saudi-led coalition strikes Houthi targets as the Iran-backed group vows to hit key ports",
@@ -877,18 +890,6 @@
      "The index’s downturn is attributed to rising bond spreads, falling equity prices, and disruptions in flight arrivals, particularly following attacks on Saudi Arabia’s infrastructure. Although Saudi oil production increased by 11.9% to 10 million barrels per day, the overall recovery remains fragile, with trade and energy flows at risk from potential conflict escalation."
     ],
     "link": "https://www.oxfordeconomics.com/resource/gcc-recovery-tracker-shows-worsening-conditions/#:~:text=GCC%20recovery%20conditions%20have%20deteriorated%20significantly%2C%20with,flows%20at%20risk%20from%20potential%20conflict%20escalation."
-   },
-   {
-    "source": "CNBC Economy",
-    "title": "Houthi attack on Saudi Arabian sovereign wealth fund PIF's tower injures 11",
-    "url": "https://www.cnbc.com/2026/11/25/us-iran-war-trump-hormuz-houthi-saudi-pif-tower.html",
-    "date": "2026-11-25",
-    "quote": "Houthi attack on Saudi Arabian sovereign wealth fund PIF's tower injures 11. This has been the second attack by the Iran-backed group in six days on the tower, although the previous attack did not cause any casualties.",
-    "tag": "Escalation",
-    "verified": "publisher feed",
-    "headline": "Houthi attack on Saudi Arabian sovereign wealth fund PIF's tower injures 11",
-    "standfirst": "This has been the second attack by the Iran-backed group in six days on the tower, although the previous attack did not cause any casualties.",
-    "link": "https://www.cnbc.com/2026/11/25/us-iran-war-trump-hormuz-houthi-saudi-pif-tower.html#:~:text=Houthi%20attack%20on%20Saudi%20Arabian%20sovereign%20wealth%20fund%20PIF%27s%20tower%20injures%2011"
    },
    {
     "source": "CNBC Economy",
