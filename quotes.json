@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T10:27Z",
+ "generated_at": "2026-12-01T11:27Z",
  "window_days": {
   "press": 14,
   "think_tanks": 60
@@ -18,6 +18,19 @@
  ],
  "quotes": {
   "gdp": [
+   {
+    "source": "Oxford Economics",
+    "title": "UK Key Themes 2027",
+    "url": "https://www.oxfordeconomics.com/resource/uk-key-themes-2027/",
+    "date": "2026-11-30",
+    "quote": "After a surprisingly good 2026, when only the US was ahead of the UK in the G7 growth rankings, we expect UK GDP growth will soften slightly in 2027 as the full impact of the Middle East conflict continues to emerge.",
+    "tag": "Growth to soften",
+    "verified": "page text",
+    "pieces": [
+     "After a surprisingly good 2026, when only the US was ahead of the UK in the G7 growth rankings, we expect UK GDP growth will soften slightly in 2027 as the full impact of the Middle East conflict continues to emerge."
+    ],
+    "link": "https://www.oxfordeconomics.com/resource/uk-key-themes-2027/#:~:text=After%20a%20surprisingly%20good%202026%2C%20when%20only,the%20Middle%20East%20conflict%20continues%20to%20emerge."
+   },
    {
     "source": "BBC Business",
     "title": "Faisal Islam: This cost-cutting UK-EU deal doesn't mean lower prices will follow",
@@ -259,6 +272,21 @@
   ],
   "earn": [
    {
+    "source": "BBC Business",
+    "title": "Below-inflation public sector pay would be a 'disgrace', union says",
+    "url": "https://www.bbc.co.uk/news/articles/cw8083nzje0jo",
+    "date": "2026-12-01",
+    "quote": "Government departments have been calculating how big a pay increase they might be able to afford for workers from within their own budgets next year. […] The Treasury's evidence to the pay review bodies, published last week, said those figures were all between 2.3% and 2.4% - below the current CPI inflation rate, which rose to 3.6% in the year to October. […] The Office for Budget Responsibility forecasts inflation will be 3.1% for the 2027-28 financial year, before falling to 2% the following year.",
+    "tag": "Pay offers below CPI",
+    "verified": "page text",
+    "pieces": [
+     "Government departments have been calculating how big a pay increase they might be able to afford for workers from within their own budgets next year.",
+     "The Treasury's evidence to the pay review bodies, published last week, said those figures were all between 2.3% and 2.4% - below the current CPI inflation rate, which rose to 3.6% in the year to October.",
+     "The Office for Budget Responsibility forecasts inflation will be 3.1% for the 2027-28 financial year, before falling to 2% the following year."
+    ],
+    "link": "https://www.bbc.co.uk/news/articles/cw8083nzje0jo#:~:text=Government%20departments%20have%20been%20calculating%20how%20big,before%20falling%20to%202%25%20the%20following%20year."
+   },
+   {
     "source": "Resolution Foundation",
     "title": "You’ve got mail (finally): your Milburn cram sheet inside",
     "url": "https://www.resolutionfoundation.org/comment/youve-got-mail-finally-your-milburn-cram-sheet-inside/",
@@ -337,19 +365,6 @@
     "tag": "First in 15 years",
     "verified": "page text",
     "link": "https://www.resolutionfoundation.org/comment/my-final-newsletter-fewer-meetings-less-management-slower-pay-growth/#:~:text=It%20wouldn%E2%80%99t%20be%20a%20Mike%20TOTC%20without,%C2%A3309%20in%202025%20to%20%C2%A3301%20in%202026%29."
-   },
-   {
-    "source": "NIESR",
-    "title": "The Minimal Credibility Test For The Autumn 2026 Budget",
-    "url": "https://niesr.ac.uk/blog/minimal-credibility-test-autumn-2026-budget",
-    "date": "2026-10-23",
-    "quote": "Inflation, meanwhile, is above target and rising. CPI inflation was 3.5 per cent in September, up for three months running, and with energy prices higher again since the summer most of the shock has still to reach consumer prices. We expect inflation above 4 per cent in the first quarter of next year. Some of the direct effect of the energy shock of course. But pay growth is running close to 4 per cent, against the 3 per cent or so the Bank of England regards as consistent with the target, and the main round of pay settlements falls early in the new year, when inflation will be above 4 per cent. The risk of second-round persistence has grown.",
-    "pieces": [
-     "Inflation, meanwhile, is above target and rising. CPI inflation was 3.5 per cent in September, up for three months running, and with energy prices higher again since the summer most of the shock has still to reach consumer prices. We expect inflation above 4 per cent in the first quarter of next year. Some of the direct effect of the energy shock of course. But pay growth is running close to 4 per cent, against the 3 per cent or so the Bank of England regards as consistent with the target, and the main round of pay settlements falls early in the new year, when inflation will be above 4 per cent. The risk of second-round persistence has grown."
-    ],
-    "tag": "Above target-consistent pace",
-    "verified": "page text",
-    "link": "https://niesr.ac.uk/blog/minimal-credibility-test-autumn-2026-budget#:~:text=Inflation%2C%20meanwhile%2C%20is%20above%20target%20and%20rising.,The%20risk%20of%20second%2Dround%20persistence%20has%20grown."
    }
   ],
   "boe": [
@@ -644,15 +659,15 @@
   "brent": [
    {
     "source": "CNBC Economy",
-    "title": "Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting",
+    "title": "U.S. crude oil posts biggest monthly loss since March 2020",
     "url": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html",
     "date": "2026-11-30",
-    "quote": "Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting. Brent and WTI edged higher Monday but were on track to fall about 20% in November, ending a four-month run of monthly gains.",
-    "tag": "Down 20% in November",
+    "quote": "U.S. crude oil posts biggest monthly loss since March 2020. Brent and WTI are on track to fall sharply in November, ending a four-month run of monthly gains.",
+    "tag": "Biggest loss since 2020",
     "verified": "publisher feed",
-    "headline": "Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting",
-    "standfirst": "Brent and WTI edged higher Monday but were on track to fall about 20% in November, ending a four-month run of monthly gains.",
-    "link": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html#:~:text=Oil%20prices%20set%20for%20first%20monthly%20decline%20since%20June%20as%20rifts%20emerge%20at%20OPEC%2B%20meeting"
+    "headline": "U.S. crude oil posts biggest monthly loss since March 2020",
+    "standfirst": "Brent and WTI are on track to fall sharply in November, ending a four-month run of monthly gains.",
+    "link": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html#:~:text=U.S.%20crude%20oil%20posts%20biggest%20monthly%20loss%20since%20March%202020"
    },
    {
     "source": "CNBC Economy",
@@ -665,6 +680,18 @@
     "headline": "Third tanker hits naval mine in Strait of Hormuz, IRGC claims",
     "standfirst": "Iran's Revolutionary Guard said a third tanker struck a naval mine in the Strait of Hormuz, as shipping traffic remained below prewar levels.",
     "link": "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html#:~:text=Third%20tanker%20hits%20naval%20mine%20in%20Strait%20of%20Hormuz%2C%20IRGC%20claims"
+   },
+   {
+    "source": "CNBC Economy",
+    "title": "Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving",
+    "url": "https://www.cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html",
+    "date": "2026-11-30",
+    "quote": "Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving. There have been growing questions about OPEC's stability and cohesion after the United Arab Emirates, previously a core member, exited the group in May.",
+    "tag": "OPEC cohesion questioned",
+    "verified": "publisher feed",
+    "headline": "Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving",
+    "standfirst": "There have been growing questions about OPEC's stability and cohesion after the United Arab Emirates, previously a core member, exited the group in May.",
+    "link": "https://www.cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html#:~:text=Saudi%20Energy%20Minister%20says%20OPEC%20is%20not%20breaking%20up%20after%20report%20Iraq%20is%20considering%20leaving"
    },
    {
     "source": "CNBC Economy",
@@ -703,18 +730,6 @@
     "headline": "Ukraine tells Putin to ‘stop complaining’ over oil refinery attacks as Russia promises retaliation",
     "standfirst": "Ukraine’s foreign minister told Putin to end the war if he wants Kyiv to stop attacking Russian refineries, after Putin said retaliation was “inevitable.”",
     "link": "https://www.cnbc.com/2026/11/25/ukraine-putin-russia-oil-refinery-attacks.html#:~:text=Ukraine%20tells%20Putin%20to%20%E2%80%98stop%20complaining%E2%80%99%20over%20oil%20refinery%20attacks%20as%20Russia%20promises%20retaliation"
-   },
-   {
-    "source": "CNBC Economy",
-    "title": "Yemen's Houthis claim attacks on Saudi oil refinery as Trump warns of new strikes next year",
-    "url": "https://www.cnbc.com/2026/11/23/trump-iran-war-hormuz-saudi-.html",
-    "date": "2026-11-23",
-    "quote": "Yemen's Houthis claim attacks on Saudi oil refinery as Trump warns of new strikes next year. Yemen's Iran-aligned Houthis claimed an operation against Saudi Arabia's Rabigh oil refinery, as diplomatic efforts to end the war face long odds.",
-    "tag": "Refinery attacked",
-    "verified": "publisher feed",
-    "headline": "Yemen's Houthis claim attacks on Saudi oil refinery as Trump warns of new strikes next year",
-    "standfirst": "Yemen's Iran-aligned Houthis claimed an operation against Saudi Arabia's Rabigh oil refinery, as diplomatic efforts to end the war face long odds.",
-    "link": "https://www.cnbc.com/2026/11/23/trump-iran-war-hormuz-saudi-.html#:~:text=Yemen%27s%20Houthis%20claim%20attacks%20on%20Saudi%20oil%20refinery%20as%20Trump%20warns%20of%20new%20strikes%20next%20year"
    },
    {
     "source": "CNBC Economy",
@@ -831,6 +846,18 @@
   "gulf": [
    {
     "source": "CNBC Economy",
+    "title": "Iran-backed Houthis fire cruise missiles toward Riyadh, Saudi-led coalition says, as fighting escalates",
+    "url": "https://www.cnbc.com/2026/12/01/iran-trump-war-hormuz-oil-.html",
+    "date": "2026-12-01",
+    "quote": "Iran-backed Houthis fire cruise missiles toward Riyadh, Saudi-led coalition says, as fighting escalates. The war, initiated by the U.S. and Israel against Iran in late February, has drawn Gulf states into the broadening conflict, disrupting global energy supplies.",
+    "tag": "Escalation",
+    "verified": "publisher feed",
+    "headline": "Iran-backed Houthis fire cruise missiles toward Riyadh, Saudi-led coalition says, as fighting escalates",
+    "standfirst": "The war, initiated by the U.S. and Israel against Iran in late February, has drawn Gulf states into the broadening conflict, disrupting global energy supplies.",
+    "link": "https://www.cnbc.com/2026/12/01/iran-trump-war-hormuz-oil-.html#:~:text=Iran%2Dbacked%20Houthis%20fire%20cruise%20missiles%20toward%20Riyadh%2C%20Saudi%2Dled%20coalition%20says%2C%20as%20fighting%20escalates"
+   },
+   {
+    "source": "CNBC Economy",
     "title": "Third tanker hits naval mine in Strait of Hormuz, IRGC claims",
     "url": "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html",
     "date": "2026-11-30",
@@ -840,6 +867,20 @@
     "headline": "Third tanker hits naval mine in Strait of Hormuz, IRGC claims",
     "standfirst": "Iran's Revolutionary Guard said a third tanker struck a naval mine in the Strait of Hormuz, as shipping traffic remained below prewar levels.",
     "link": "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html#:~:text=Third%20tanker%20hits%20naval%20mine%20in%20Strait%20of%20Hormuz%2C%20IRGC%20claims"
+   },
+   {
+    "source": "Oxford Economics",
+    "title": "MENA Key Themes 2027",
+    "url": "https://www.oxfordeconomics.com/resource/mena-key-themes-2027/",
+    "date": "2026-11-30",
+    "quote": "The regional war hit MENA hard in 2026, and we expect regional GDP to contract by 3% this year. The Gulf took the biggest blow, with GCC output forecast to fall by 5.4%. […] We expect growth to rebound strongly in 2027. We forecast MENA GDP growth of 4.5% and GCC growth of 4.9%, although our view of the Gulf is more cautious than consensus. Four key themes will shape the region’s outlook.",
+    "tag": "GCC output −5.4%",
+    "verified": "page text",
+    "pieces": [
+     "The regional war hit MENA hard in 2026, and we expect regional GDP to contract by 3% this year. The Gulf took the biggest blow, with GCC output forecast to fall by 5.4%.",
+     "We expect growth to rebound strongly in 2027. We forecast MENA GDP growth of 4.5% and GCC growth of 4.9%, although our view of the Gulf is more cautious than consensus. Four key themes will shape the region’s outlook."
+    ],
+    "link": "https://www.oxfordeconomics.com/resource/mena-key-themes-2027/#:~:text=The%20regional%20war%20hit%20MENA%20hard%20in,key%20themes%20will%20shape%20the%20region%E2%80%99s%20outlook."
    },
    {
     "source": "CNBC Economy",
@@ -867,32 +908,6 @@
    },
    {
     "source": "CNBC Economy",
-    "title": "Two Italians killed in Kuwait drone attack; Trump says Iran war ends ‘whenever I want it’",
-    "url": "https://www.cnbc.com/2026/11/27/us-iran-war-trump-hormuz-italian-killed-trump.html",
-    "date": "2026-11-27",
-    "quote": "Two Italians killed in Kuwait drone attack; Trump says Iran war ends ‘whenever I want it’. Iran's foreign minister Abbas Araghchi said \"The incident is suspicious and looks like a precooked recipe for war.\"",
-    "tag": "Escalation",
-    "verified": "publisher feed",
-    "headline": "Two Italians killed in Kuwait drone attack; Trump says Iran war ends ‘whenever I want it’",
-    "standfirst": "Iran's foreign minister Abbas Araghchi said \"The incident is suspicious and looks like a precooked recipe for war.\"",
-    "link": "https://www.cnbc.com/2026/11/27/us-iran-war-trump-hormuz-italian-killed-trump.html#:~:text=Two%20Italians%20killed%20in%20Kuwait%20drone%20attack%3B%20Trump%20says%20Iran%20war%20ends%20%E2%80%98whenever%20I%20want%20it%E2%80%99"
-   },
-   {
-    "source": "Oxford Economics",
-    "title": "GCC recovery tracker shows worsening conditions",
-    "url": "https://www.oxfordeconomics.com/resource/gcc-recovery-tracker-shows-worsening-conditions/",
-    "date": "2026-11-26",
-    "quote": "GCC recovery conditions have deteriorated significantly, with the recovery tracker index dropping by 15 points to 36.6 in October, its lowest since March. This decline aligns with a revised growth forecast of 4.6% for next year, 0.9 percentage points lower than previously anticipated. […] The index’s downturn is attributed to rising bond spreads, falling equity prices, and disruptions in flight arrivals, particularly following attacks on Saudi Arabia’s infrastructure. Although Saudi oil production increased by 11.9% to 10 million barrels per day, the overall recovery remains fragile, with trade and energy flows at risk from potential conflict escalation.",
-    "tag": "Forecast cut to 4.6%",
-    "verified": "page text",
-    "pieces": [
-     "GCC recovery conditions have deteriorated significantly, with the recovery tracker index dropping by 15 points to 36.6 in October, its lowest since March. This decline aligns with a revised growth forecast of 4.6% for next year, 0.9 percentage points lower than previously anticipated.",
-     "The index’s downturn is attributed to rising bond spreads, falling equity prices, and disruptions in flight arrivals, particularly following attacks on Saudi Arabia’s infrastructure. Although Saudi oil production increased by 11.9% to 10 million barrels per day, the overall recovery remains fragile, with trade and energy flows at risk from potential conflict escalation."
-    ],
-    "link": "https://www.oxfordeconomics.com/resource/gcc-recovery-tracker-shows-worsening-conditions/#:~:text=GCC%20recovery%20conditions%20have%20deteriorated%20significantly%2C%20with,flows%20at%20risk%20from%20potential%20conflict%20escalation."
-   },
-   {
-    "source": "CNBC Economy",
     "title": "‘Ready for any storm’: UAE minister optimistic on economy as IMF lifts forecast",
     "url": "https://www.cnbc.com/2026/11/25/uae-iran-war-economy-oil.html",
     "date": "2026-11-25",
@@ -917,6 +932,18 @@
    }
   ],
   "ecb": [
+   {
+    "source": "CNBC Economy",
+    "title": "Euro zone inflation eases from three-year high — but rate hike still looms",
+    "url": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
+    "date": "2026-12-01",
+    "quote": "Euro zone inflation eases from three-year high — but rate hike still looms. Europe has been hit hard by an energy price shock tied to the Iran war and the ongoing Russia-Ukraine war.",
+    "tag": "Off three-year high",
+    "verified": "publisher feed",
+    "headline": "Euro zone inflation eases from three-year high — but rate hike still looms",
+    "standfirst": "Europe has been hit hard by an energy price shock tied to the Iran war and the ongoing Russia-Ukraine war.",
+    "link": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html#:~:text=Euro%20zone%20inflation%20eases%20from%20three%2Dyear%20high%20%E2%80%94%20but%20rate%20hike%20still%20looms"
+   },
    {
     "source": "CNBC Economy",
     "title": "Spain’s Pablo Hernández de Cos set to lead European Central Bank",
@@ -995,20 +1022,6 @@
      "Despite these pressures, the overall effect on consumer behaviour is expected to be limited, with spending growth forecasted to remain around 1% annually. The resilience of the labour market and household balance sheets will play crucial roles in mitigating potential downturns."
     ],
     "link": "https://www.oxfordeconomics.com/resource/higher-eurozone-rates-to-dent-consumer-spending-but-only-slightly/#:~:text=The%20European%20Central%20Bank%27s%20ongoing%20rate%20hikes%2C,play%20crucial%20roles%20in%20mitigating%20potential%20downturns."
-   },
-   {
-    "source": "Bruegel",
-    "title": "Ahead of a presidential election, France first needs to help itself on debt",
-    "url": "https://www.bruegel.org/analysis/ahead-presidential-election-france-first-needs-help-itself-debt",
-    "date": "2026-10-12",
-    "quote": "The euro area is far better equipped for sovereign stress than it was in 2010-12, when concerns about government solvency spilled into banks and fragmented financing conditions across the currency union. Banks are now better capitalised, and the ECB has additional tools. But what the ECB can legitimately do in terms of bond purchases is narrow. Outright Monetary Transactions, under which the ECB could purchase short-term sovereign bonds, would require a European Stability Mechanism programme and associated conditionality for France. A French request for such a programme before the election is politically hard to imagine unless the crisis becomes extreme. […] That leaves the more-recent Transmission Protection Instrument (TPI) and other minor tweaks in current ECB policy and operations at the Governing Council’s disposal. The ECB could for instance decide to pause or slow the shrinking of its balance sheet in the face of rising yields across the euro area, similarly to the Bank of England for British government debt.",
-    "tag": null,
-    "verified": "page text",
-    "pieces": [
-     "The euro area is far better equipped for sovereign stress than it was in 2010-12, when concerns about government solvency spilled into banks and fragmented financing conditions across the currency union. Banks are now better capitalised, and the ECB has additional tools. But what the ECB can legitimately do in terms of bond purchases is narrow. Outright Monetary Transactions, under which the ECB could purchase short-term sovereign bonds, would require a European Stability Mechanism programme and associated conditionality for France6. A French request for such a programme before the election is politically hard to imagine unless the crisis becomes extreme.",
-     "That leaves the more-recent Transmission Protection Instrument (TPI) and other minor tweaks in current ECB policy and operations at the Governing Council’s disposal. The ECB could for instance decide to pause or slow the shrinking of its balance sheet in the face of rising yields across the euro area, similarly to the Bank of England for British government debt7."
-    ],
-    "link": "https://www.bruegel.org/analysis/ahead-presidential-election-france-first-needs-help-itself-debt#:~:text=The%20euro%20area%20is%20far%20better%20equipped,Bank%20of%20England%20for%20British%20government%20debt7."
    }
   ],
   "fed": [
@@ -1376,6 +1389,35 @@
   "fiscal": [
    {
     "source": "BBC Business",
+    "title": "Below-inflation public sector pay would be a 'disgrace', union says",
+    "url": "https://www.bbc.co.uk/news/articles/cw8083nzje0jo",
+    "date": "2026-12-01",
+    "quote": "Government departments have been calculating how big a pay increase they might be able to afford for workers from within their own budgets next year. […] The Treasury's evidence to the pay review bodies, published last week, said those figures were all between 2.3% and 2.4% - below the current CPI inflation rate, which rose to 3.6% in the year to October. […] The Office for Budget Responsibility forecasts inflation will be 3.1% for the 2027-28 financial year, before falling to 2% the following year. […] The Treasury said no extra funding would be available, and warned departments that increases beyond what they could afford would put further pressure on already strained budgets, and could see cuts to jobs or frontline services.",
+    "tag": "No extra funding",
+    "verified": "page text",
+    "pieces": [
+     "Government departments have been calculating how big a pay increase they might be able to afford for workers from within their own budgets next year.",
+     "The Treasury's evidence to the pay review bodies, published last week, said those figures were all between 2.3% and 2.4% - below the current CPI inflation rate, which rose to 3.6% in the year to October.",
+     "The Office for Budget Responsibility forecasts inflation will be 3.1% for the 2027-28 financial year, before falling to 2% the following year.",
+     "The Treasury said no extra funding would be available, and warned departments that increases beyond what they could afford would put further pressure on already strained budgets, and could see cuts to jobs or frontline services."
+    ],
+    "link": "https://www.bbc.co.uk/news/articles/cw8083nzje0jo#:~:text=Government%20departments%20have%20been%20calculating%20how%20big,see%20cuts%20to%20jobs%20or%20frontline%20services."
+   },
+   {
+    "source": "Oxford Economics",
+    "title": "UK Key Themes 2027",
+    "url": "https://www.oxfordeconomics.com/resource/uk-key-themes-2027/",
+    "date": "2026-11-30",
+    "quote": "At the 2027 Spending Review, we think the government will increase the spending envelope. Given the need to keep markets onside, we expect the government will offset this with more tax increases.",
+    "tag": "More tax rises expected",
+    "verified": "page text",
+    "pieces": [
+     "At the 2027 Spending Review, we think the government will increase the spending envelope. Given the need to keep markets onside, we expect the government will offset this with more tax increases."
+    ],
+    "link": "https://www.oxfordeconomics.com/resource/uk-key-themes-2027/#:~:text=At%20the%202027%20Spending%20Review%2C%20we%20think,will%20offset%20this%20with%20more%20tax%20increases."
+   },
+   {
+    "source": "BBC Business",
     "title": "Tinned food and long-life milk boost retail sales after 'Be Ready' campaign launch",
     "url": "https://www.bbc.co.uk/news/articles/ck053mzy2qqeo",
     "date": "2026-11-20",
@@ -1429,33 +1471,6 @@
      "One of the Chancellor’s big choices was to use some of his insurance policy (letting the current budget that he has promised to balance fall from £24bn to £15bn). If things turn out better than expected this will prove a wise move. So far, however, it looks like the Chancellor’s chips are down. The OBR took economic data up to mid-August into account in its forecast. By Budget day, gas prices were far above the OBR’s central forecast and looked dangerously close to its “severe” shock scenario, while oil had climbed two-thirds of the way there. On energy prices, the OBR’s downside scenario is starting to look like the central case (though at our event this week Haskel explained that how long high prices are sustained for will be crucial). In that scenario, inflation tops 5 per cent next year. But the Government does get a sliver of good news. Although the severe scenario does show higher borrowing overall, that’s entirely down to a one percentage point rise in gilt yields that has not yet materialised. So while households are facing something like the severe scenario, the Treasury (for now at least) is not."
     ],
     "link": "https://www.resolutionfoundation.org/comment/budget-2026-special/#:~:text=One%20of%20the%20Chancellor%E2%80%99s%20big%20choices%20was,Treasury%20%28for%20now%20at%20least%29%20is%20not."
-   },
-   {
-    "source": "NIESR",
-    "title": "Breathing Space, Not a Strategy",
-    "url": "https://niesr.ac.uk/blog/breathing-space-not-strategy",
-    "date": "2026-10-28",
-    "quote": "Today’s Budget has seen the Chancellor deliver some ‘breathing space’ to households struggling with cost-of-living pressures via a mild fiscal loosening, most obviously through changes to energy bills and council taxes. Against an already difficult domestic and international macroeconomic backdrop, which has created a strain on the public finances, the net effect of today’s measures has been a reduction in the Chancellor’s buffer against his fiscal rules from £23.6 billion in March to £14.5 billion now. Market reaction to the Budget was subsequently muted. Ten-year gilt yields fell by only a few basis points on Wednesday afternoon, while sterling hardly budged. […] Therefore, while today’s Budget appears to have not resulted in a backlash from the markets, maintaining a backloaded path for tax rises and deferring major fiscal decisions on defence and other spending until the 2027 Spending Review to buy time is not a credible fiscal strategy.",
-    "pieces": [
-     "Today’s Budget has seen the Chancellor deliver some ‘breathing space’ to households struggling with cost-of-living pressures via a mild fiscal loosening, most obviously through changes to energy bills and council taxes. Against an already difficult domestic and international macroeconomic backdrop, which has created a strain on the public finances, the net effect of today’s measures has been a reduction in the Chancellor’s buffer against his fiscal rules from £23.6 billion in March to £14.5 billion now. Market reaction to the Budget was subsequently muted. Ten-year gilt yields fell by only a few basis points on Wednesday afternoon, while sterling hardly budged.",
-     "Therefore, while today’s Budget appears to have not resulted in a backlash from the markets, maintaining a backloaded path for tax rises and deferring major fiscal decisions on defence and other spending until the 2027 Spending Review to buy time is not a credible fiscal strategy."
-    ],
-    "tag": "Headroom cut",
-    "verified": "page text",
-    "link": "https://niesr.ac.uk/blog/breathing-space-not-strategy#:~:text=Today%E2%80%99s%20Budget%20has%20seen%20the%20Chancellor%20deliver,time%20is%20not%20a%20credible%20fiscal%20strategy."
-   },
-   {
-    "source": "NIESR",
-    "title": "Breathing Space, Not a Strategy",
-    "url": "https://niesr.ac.uk/blog/breathing-space-not-strategy",
-    "date": "2026-10-28",
-    "quote": "The OBR forecasts that policies announced in this budget will lead to increased borrowing over the next three years of £12.4 billion, which will then be followed by a reduction of £7 billion on average in the years after. Based on the forecast paths laid out by the OBR today we can see that our minimal test of credibility was not met with Public Sector Net Debt peaking at around 97 per cent of GDP in 2028-29 before falling only slightly to 96 per cent of GDP in 2031-32, higher than the ratio in August this year of 94 per cent.",
-    "pieces": [
-     "The OBR forecasts that policies announced in this budget will lead to increased borrowing over the next three years of £12.4 billion, which will then be followed by a reduction of £7 billion on average in the years after. Based on the forecast paths laid out by the OBR today we can see that our minimal test of credibility was not met with Public Sector Net Debt peaking at around 97 per cent of GDP in 2028-29 before falling only slightly to 96 per cent of GDP in 2031-32, higher than the ratio in August this year of 94 per cent."
-    ],
-    "tag": "Debt not falling",
-    "verified": "page text",
-    "link": "https://niesr.ac.uk/blog/breathing-space-not-strategy#:~:text=The%20OBR%20forecasts%20that%20policies%20announced%20in,August%20this%20year%20of%2094%20per%20cent."
    },
    {
     "source": "Institute for Government",
