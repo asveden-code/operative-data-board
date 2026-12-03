@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T11:06Z",
+ "generated_at": "2026-12-03T12:31Z",
  "window_days": {
   "press": 14,
   "think_tanks": 60
@@ -157,21 +157,6 @@
      "But achieving that outcome, too, may prove quite the task. Dividing the £5.8 billion of extra support by the 440,000 extra young people the report says will get into employment as a result suggests the average cost of getting each additional young person into work will be around £13,000. Sounds like a lot? It’s not. Past employment support schemes have spent around £30,000 per additional young person employed. Milburn’s £5.8 billion on employment, health and other support would have to be about three times as effective to get 440,000 additional young people into work."
     ],
     "link": "https://www.resolutionfoundation.org/comment/three-figures-we-should-all-pay-attention-to-in-the-milburn-review/#:~:text=The%20Milburn%20Review%20concludes%20that%20a%20combination,get%20440%2C000%20additional%20young%20people%20into%20work."
-   },
-   {
-    "source": "BBC Business",
-    "title": "Where are the most jobs for 18-24 year-olds?",
-    "url": "https://www.bbc.co.uk/news/articles/cw3djdjk5d7ko",
-    "date": "2026-11-17",
-    "quote": "Across the whole economy there were 690,000 jobs available in the August to October period this year, which is the lowest number since early 2021. […] The Covid pandemic led to huge swings in the number of job vacancies available as companies reacted to shutdowns and then reopened as restrictions were lifted. […] Stripping out the fluctuations seen during the pandemic, the number of vacancies is now at its lowest level for 12 years.",
-    "tag": "Vacancies 12-year low",
-    "verified": "page text",
-    "pieces": [
-     "Across the whole economy there were 690,000 jobs available in the August to October period this year, which is the lowest number since early 2021.",
-     "The Covid pandemic led to huge swings in the number of job vacancies available as companies reacted to shutdowns and then reopened as restrictions were lifted.",
-     "Stripping out the fluctuations seen during the pandemic, the number of vacancies is now at its lowest level for 12 years."
-    ],
-    "link": "https://www.bbc.co.uk/news/articles/cw3djdjk5d7ko#:~:text=Across%20the%20whole%20economy%20there%20were%20690%2C000,at%20its%20lowest%20level%20for%2012%20years."
    },
    {
     "source": "NIESR",
@@ -369,21 +354,6 @@
   ],
   "boe": [
    {
-    "source": "BBC Business",
-    "title": "Typical energy bill forecast to go up by £443 a year from January as inflation rate rises again",
-    "url": "https://www.bbc.co.uk/news/articles/cmy498kdkx3xo",
-    "date": "2026-11-18",
-    "quote": "Core inflation, which strips out energy and food costs, and services inflation were little changed on last month. The figure is closely watched by the Bank of England when setting interest rates. […] It could mean the Bank opts to hold off on a further rate rise in December, though policymakers believe inflation could peak at 4.9% in the middle of next year and not return to 2% until 2028. […] In an \"adverse scenario\", where the US-Iran war could escalate further and send oil prices higher, inflation could reach 6.2% in 2027, it has suggested.",
-    "tag": "December hold possible",
-    "verified": "page text",
-    "pieces": [
-     "Core inflation, which strips out energy and food costs, and services inflation were little changed on last month. The figure is closely watched by the Bank of England when setting interest rates.",
-     "It could mean the Bank opts to hold off on a further rate rise in December, though policymakers believe inflation could peak at 4.9% in the middle of next year and not return to 2% until 2028.",
-     "In an \"adverse scenario\", where the US-Iran war could escalate further and send oil prices higher, inflation could reach 6.2% in 2027, it has suggested."
-    ],
-    "link": "https://www.bbc.co.uk/news/articles/cmy498kdkx3xo#:~:text=Core%20inflation%2C%20which%20strips%20out%20energy%20and,reach%206.2%25%20in%202027%2C%20it%20has%20suggested."
-   },
-   {
     "source": "NIESR",
     "title": "How Worried Is The MPC About The Risk Of ‘Sticky’ Inflation?",
     "url": "https://niesr.ac.uk/blog/how-worried-mpc-about-risk-sticky-inflation",
@@ -425,22 +395,6 @@
     "link": "https://www.oxfordeconomics.com/resource/uk-hawkish-monetary-policy-committee-puts-a-december-hike-on-the-table/#:~:text=The%20Monetary%20Policy%20Committee%20raised%20Bank%20Rate,the%20risks%20are%20skewed%20to%20the%20upside."
    },
    {
-    "source": "BBC Business",
-    "title": "Heating bills, chocolate and cat food: What the inflation figures mean for you",
-    "url": "https://www.bbc.co.uk/news/articles/ckq6eg55n221o",
-    "date": "2026-11-18",
-    "quote": "Having just raised interest rates - for the first time in more than three years - to 4%, there's a widespread expectation among analysts that another hike is to come. […] To be clear, we don't know if and when that will happen for sure. […] The case for an increase would be if prices continue to accelerate. The Bank will want to slow that down. […] The case against would be price rises remaining relatively confined to energy-related costs. Any easing of Middle East tensions could limit price rises without Bank of England intervention.",
-    "tag": null,
-    "verified": "page text",
-    "pieces": [
-     "Having just raised interest rates - for the first time in more than three years - to 4%, there's a widespread expectation among analysts that another hike is to come.",
-     "To be clear, we don't know if and when that will happen for sure.",
-     "The case for an increase would be if prices continue to accelerate. The Bank will want to slow that down.",
-     "The case against would be price rises remaining relatively confined to energy-related costs. Any easing of Middle East tensions could limit price rises without Bank of England intervention."
-    ],
-    "link": "https://www.bbc.co.uk/news/articles/ckq6eg55n221o#:~:text=Having%20just%20raised%20interest%20rates%20%2D%20for,price%20rises%20without%20Bank%20of%20England%20intervention."
-   },
-   {
     "source": "NIESR",
     "title": "How Worried Is The MPC About The Risk Of ‘Sticky’ Inflation?",
     "url": "https://niesr.ac.uk/blog/how-worried-mpc-about-risk-sticky-inflation",
@@ -452,9 +406,53 @@
      "Start with the central projection. It is conditioned on the path for Bank Rate implied by market prices, which rises to 4.9 per cent by the end of 2027 and is still 4.7 per cent at the end of 2029. On that path, CPI inflation peaks at around 5 per cent next summer, returns rapidly to the 2 per cent target in the second half of 2028 and ends the forecast at 1.8 per cent, with output about 1 per cent below potential throughout (Figure 1)."
     ],
     "link": "https://niesr.ac.uk/blog/how-worried-mpc-about-risk-sticky-inflation#:~:text=Start%20with%20the%20central%20projection.%20It%20is,per%20cent%20below%20potential%20throughout%20%28Figure%201%29."
+   },
+   {
+    "source": "NIESR",
+    "title": "How Worried Is The MPC About The Risk Of ‘Sticky’ Inflation?",
+    "url": "https://niesr.ac.uk/blog/how-worried-mpc-about-risk-sticky-inflation",
+    "date": "2026-11-06",
+    "quote": "The Bank’s own models, then, say higher in the near term than the market and lower further out, and that conclusion needs no appeal to risk aversion: it holds for the central case alone. The Committee has instead moved 25 basis points, and most of its members describe the next step as conditional on evidence of second-round effects. That is the logic of the Bank’s other rule, the Taylor-type path, which responds to non-energy inflation only as it arrives and sits at 3.8 to 4.0 per cent through the same period in every scenario. The two rules the Bank publishes give opposite answers on where to begin, 4 per cent or 5 per cent, and the Committee appears to have chosen the one that delivers a lower level of rates. It is also the one that, on the Bank’s own account, does not return inflation to target within the forecast period.",
+    "tag": null,
+    "verified": "page text",
+    "pieces": [
+     "The Bank’s own models, then, say higher in the near term than the market and lower further out, and that conclusion needs no appeal to risk aversion: it holds for the central case alone. The Committee has instead moved 25 basis points, and most of its members describe the next step as conditional on evidence of second-round effects. That is the logic of the Bank’s other rule, the Taylor-type path, which responds to non-energy inflation only as it arrives and sits at 3.8 to 4.0 per cent through the same period in every scenario. The two rules the Bank publishes give opposite answers on where to begin, 4 per cent or 5 per cent, and the Committee appears to have chosen the one that delivers a lower level of rates. It is also the one that, on the Bank’s own account, does not return inflation to target within the forecast period."
+    ],
+    "link": "https://niesr.ac.uk/blog/how-worried-mpc-about-risk-sticky-inflation#:~:text=The%20Bank%E2%80%99s%20own%20models%2C%20then%2C%20say%20higher,inflation%20to%20target%20within%20the%20forecast%20period."
    }
   ],
   "cpi": [
+   {
+    "source": "BBC Business",
+    "title": "Petrol prices fall 16p in November in biggest monthly drop on record",
+    "url": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo",
+    "date": "2026-12-03",
+    "quote": "Petrol prices saw their biggest monthly fall in more than two decades in November, according to analysis by the RAC. […] The average price per litre dropped by 16p over the month - welcome news for some drivers in the run-up to Christmas. […] It is the largest monthly decrease since the RAC's records began in 2000, although the figures are not adjusted for inflation. […] Despite the reduction, petrol and diesel remain much more expensive than they were before the US-Israel conflict with Iran which broke out earlier this year, sending prices spiralling.",
+    "tag": "Record petrol fall",
+    "verified": "page text",
+    "pieces": [
+     "Petrol prices saw their biggest monthly fall in more than two decades in November, according to analysis by the RAC.",
+     "The average price per litre dropped by 16p over the month - welcome news for some drivers in the run-up to Christmas.",
+     "It is the largest monthly decrease since the RAC's records began in 2000, although the figures are not adjusted for inflation.",
+     "Despite the reduction, petrol and diesel remain much more expensive than they were before the US-Israel conflict with Iran which broke out earlier this year, sending prices spiralling."
+    ],
+    "link": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo#:~:text=Petrol%20prices%20saw%20their%20biggest%20monthly%20fall,out%20earlier%20this%20year%2C%20sending%20prices%20spiralling."
+   },
+   {
+    "source": "BBC Business",
+    "title": "Petrol prices fall 16p in November in biggest monthly drop on record",
+    "url": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo",
+    "date": "2026-12-03",
+    "quote": "Simon French, chief economist at investment bank Panmure Liberum, said there may be a \"pause\" in inflation in November after the recent fall in fuel prices, \"but we already know what's coming in January, which is a big increase in the energy price cap paid by most households\". […] That is \"much more tethered to the gas price, so while petrol and diesel has come down because the global oil price has come down, that hasn't been reflected in gas prices\", he told the BBC's Today programme. […] These still remain higher due to supply concerns, a coming cold winter in Europe and low storage levels, French said.",
+    "tag": "November pause",
+    "verified": "page text",
+    "pieces": [
+     "Simon French, chief economist at investment bank Panmure Liberum, said there may be a \"pause\" in inflation in November after the recent fall in fuel prices, \"but we already know what's coming in January, which is a big increase in the energy price cap paid by most households\".",
+     "That is \"much more tethered to the gas price, so while petrol and diesel has come down because the global oil price has come down, that hasn't been reflected in gas prices\", he told the BBC's Today programme.",
+     "These still remain higher due to supply concerns, a coming cold winter in Europe and low storage levels, French said."
+    ],
+    "link": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo#:~:text=Simon%20French%2C%20chief%20economist%20at%20investment%20bank,Europe%20and%20low%20storage%20levels%2C%20French%20said."
+   },
    {
     "source": "BBC Business",
     "title": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
@@ -500,34 +498,6 @@
      "A household using a typical amount of energy in England, Scotland and Wales and paying by direct debit, would see their annual bill rise from £1,723 to £2,166 if the increase was sustained for a year, said regulator Ofgem."
     ],
     "link": "https://www.bbc.co.uk/news/articles/cm20qnq33e90o#:~:text=Energy%20bills%20will%20soar%20by%2026%25%20for,sustained%20for%20a%20year%2C%20said%20regulator%20Ofgem."
-   },
-   {
-    "source": "BBC Business",
-    "title": "Typical energy bill forecast to go up by £443 a year from January as inflation rate rises again",
-    "url": "https://www.bbc.co.uk/news/articles/cmy498kdkx3xo",
-    "date": "2026-11-18",
-    "quote": "Prices rose 3.6% in the year to October, up from 3.5% in September mainly because of higher petrol and diesel prices, official figures show. […] Inflation has been driven higher in recent months as the US-Israel war with Iran has driven up the cost of energy and fuel.",
-    "tag": "Up to 3.6%",
-    "verified": "page text",
-    "pieces": [
-     "Prices rose 3.6% in the year to October, up from 3.5% in September mainly because of higher petrol and diesel prices, official figures show.",
-     "Inflation has been driven higher in recent months as the US-Israel war with Iran has driven up the cost of energy and fuel."
-    ],
-    "link": "https://www.bbc.co.uk/news/articles/cmy498kdkx3xo#:~:text=Prices%20rose%203.6%25%20in%20the%20year%20to,up%20the%20cost%20of%20energy%20and%20fuel."
-   },
-   {
-    "source": "BBC Business",
-    "title": "Typical energy bill forecast to go up by £443 a year from January as inflation rate rises again",
-    "url": "https://www.bbc.co.uk/news/articles/cmy498kdkx3xo",
-    "date": "2026-11-18",
-    "quote": "Petrol prices rose by 5.2p per litre between September and October, the ONS said, with the average price last month hitting 174.7p per litre - the highest since August 2022. […] Diesel prices, meanwhile, reached the highest price since records began 30 years ago, averaging 199.5p per litre in October.",
-    "tag": "Record diesel price",
-    "verified": "page text",
-    "pieces": [
-     "Petrol prices rose by 5.2p per litre between September and October, the ONS said, with the average price last month hitting 174.7p per litre - the highest since August 2022.",
-     "Diesel prices, meanwhile, reached the highest price since records began 30 years ago, averaging 199.5p per litre in October."
-    ],
-    "link": "https://www.bbc.co.uk/news/articles/cmy498kdkx3xo#:~:text=Petrol%20prices%20rose%20by%205.2p%20per%20litre,ago%2C%20averaging%20199.5p%20per%20litre%20in%20October."
    },
    {
     "source": "Resolution Foundation",
@@ -659,6 +629,46 @@
   "brent": [
    {
     "source": "CNBC Economy",
+    "title": "Iran threatens to retaliate regionwide if its energy sites are hit",
+    "url": "https://www.cnbc.com/2026/12/03/iran-war-trump-hormuz-oil-.html",
+    "date": "2026-12-03",
+    "quote": "Iran threatens to retaliate regionwide if its energy sites are hit. Iran threatened to destroy energy infrastructure across the Middle East if Tehran's own facilities were targeted, as clashes in the region escalated.",
+    "tag": "Escalation",
+    "verified": "publisher feed",
+    "headline": "Iran threatens to retaliate regionwide if its energy sites are hit",
+    "standfirst": "Iran threatened to destroy energy infrastructure across the Middle East if Tehran's own facilities were targeted, as clashes in the region escalated.",
+    "link": "https://www.cnbc.com/2026/12/03/iran-war-trump-hormuz-oil-.html#:~:text=Iran%20threatens%20to%20retaliate%20regionwide%20if%20its%20energy%20sites%20are%20hit"
+   },
+   {
+    "source": "BBC Business",
+    "title": "Petrol prices fall 16p in November in biggest monthly drop on record",
+    "url": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo",
+    "date": "2026-12-03",
+    "quote": "Petrol prices saw their biggest monthly fall in more than two decades in November, according to analysis by the RAC. […] The average price per litre dropped by 16p over the month - welcome news for some drivers in the run-up to Christmas. […] It is the largest monthly decrease since the RAC's records began in 2000, although the figures are not adjusted for inflation. […] Despite the reduction, petrol and diesel remain much more expensive than they were before the US-Israel conflict with Iran which broke out earlier this year, sending prices spiralling.",
+    "tag": "Record petrol fall",
+    "verified": "page text",
+    "pieces": [
+     "Petrol prices saw their biggest monthly fall in more than two decades in November, according to analysis by the RAC.",
+     "The average price per litre dropped by 16p over the month - welcome news for some drivers in the run-up to Christmas.",
+     "It is the largest monthly decrease since the RAC's records began in 2000, although the figures are not adjusted for inflation.",
+     "Despite the reduction, petrol and diesel remain much more expensive than they were before the US-Israel conflict with Iran which broke out earlier this year, sending prices spiralling."
+    ],
+    "link": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo#:~:text=Petrol%20prices%20saw%20their%20biggest%20monthly%20fall,out%20earlier%20this%20year%2C%20sending%20prices%20spiralling."
+   },
+   {
+    "source": "The Economist",
+    "title": "Is OPEC about to implode?",
+    "url": "https://www.economist.com/finance-and-economics/2026/12/03/is-opec-about-to-implode",
+    "date": "2026-12-03",
+    "quote": "Is OPEC about to implode? Months after the Emirati exit, Iraq is questioning the value of the cartel",
+    "tag": "Iraq questions OPEC",
+    "verified": "publisher feed",
+    "headline": "Is OPEC about to implode?",
+    "standfirst": "Months after the Emirati exit, Iraq is questioning the value of the cartel",
+    "link": "https://www.economist.com/finance-and-economics/2026/12/03/is-opec-about-to-implode#:~:text=Is%20OPEC%20about%20to%20implode%3F"
+   },
+   {
+    "source": "CNBC Economy",
     "title": "Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade",
     "url": "https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html",
     "date": "2026-12-02",
@@ -680,30 +690,6 @@
     "headline": "U.S. crude oil posts biggest monthly loss since March 2020",
     "standfirst": "Brent and WTI are on track to fall sharply in November, ending a four-month run of monthly gains.",
     "link": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html#:~:text=U.S.%20crude%20oil%20posts%20biggest%20monthly%20loss%20since%20March%202020"
-   },
-   {
-    "source": "CNBC Economy",
-    "title": "Third tanker hits naval mine in Strait of Hormuz, IRGC claims",
-    "url": "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html",
-    "date": "2026-11-30",
-    "quote": "Third tanker hits naval mine in Strait of Hormuz, IRGC claims. Iran's Revolutionary Guard said a third tanker struck a naval mine in the Strait of Hormuz, as shipping traffic remained below prewar levels.",
-    "tag": "Tanker mined",
-    "verified": "publisher feed",
-    "headline": "Third tanker hits naval mine in Strait of Hormuz, IRGC claims",
-    "standfirst": "Iran's Revolutionary Guard said a third tanker struck a naval mine in the Strait of Hormuz, as shipping traffic remained below prewar levels.",
-    "link": "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html#:~:text=Third%20tanker%20hits%20naval%20mine%20in%20Strait%20of%20Hormuz%2C%20IRGC%20claims"
-   },
-   {
-    "source": "CNBC Economy",
-    "title": "Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving",
-    "url": "https://www.cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html",
-    "date": "2026-11-30",
-    "quote": "Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving. There have been growing questions about OPEC's stability and cohesion after the United Arab Emirates, previously a core member, exited the group in May.",
-    "tag": "OPEC cohesion questioned",
-    "verified": "publisher feed",
-    "headline": "Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving",
-    "standfirst": "There have been growing questions about OPEC's stability and cohesion after the United Arab Emirates, previously a core member, exited the group in May.",
-    "link": "https://www.cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html#:~:text=Saudi%20Energy%20Minister%20says%20OPEC%20is%20not%20breaking%20up%20after%20report%20Iraq%20is%20considering%20leaving"
    },
    {
     "source": "CNBC Economy",
@@ -730,18 +716,6 @@
      "The index’s downturn is attributed to rising bond spreads, falling equity prices, and disruptions in flight arrivals, particularly following attacks on Saudi Arabia’s infrastructure. Although Saudi oil production increased by 11.9% to 10 million barrels per day, the overall recovery remains fragile, with trade and energy flows at risk from potential conflict escalation."
     ],
     "link": "https://www.oxfordeconomics.com/resource/gcc-recovery-tracker-shows-worsening-conditions/#:~:text=GCC%20recovery%20conditions%20have%20deteriorated%20significantly%2C%20with,flows%20at%20risk%20from%20potential%20conflict%20escalation."
-   },
-   {
-    "source": "CNBC Economy",
-    "title": "Ukraine tells Putin to ‘stop complaining’ over oil refinery attacks as Russia promises retaliation",
-    "url": "https://www.cnbc.com/2026/11/25/ukraine-putin-russia-oil-refinery-attacks.html",
-    "date": "2026-11-25",
-    "quote": "Ukraine tells Putin to ‘stop complaining’ over oil refinery attacks as Russia promises retaliation. Ukraine’s foreign minister told Putin to end the war if he wants Kyiv to stop attacking Russian refineries, after Putin said retaliation was “inevitable.”",
-    "tag": "Refinery attacks",
-    "verified": "publisher feed",
-    "headline": "Ukraine tells Putin to ‘stop complaining’ over oil refinery attacks as Russia promises retaliation",
-    "standfirst": "Ukraine’s foreign minister told Putin to end the war if he wants Kyiv to stop attacking Russian refineries, after Putin said retaliation was “inevitable.”",
-    "link": "https://www.cnbc.com/2026/11/25/ukraine-putin-russia-oil-refinery-attacks.html#:~:text=Ukraine%20tells%20Putin%20to%20%E2%80%98stop%20complaining%E2%80%99%20over%20oil%20refinery%20attacks%20as%20Russia%20promises%20retaliation"
    }
   ],
   "gas": [
@@ -830,20 +804,34 @@
     "link": "https://www.cnbc.com/2026/11/21/polar-vortex-europe-gas-prices.html#:~:text=An%20early%20breakdown%20in%20the%20polar%20vortex%20is%20threatening%20already%20depleted%20gas%20stocks"
    },
    {
-    "source": "Resolution Foundation",
-    "title": "Budget 2026 special",
-    "url": "https://www.resolutionfoundation.org/comment/budget-2026-special/",
-    "date": "2026-10-30",
-    "quote": "One of the Chancellor’s big choices was to use some of his insurance policy (letting the current budget that he has promised to balance fall from £24bn to £15bn). If things turn out better than expected this will prove a wise move. So far, however, it looks like the Chancellor’s chips are down. The OBR took economic data up to mid-August into account in its forecast. By Budget day, gas prices were far above the OBR’s central forecast and looked dangerously close to its “severe” shock scenario, while oil had climbed two-thirds of the way there. On energy prices, the OBR’s downside scenario is starting to look like the central case (though at our event this week Haskel explained that how long high prices are sustained for will be crucial). In that scenario, inflation tops 5 per cent next year. But the Government does get a sliver of good news. Although the severe scenario does show higher borrowing overall, that’s entirely down to a one percentage point rise in gilt yields that has not yet materialised. So while households are facing something like the severe scenario, the Treasury (for now at least) is not.",
-    "tag": "Near severe scenario",
+    "source": "BBC Business",
+    "title": "Petrol prices fall 16p in November in biggest monthly drop on record",
+    "url": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo",
+    "date": "2026-12-03",
+    "quote": "Simon French, chief economist at investment bank Panmure Liberum, said there may be a \"pause\" in inflation in November after the recent fall in fuel prices, \"but we already know what's coming in January, which is a big increase in the energy price cap paid by most households\". […] That is \"much more tethered to the gas price, so while petrol and diesel has come down because the global oil price has come down, that hasn't been reflected in gas prices\", he told the BBC's Today programme. […] These still remain higher due to supply concerns, a coming cold winter in Europe and low storage levels, French said.",
+    "tag": null,
     "verified": "page text",
     "pieces": [
-     "One of the Chancellor’s big choices was to use some of his insurance policy (letting the current budget that he has promised to balance fall from £24bn to £15bn). If things turn out better than expected this will prove a wise move. So far, however, it looks like the Chancellor’s chips are down. The OBR took economic data up to mid-August into account in its forecast. By Budget day, gas prices were far above the OBR’s central forecast and looked dangerously close to its “severe” shock scenario, while oil had climbed two-thirds of the way there. On energy prices, the OBR’s downside scenario is starting to look like the central case (though at our event this week Haskel explained that how long high prices are sustained for will be crucial). In that scenario, inflation tops 5 per cent next year. But the Government does get a sliver of good news. Although the severe scenario does show higher borrowing overall, that’s entirely down to a one percentage point rise in gilt yields that has not yet materialised. So while households are facing something like the severe scenario, the Treasury (for now at least) is not."
+     "Simon French, chief economist at investment bank Panmure Liberum, said there may be a \"pause\" in inflation in November after the recent fall in fuel prices, \"but we already know what's coming in January, which is a big increase in the energy price cap paid by most households\".",
+     "That is \"much more tethered to the gas price, so while petrol and diesel has come down because the global oil price has come down, that hasn't been reflected in gas prices\", he told the BBC's Today programme.",
+     "These still remain higher due to supply concerns, a coming cold winter in Europe and low storage levels, French said."
     ],
-    "link": "https://www.resolutionfoundation.org/comment/budget-2026-special/#:~:text=One%20of%20the%20Chancellor%E2%80%99s%20big%20choices%20was,Treasury%20%28for%20now%20at%20least%29%20is%20not."
+    "link": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo#:~:text=Simon%20French%2C%20chief%20economist%20at%20investment%20bank,Europe%20and%20low%20storage%20levels%2C%20French%20said."
    }
   ],
   "gulf": [
+   {
+    "source": "CNBC Economy",
+    "title": "Iran threatens to retaliate regionwide if its energy sites are hit",
+    "url": "https://www.cnbc.com/2026/12/03/iran-war-trump-hormuz-oil-.html",
+    "date": "2026-12-03",
+    "quote": "Iran threatens to retaliate regionwide if its energy sites are hit. Iran threatened to destroy energy infrastructure across the Middle East if Tehran's own facilities were targeted, as clashes in the region escalated.",
+    "tag": "Escalation",
+    "verified": "publisher feed",
+    "headline": "Iran threatens to retaliate regionwide if its energy sites are hit",
+    "standfirst": "Iran threatened to destroy energy infrastructure across the Middle East if Tehran's own facilities were targeted, as clashes in the region escalated.",
+    "link": "https://www.cnbc.com/2026/12/03/iran-war-trump-hormuz-oil-.html#:~:text=Iran%20threatens%20to%20retaliate%20regionwide%20if%20its%20energy%20sites%20are%20hit"
+   },
    {
     "source": "CNBC Economy",
     "title": "Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade",
@@ -905,18 +893,6 @@
     "headline": "Saudi Arabia shifts Vision 2030 spending amid economic and security pressure",
     "standfirst": "The Kingdom is moving from \"spending and delivery at any cost\" to \"spending and delivery at the right cost,\" Economic Minister Faisal Alibrahim told CNBC.",
     "link": "https://www.cnbc.com/2026/11/28/saudi-arabia-vision-2030-spending.html#:~:text=Saudi%20Arabia%20shifts%20Vision%202030%20spending%20amid%20economic%20and%20security%20pressure"
-   },
-   {
-    "source": "CNBC Economy",
-    "title": "‘Ready for any storm’: UAE minister optimistic on economy as IMF lifts forecast",
-    "url": "https://www.cnbc.com/2026/11/25/uae-iran-war-economy-oil.html",
-    "date": "2026-11-25",
-    "quote": "‘Ready for any storm’: UAE minister optimistic on economy as IMF lifts forecast. The UAE is optimistic about achieving 7%-8% economic growth next year, banking on a \"different\" economic model.",
-    "tag": "Forecast lifted",
-    "verified": "publisher feed",
-    "headline": "‘Ready for any storm’: UAE minister optimistic on economy as IMF lifts forecast",
-    "standfirst": "The UAE is optimistic about achieving 7%-8% economic growth next year, banking on a \"different\" economic model.",
-    "link": "https://www.cnbc.com/2026/11/25/uae-iran-war-economy-oil.html#:~:text=%E2%80%98Ready%20for%20any%20storm%E2%80%99%3A%20UAE%20minister%20optimistic%20on%20economy%20as%20IMF%20lifts%20forecast"
    },
    {
     "source": "The Economist",
@@ -997,19 +973,6 @@
     "link": "https://www.bruegel.org/analysis/ahead-presidential-election-france-first-needs-help-itself-debt#:~:text=Of%20all%20the%20sovereigns%20facing%20rising%20rates%2C,public%20debt%20and%20the%20French%20social%20model."
    },
    {
-    "source": "Bruegel",
-    "title": "Ahead of a presidential election, France first needs to help itself on debt",
-    "url": "https://www.bruegel.org/analysis/ahead-presidential-election-france-first-needs-help-itself-debt",
-    "date": "2026-10-12",
-    "quote": "The French-German spread indicates how much of the bond repricing is specific to France relative to Germany, but the outright yield is the market variable that matters most for debt dynamics. It determines the marginal rate at which France refinances itself and, over time, the effective interest cost on the debt stock. The government now projects the debt-interest bill to rise from €79.2 billion in 2026 to €91.2 billion in 2027. With gross financing needs running into hundreds of billions of euros per year, a persistently higher clearing yield will gradually raise debt-service costs and make an already difficult fiscal adjustment harder.",
-    "tag": "Interest bill €91bn",
-    "verified": "page text",
-    "pieces": [
-     "The French-German spread indicates how much of the bond repricing is specific to France relative to Germany, but the outright yield is the market variable that matters most for debt dynamics. It determines the marginal rate at which France refinances itself and, over time, the effective interest cost on the debt stock. The government now projects the debt-interest bill to rise from €79.2 billion in 2026 to €91.2 billion in 20271. With gross financing needs running into hundreds of billions of euros per year, a persistently higher clearing yield will gradually raise debt-service costs and make an already difficult fiscal adjustment harder."
-    ],
-    "link": "https://www.bruegel.org/analysis/ahead-presidential-election-france-first-needs-help-itself-debt#:~:text=The%20French%2DGerman%20spread%20indicates%20how%20much%20of,make%20an%20already%20difficult%20fiscal%20adjustment%20harder."
-   },
-   {
     "source": "Oxford Economics",
     "title": "Higher Eurozone rates to dent consumer spending, but only slightly",
     "url": "https://www.oxfordeconomics.com/resource/higher-eurozone-rates-to-dent-consumer-spending-but-only-slightly/",
@@ -1022,9 +985,34 @@
      "Despite these pressures, the overall effect on consumer behaviour is expected to be limited, with spending growth forecasted to remain around 1% annually. The resilience of the labour market and household balance sheets will play crucial roles in mitigating potential downturns."
     ],
     "link": "https://www.oxfordeconomics.com/resource/higher-eurozone-rates-to-dent-consumer-spending-but-only-slightly/#:~:text=The%20European%20Central%20Bank%27s%20ongoing%20rate%20hikes%2C,play%20crucial%20roles%20in%20mitigating%20potential%20downturns."
+   },
+   {
+    "source": "Bruegel",
+    "title": "Spare a thought for monetary policy in the ECB jobs race",
+    "url": "https://www.bruegel.org/first-glance/spare-thought-monetary-policy-ecb-jobs-race",
+    "date": "2026-11-05",
+    "quote": "But since 2022, the ECB has had to negotiate dramatic changes. Russia attacked Ukraine, inflation soared and the ECB raised rates ten times, from negative territory all the way to 4%. By 2024, it had to cut again, as economic growth slowed and took inflation with it. Rates settled at about 2% for a year, and then the ECB had to start hiking again. The energy shock from war in the Middle East and other disruptions have pushed inflation up even as growth stays subdued.",
+    "tag": null,
+    "verified": "page text",
+    "pieces": [
+     "But since 2022, the ECB has had to negotiate dramatic changes. Russia attacked Ukraine, inflation soared and the ECB raised rates ten times, from negative territory all the way to 4%. By 2024, it had to cut again, as economic growth slowed and took inflation with it. Rates settled at about 2% for a year, and then the ECB had to start hiking again. The energy shock from war in the Middle East and other disruptions have pushed inflation up even as growth stays subdued."
+    ],
+    "link": "https://www.bruegel.org/first-glance/spare-thought-monetary-policy-ecb-jobs-race#:~:text=But%20since%202022%2C%20the%20ECB%20has%20had,inflation%20up%20even%20as%20growth%20stays%20subdued."
    }
   ],
   "fed": [
+   {
+    "source": "CNBC Economy",
+    "title": "Job openings rose in October to highest level in more than two years",
+    "url": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html",
+    "date": "2026-12-01",
+    "quote": "Job openings rose in October to highest level in more than two years. Available positions rose to 7.74 million, up by 214,000 from September to reach their highest since May 2024.",
+    "tag": "Openings two-year high",
+    "verified": "publisher feed",
+    "headline": "Job openings rose in October to highest level in more than two years",
+    "standfirst": "Available positions rose to 7.74 million, up by 214,000 from September to reach their highest since May 2024.",
+    "link": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html#:~:text=Job%20openings%20rose%20in%20October%20to%20highest%20level%20in%20more%20than%20two%20years"
+   },
    {
     "source": "CNBC Economy",
     "title": "Fed’s preferred inflation gauge accelerated to 3.8% in October, raising the 2027 stakes for the central bank",
@@ -1077,6 +1065,18 @@
     "link": "https://www.oxfordeconomics.com/resource/us-pce-nowcast-broadening-pressures-lock-in-december-rate-hike/#:~:text=Our%20nowcast%20is%20for%20headline%20PCE%20inflation,wage%20growth%20should%20keep%20services%20inflation%20benign."
    },
    {
+    "source": "CNBC Economy",
+    "title": "Private companies added 76,000 jobs in November, close to expectations",
+    "url": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html",
+    "date": "2026-12-02",
+    "quote": "Private companies added 76,000 jobs in November, close to expectations. The ADP report serves as a precursor for the nonfarm payrolls count that the Bureau of Labor Statistics will release Friday.",
+    "tag": null,
+    "verified": "publisher feed",
+    "headline": "Private companies added 76,000 jobs in November, close to expectations",
+    "standfirst": "The ADP report serves as a precursor for the nonfarm payrolls count that the Bureau of Labor Statistics will release Friday.",
+    "link": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html#:~:text=Private%20companies%20added%2076%2C000%20jobs%20in%20November%2C%20close%20to%20expectations"
+   },
+   {
     "source": "Tax Foundation",
     "title": "Higher Deficits, Lower Tariff Revenue: Revisiting the CBO FY 2026 Baseline",
     "url": "https://taxfoundation.org/blog/cbo-baseline-deficits-tariff-revenue/",
@@ -1088,19 +1088,6 @@
      "Nominal GDP reached $32.2 trillion in FY 2026, about 1.1 percent higher than the CBO’s projected $31.9 trillion and about 5.8 percent higher than the prior year. Most of the growth in nominal GDP was due to inflation. Real GDP grew 2.3 percent in FY 2026, matching the CBO’s projected growth rate, while inflation as measured by the GDP price index averaged 3.4 percent, significantly more than the CBO’s projected 2.8 percent. Other measures of inflation, based on the PCE and CPI indices, also came in higher than projected."
     ],
     "link": "https://taxfoundation.org/blog/cbo-baseline-deficits-tariff-revenue/#:~:text=Nominal%20GDP%20reached%20%2432.2%20trillion%20in%20FY,indices%2C%20also%20came%20in%20higher%20than%20projected."
-   },
-   {
-    "source": "Bruegel",
-    "title": "A constrained Trump is good news for the world economy",
-    "url": "https://www.bruegel.org/first-glance/constrained-trump-good-news-world-economy",
-    "date": "2026-11-05",
-    "quote": "The third impact of the midterm results is the least visible but probably the most important. Kevin Warsh was confirmed as Federal Reserve chair in May without Democrat support as Democrats remained wary of a White House that has made no secret of wanting lower rates. With the Senate now in Democrat hands, it will be more difficult for Trump to fill the Fed board with loyalists, or to remove sitting governors. That should help anchor US inflation expectations and the term premium on Treasuries. The dollar remains the backbone of global finance and a credible Fed is therefore a global public good, not a domestic US matter.",
-    "tag": null,
-    "verified": "page text",
-    "pieces": [
-     "The third impact of the midterm results is the least visible but probably the most important. Kevin Warsh was confirmed as Federal Reserve chair in May without Democrat support as Democrats remained wary of a White House that has made no secret of wanting lower rates. With the Senate now in Democrat hands, it will be more difficult for Trump to fill the Fed board with loyalists, or to remove sitting governors. That should help anchor US inflation expectations and the term premium on Treasuries. The dollar remains the backbone of global finance and a credible Fed is therefore a global public good, not a domestic US matter."
-    ],
-    "link": "https://www.bruegel.org/first-glance/constrained-trump-good-news-world-economy#:~:text=The%20third%20impact%20of%20the%20midterm%20results,public%20good%2C%20not%20a%20domestic%20US%20matter."
    }
   ],
   "ust": [
@@ -1338,65 +1325,17 @@
     "link": "https://www.bbc.co.uk/news/articles/c6jreyqgw4e9o#:~:text=The%20agreements%20announced%20on%20Friday%20included%20scrapping,from%20Brussels%20rather%20than%20a%20rule%20maker."
    },
    {
-    "source": "BBC Business",
-    "title": "Typical energy bill forecast to go up by £443 a year from January as inflation rate rises again",
-    "url": "https://www.bbc.co.uk/news/articles/cmy498kdkx3xo",
-    "date": "2026-11-18",
-    "quote": "But the ONS said price inflation in restaurants and cafes had slowed last month, and that prices had fallen on average for hotels. […] And food price inflation rose by 0.9%, the slowest pace in five years.",
-    "tag": "Slowest in five years",
-    "verified": "page text",
-    "pieces": [
-     "But the ONS said price inflation in restaurants and cafes had slowed last month, and that prices had fallen on average for hotels.",
-     "And food price inflation rose by 0.9%, the slowest pace in five years."
-    ],
-    "link": "https://www.bbc.co.uk/news/articles/cmy498kdkx3xo#:~:text=But%20the%20ONS%20said%20price%20inflation%20in,0.9%25%2C%20the%20slowest%20pace%20in%20five%20years."
-   },
-   {
-    "source": "BBC Business",
-    "title": "Typical energy bill forecast to go up by £443 a year from January as inflation rate rises again",
-    "url": "https://www.bbc.co.uk/news/articles/cmy498kdkx3xo",
-    "date": "2026-11-18",
-    "quote": "Grant Fitzner, chief economist at the ONS, said fuel prices were \"once again a major contributor\" to the increase in the inflation rate in October. […] Rising energy prices can lead to more expensive food and staples for consumers if businesses pass on higher costs. […] Earlier this month, the Bank of England said there had been \"limited evidence\" of this, with some firms absorbing cost increases and accepting lower profit margins. […] But Fitzner said on Wednesday: \"Annual costs of both raw materials and goods leaving factories continue to climb, driven by higher crude oil and petrol prices, respectively.\"",
+    "source": "Bruegel",
+    "title": "As Lagarde steps down from the ECB, climate risks remain monetary risks",
+    "url": "https://www.bruegel.org/first-glance/lagarde-steps-down-ecb-climate-risks-remain-monetary-risks",
+    "date": "2026-11-10",
+    "quote": "First is the space between core and headline inflation. Energy and food prices, on top of core inflation, constitute the headline target. The 2022 energy crisis raised inflation in more energy-intensive economies, while the summer heatwave of 2022 added 0.43-0.93 percentage points to food inflation, which persisted for a year. Food items are the largest category impacting consumer expectations, which can seep through to core inflation and have persistent second-round effects. With more frequent shocks, the gap between core and headline inflation is set to become more prominent.",
     "tag": null,
     "verified": "page text",
     "pieces": [
-     "Grant Fitzner, chief economist at the ONS, said fuel prices were \"once again a major contributor\" to the increase in the inflation rate in October.",
-     "Rising energy prices can lead to more expensive food and staples for consumers if businesses pass on higher costs.",
-     "Earlier this month, the Bank of England said there had been \"limited evidence\" of this, with some firms absorbing cost increases and accepting lower profit margins.",
-     "But Fitzner said on Wednesday: \"Annual costs of both raw materials and goods leaving factories continue to climb, driven by higher crude oil and petrol prices, respectively.\""
+     "First is the space between core and headline inflation. Energy and food prices, on top of core inflation, constitute the headline target. The 2022 energy crisis raised inflation in more energy-intensive economies, while the summer heatwave of 2022 added 0.43-0.93 percentage points to food inflation, which persisted for a year. Food items are the largest category impacting consumer expectations, which can seep through to core inflation and have persistent second-round effects. With more frequent shocks, the gap between core and headline inflation is set to become more prominent."
     ],
-    "link": "https://www.bbc.co.uk/news/articles/cmy498kdkx3xo#:~:text=Grant%20Fitzner%2C%20chief%20economist%20at%20the%20ONS%2C,higher%20crude%20oil%20and%20petrol%20prices%2C%20respectively.%22"
-   },
-   {
-    "source": "BBC Business",
-    "title": "Heating bills, chocolate and cat food: What the inflation figures mean for you",
-    "url": "https://www.bbc.co.uk/news/articles/ckq6eg55n221o",
-    "date": "2026-11-18",
-    "quote": "While the rate of inflation in general was 3.6% in the year to October, food prices only went up by 0.9%. […] So why the difference? […] It is partly the result of intense competition between the supermarkets. Like many retailers, they are facing higher costs but are not passing that onto their customers in full. […] There may be some scars from the recent cost-of-living spike here. Shoppers suffered a period during the big rise in inflation in 2022-23 when food prices rocketed. […] Those higher prices are embedded. While food prices overall aren't coming down now, they aren't rising anywhere near as fast as back then.",
-    "tag": null,
-    "verified": "page text",
-    "pieces": [
-     "While the rate of inflation in general was 3.6% in the year to October, food prices only went up by 0.9%.",
-     "So why the difference?",
-     "It is partly the result of intense competition between the supermarkets. Like many retailers, they are facing higher costs but are not passing that onto their customers in full.",
-     "There may be some scars from the recent cost-of-living spike here. Shoppers suffered a period during the big rise in inflation in 2022-23 when food prices rocketed.",
-     "Those higher prices are embedded. While food prices overall aren't coming down now, they aren't rising anywhere near as fast as back then."
-    ],
-    "link": "https://www.bbc.co.uk/news/articles/ckq6eg55n221o#:~:text=While%20the%20rate%20of%20inflation%20in%20general,anywhere%20near%20as%20fast%20as%20back%20then."
-   },
-   {
-    "source": "BBC Business",
-    "title": "Heating bills, chocolate and cat food: What the inflation figures mean for you",
-    "url": "https://www.bbc.co.uk/news/articles/ckq6eg55n221o",
-    "date": "2026-11-18",
-    "quote": "Should high energy and fuel costs - which are driving the rising rate of inflation - persist, there are questions over whether the cost of producing and transporting food also goes up, and the chances of that higher cost being passed on to consumers are greater. […] Economists have been closely studying whether there are any signs of those so-called second-round effects - where an initial price shock spreads to wages, services and broader consumer prices. So far, there are relatively few.",
-    "tag": null,
-    "verified": "page text",
-    "pieces": [
-     "Should high energy and fuel costs - which are driving the rising rate of inflation - persist, there are questions over whether the cost of producing and transporting food also goes up, and the chances of that higher cost being passed on to consumers are greater.",
-     "Economists have been closely studying whether there are any signs of those so-called second-round effects - where an initial price shock spreads to wages, services and broader consumer prices. So far, there are relatively few."
-    ],
-    "link": "https://www.bbc.co.uk/news/articles/ckq6eg55n221o#:~:text=Should%20high%20energy%20and%20fuel%20costs%20%2D,prices.%20So%20far%2C%20there%20are%20relatively%20few."
+    "link": "https://www.bruegel.org/first-glance/lagarde-steps-down-ecb-climate-risks-remain-monetary-risks#:~:text=First%20is%20the%20space%20between%20core%20and,inflation%20is%20set%20to%20become%20more%20prominent."
    }
   ],
   "fiscal": [
