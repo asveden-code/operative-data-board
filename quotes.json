@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T12:31Z",
+ "generated_at": "2026-12-04T11:18Z",
  "window_days": {
   "press": 14,
   "think_tanks": 60
@@ -18,6 +18,21 @@
  ],
  "quotes": {
   "gdp": [
+   {
+    "source": "BBC Business",
+    "title": "OECD upgrades UK growth outlook but  says inflation risks remain",
+    "url": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo",
+    "date": "2026-12-04",
+    "quote": "In September, the OECD said it expected UK growth this year to be just 1.1%, so the new 1.6% prediction is a marked upgrade. […] Next year growth is expected to reach 1.2%, while in 2028 it could inch up to 1.3%, the OECD said, helped by global investment in AI. […] The OECD outlook aligns with predictions from the Bank of England but is stronger than the current forecast from the Office for Budget Responsibility, which expects growth of 1.2% in 2026 and 1% in 2027.",
+    "tag": "Upgrade to 1.6%",
+    "verified": "page text",
+    "pieces": [
+     "In September, the OECD said it expected UK growth this year to be just 1.1%, so the new 1.6% prediction is a marked upgrade.",
+     "Next year growth is expected to reach 1.2%, while in 2028 it could inch up to 1.3%, the OECD said, helped by global investment in AI.",
+     "The OECD outlook aligns with predictions from the Bank of England but is stronger than the current forecast from the Office for Budget Responsibility, which expects growth of 1.2% in 2026 and 1% in 2027."
+    ],
+    "link": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo#:~:text=In%20September%2C%20the%20OECD%20said%20it%20expected,1.2%25%20in%202026%20and%201%25%20in%202027."
+   },
    {
     "source": "Oxford Economics",
     "title": "UK Key Themes 2027",
@@ -101,19 +116,6 @@
      "And getting inflation down won’t come cheap. In the Bank’s forecast, it hikes interest rates to nearly 5 per cent (although it has been at pains to stress that this is not a guide to future policy). Higher rates mean that growth is now expected to average a feeble 1.1 per cent annual pace over the next two years. More inflation and less growth add up to a nasty outlook for pay. Private-sector earnings are forecast to fall by 0.5 per cent in real terms next year, meaning the average worker in 2027 is set to be paid £390 less in real terms than they were in 2025."
     ],
     "link": "https://www.resolutionfoundation.org/comment/ignore-the-rate-rise-worry-about-the-forecast/#:~:text=The%20bigger%20story%20this%20week%20wasn%E2%80%99t%20the,real%20terms%20than%20they%20were%20in%202025."
-   },
-   {
-    "source": "NIESR",
-    "title": "Are We In The ‘Foothills’ Of AI-Driven Growth?",
-    "url": "https://niesr.ac.uk/blog/are-we-foothills-ai-driven-growth",
-    "date": "2026-11-13",
-    "quote": "The first place to look for the effect of AI is in the investment needed for its infrastructure. Spending on data centres, servers, semiconductors, connections to the power grid, and the software itself should show up as a boost to investment. In that context, it’s encouraging that investment has been strong in recent quarters – contributing around half of GDP growth in Q3. More compellingly, if we look at the assets that are being invested in – as shown in Figure 1 – it’s ICT equipment and buildings where investment is concentrated. So this picture is at least consistent with a growth bump from AI investment, albeit this is very much circumstantial evidence. It’s also important to stress that the contribution to UK GDP will depend on the extent to which this new infrastructure is imported, and how much is produced at home and in that context, it’s striking that net trade was a drag on GDP in the latest data. This is something that we should expect to continue.",
-    "tag": null,
-    "verified": "page text",
-    "pieces": [
-     "The first place to look for the effect of AI is in the investment needed for its infrastructure. Spending on data centres, servers, semiconductors, connections to the power grid, and the software itself should show up as a boost to investment. In that context, it’s encouraging that investment has been strong in recent quarters – contributing around half of GDP growth in Q3. More compellingly, if we look at the assets that are being invested in – as shown in Figure 1 – it’s ICT equipment and buildings where investment is concentrated. So this picture is at least consistent with a growth bump from AI investment, albeit this is very much circumstantial evidence. It’s also important to stress that the contribution to UK GDP will depend on the extent to which this new infrastructure is imported, and how much is produced at home and in that context, it’s striking that net trade was a drag on GDP in the latest data. This is something that we should expect to continue."
-    ],
-    "link": "https://niesr.ac.uk/blog/are-we-foothills-ai-driven-growth#:~:text=The%20first%20place%20to%20look%20for%20the,something%20that%20we%20should%20expect%20to%20continue."
    }
   ],
   "unemp": [
@@ -354,6 +356,23 @@
   ],
   "boe": [
    {
+    "source": "BBC Business",
+    "title": "OECD upgrades UK growth outlook but  says inflation risks remain",
+    "url": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo",
+    "date": "2026-12-04",
+    "quote": "The OECD outlook aligns with predictions from the Bank of England but is stronger than the current forecast from the Office for Budget Responsibility, which expects growth of 1.2% in 2026 and 1% in 2027. […] The organisation also expects the Bank of England to raise interest rates to 4.25% next year before beginning a gradual easing cycle, falling to 4.0% by the end of next year and then to 3.75% during the second half of 2028. […] It expects UK growth to recover to 1.3% in 2028 as inflation eases and rates fall. […] Interest rates rose in early November for the first time in more than three years and the Bank of England has signalled a further increase is likely unless the US-Iran war is resolved. […] The OECD warned that interest rates should remain restrictive until policymakers are confident inflation is moving sustainably back towards target.",
+    "tag": "OECD: rates to 4.25%",
+    "verified": "page text",
+    "pieces": [
+     "The OECD outlook aligns with predictions from the Bank of England but is stronger than the current forecast from the Office for Budget Responsibility, which expects growth of 1.2% in 2026 and 1% in 2027.",
+     "The organisation also expects the Bank of England to raise interest rates to 4.25% next year before beginning a gradual easing cycle, falling to 4.0% by the end of next year and then to 3.75% during the second half of 2028.",
+     "It expects UK growth to recover to 1.3% in 2028 as inflation eases and rates fall.",
+     "Interest rates rose in early November for the first time in more than three years and the Bank of England has signalled a further increase is likely unless the US-Iran war is resolved.",
+     "The OECD warned that interest rates should remain restrictive until policymakers are confident inflation is moving sustainably back towards target."
+    ],
+    "link": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo#:~:text=The%20OECD%20outlook%20aligns%20with%20predictions%20from,inflation%20is%20moving%20sustainably%20back%20towards%20target."
+   },
+   {
     "source": "NIESR",
     "title": "How Worried Is The MPC About The Risk Of ‘Sticky’ Inflation?",
     "url": "https://niesr.ac.uk/blog/how-worried-mpc-about-risk-sticky-inflation",
@@ -422,6 +441,20 @@
    }
   ],
   "cpi": [
+   {
+    "source": "BBC Business",
+    "title": "OECD upgrades UK growth outlook but  says inflation risks remain",
+    "url": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo",
+    "date": "2026-12-04",
+    "quote": "UK prices would rise at a rate of 3.9% next year, the OECD report said. […] Among G7 countries, only Italy, with inflation of 4.2%, was projected to have higher inflation in 2027, while Germany (3.4%) is also above most peers. The US, Canada and France are clustered around the mid 2% range, while Japan is expected to have by far the lowest inflation at 1.5%.",
+    "tag": "Inflation 3.9% in 2027",
+    "verified": "page text",
+    "pieces": [
+     "UK prices would rise at a rate of 3.9% next year, the OECD report said.",
+     "Among G7 countries, only Italy, with inflation of 4.2%, was projected to have higher inflation in 2027, while Germany (3.4%) is also above most peers. The US, Canada and France are clustered around the mid 2% range, while Japan is expected to have by far the lowest inflation at 1.5%."
+    ],
+    "link": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo#:~:text=UK%20prices%20would%20rise%20at%20a%20rate,by%20far%20the%20lowest%20inflation%20at%201.5%25."
+   },
    {
     "source": "BBC Business",
     "title": "Petrol prices fall 16p in November in biggest monthly drop on record",
@@ -512,19 +545,6 @@
      "And getting inflation down won’t come cheap. In the Bank’s forecast, it hikes interest rates to nearly 5 per cent (although it has been at pains to stress that this is not a guide to future policy). Higher rates mean that growth is now expected to average a feeble 1.1 per cent annual pace over the next two years. More inflation and less growth add up to a nasty outlook for pay. Private-sector earnings are forecast to fall by 0.5 per cent in real terms next year, meaning the average worker in 2027 is set to be paid £390 less in real terms than they were in 2025."
     ],
     "link": "https://www.resolutionfoundation.org/comment/ignore-the-rate-rise-worry-about-the-forecast/#:~:text=The%20bigger%20story%20this%20week%20wasn%E2%80%99t%20the,real%20terms%20than%20they%20were%20in%202025."
-   },
-   {
-    "source": "NIESR",
-    "title": "How Worried Is The MPC About The Risk Of ‘Sticky’ Inflation?",
-    "url": "https://niesr.ac.uk/blog/how-worried-mpc-about-risk-sticky-inflation",
-    "date": "2026-11-06",
-    "quote": "Start with the central projection. It is conditioned on the path for Bank Rate implied by market prices, which rises to 4.9 per cent by the end of 2027 and is still 4.7 per cent at the end of 2029. On that path, CPI inflation peaks at around 5 per cent next summer, returns rapidly to the 2 per cent target in the second half of 2028 and ends the forecast at 1.8 per cent, with output about 1 per cent below potential throughout (Figure 1).",
-    "tag": "Peak near 5%",
-    "verified": "page text",
-    "pieces": [
-     "Start with the central projection. It is conditioned on the path for Bank Rate implied by market prices, which rises to 4.9 per cent by the end of 2027 and is still 4.7 per cent at the end of 2029. On that path, CPI inflation peaks at around 5 per cent next summer, returns rapidly to the 2 per cent target in the second half of 2028 and ends the forecast at 1.8 per cent, with output about 1 per cent below potential throughout (Figure 1)."
-    ],
-    "link": "https://niesr.ac.uk/blog/how-worried-mpc-about-risk-sticky-inflation#:~:text=Start%20with%20the%20central%20projection.%20It%20is,per%20cent%20below%20potential%20throughout%20%28Figure%201%29."
    }
   ],
   "gilt": [
@@ -704,18 +724,17 @@
     "link": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html#:~:text=Iran%20war%20could%20shatter%20rising%20expectations%20of%20surplus%20oil%20supply%20in%20coming%20months"
    },
    {
-    "source": "Oxford Economics",
-    "title": "GCC recovery tracker shows worsening conditions",
-    "url": "https://www.oxfordeconomics.com/resource/gcc-recovery-tracker-shows-worsening-conditions/",
-    "date": "2026-11-26",
-    "quote": "GCC recovery conditions have deteriorated significantly, with the recovery tracker index dropping by 15 points to 36.6 in October, its lowest since March. This decline aligns with a revised growth forecast of 4.6% for next year, 0.9 percentage points lower than previously anticipated. […] The index’s downturn is attributed to rising bond spreads, falling equity prices, and disruptions in flight arrivals, particularly following attacks on Saudi Arabia’s infrastructure. Although Saudi oil production increased by 11.9% to 10 million barrels per day, the overall recovery remains fragile, with trade and energy flows at risk from potential conflict escalation.",
-    "tag": "Saudi output 10m b/d",
+    "source": "Bruegel",
+    "title": "How to ensure European energy security beyond the current crisis",
+    "url": "https://www.bruegel.org/policy-brief/how-ensure-european-energy-security-beyond-current-crisis",
+    "date": "2026-12-02",
+    "quote": "The 2026 Iran crisis shows how hard it can be to respect agreed thresholds. In March, IEA members agreed to release a record 400 million barrels of oil in response to rising prices. Many European countries released slowly at first but, as diesel prices hit records in October, US pressure led the G7 to commit to accelerate releases despite no evidence of a physical shortage (the Commission described the aim as being to bring down prices). Each release that is used to manage prices shrinks the buffer left for genuine unavailability of oil, and teaches market participants that the state will absorb the shock (Mramor et al, 2026).",
+    "tag": null,
     "verified": "page text",
     "pieces": [
-     "GCC recovery conditions have deteriorated significantly, with the recovery tracker index dropping by 15 points to 36.6 in October, its lowest since March. This decline aligns with a revised growth forecast of 4.6% for next year, 0.9 percentage points lower than previously anticipated.",
-     "The index’s downturn is attributed to rising bond spreads, falling equity prices, and disruptions in flight arrivals, particularly following attacks on Saudi Arabia’s infrastructure. Although Saudi oil production increased by 11.9% to 10 million barrels per day, the overall recovery remains fragile, with trade and energy flows at risk from potential conflict escalation."
+     "The 2026 Iran crisis shows how hard it can be to respect agreed thresholds. In March, IEA members agreed to release a record 400 million barrels of oil in response to rising prices. Many European countries released slowly at first but, as diesel prices hit records in October, US pressure led the G7 to commit to accelerate releases despite no evidence of a physical shortage (the Commission described the aim as being to bring down prices)24. Each release that is used to manage prices shrinks the buffer left for genuine unavailability of oil, and teaches market participants that the state will absorb the shock (Mramor et al, 2026)."
     ],
-    "link": "https://www.oxfordeconomics.com/resource/gcc-recovery-tracker-shows-worsening-conditions/#:~:text=GCC%20recovery%20conditions%20have%20deteriorated%20significantly%2C%20with,flows%20at%20risk%20from%20potential%20conflict%20escalation."
+    "link": "https://www.bruegel.org/policy-brief/how-ensure-european-energy-security-beyond-current-crisis#:~:text=The%202026%20Iran%20crisis%20shows%20how%20hard,absorb%20the%20shock%20%28Mramor%20et%20al%2C%202026%29."
    }
   ],
   "gas": [
@@ -804,19 +823,17 @@
     "link": "https://www.cnbc.com/2026/11/21/polar-vortex-europe-gas-prices.html#:~:text=An%20early%20breakdown%20in%20the%20polar%20vortex%20is%20threatening%20already%20depleted%20gas%20stocks"
    },
    {
-    "source": "BBC Business",
-    "title": "Petrol prices fall 16p in November in biggest monthly drop on record",
-    "url": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo",
-    "date": "2026-12-03",
-    "quote": "Simon French, chief economist at investment bank Panmure Liberum, said there may be a \"pause\" in inflation in November after the recent fall in fuel prices, \"but we already know what's coming in January, which is a big increase in the energy price cap paid by most households\". […] That is \"much more tethered to the gas price, so while petrol and diesel has come down because the global oil price has come down, that hasn't been reflected in gas prices\", he told the BBC's Today programme. […] These still remain higher due to supply concerns, a coming cold winter in Europe and low storage levels, French said.",
+    "source": "Bruegel",
+    "title": "How to ensure European energy security beyond the current crisis",
+    "url": "https://www.bruegel.org/policy-brief/how-ensure-european-energy-security-beyond-current-crisis",
+    "date": "2026-12-02",
+    "quote": "Meanwhile, the supply flexibility available to Europe has narrowed. EU gas supply has become more concentrated since 2023 after the forced diversification away from Russia in 2022 (Figure 2) and reduced domestic production in the Netherlands and the United Kingdom. Liquefied natural gas (LNG) and storage are the main short-term buffers, but market incentives to store are not guaranteed: in 2026, an unfavourable summer-winter price spread weakened the incentive to fill storage (ACER, 2026).",
     "tag": null,
     "verified": "page text",
     "pieces": [
-     "Simon French, chief economist at investment bank Panmure Liberum, said there may be a \"pause\" in inflation in November after the recent fall in fuel prices, \"but we already know what's coming in January, which is a big increase in the energy price cap paid by most households\".",
-     "That is \"much more tethered to the gas price, so while petrol and diesel has come down because the global oil price has come down, that hasn't been reflected in gas prices\", he told the BBC's Today programme.",
-     "These still remain higher due to supply concerns, a coming cold winter in Europe and low storage levels, French said."
+     "Meanwhile, the supply flexibility available to Europe has narrowed. EU gas supply has become more concentrated since 2023 after the forced diversification away from Russia in 2022 (Figure 2) and reduced domestic production in the Netherlands and the United Kingdom6. Liquefied natural gas (LNG) and storage are the main short-term buffers, but market incentives to store are not guaranteed: in 2026, an unfavourable summer-winter price spread weakened the incentive to fill storage (ACER, 2026)."
     ],
-    "link": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo#:~:text=Simon%20French%2C%20chief%20economist%20at%20investment%20bank,Europe%20and%20low%20storage%20levels%2C%20French%20said."
+    "link": "https://www.bruegel.org/policy-brief/how-ensure-european-energy-security-beyond-current-crisis#:~:text=Meanwhile%2C%20the%20supply%20flexibility%20available%20to%20Europe,the%20incentive%20to%20fill%20storage%20%28ACER%2C%202026%29."
    }
   ],
   "gulf": [
@@ -909,6 +926,19 @@
   ],
   "ecb": [
    {
+    "source": "Bruegel",
+    "title": "Eurosystem losses on interest payments to banks and what to do about them",
+    "url": "https://www.bruegel.org/analysis/eurosystem-losses-interest-payments-banks-and-what-do-about-them",
+    "date": "2026-12-03",
+    "quote": "Since 2022, when interest rate hikes hit a balance sheet enlarged by quantitative easing (QE), the Eurosystem, which groups the European Central Bank and the central banks of euro-area countries, has been posting losses. This is primarily down to interest payments on the excess reserves banks hold with the Eurosystem. The scale of transfers is significant. At the current 2.5 percent deposit facility rate and with about €2.1 trillion in excess reserves, we estimate that the Eurosystem pays commercial banks about €53 billion per year.",
+    "tag": "€53bn a year to banks",
+    "verified": "page text",
+    "pieces": [
+     "Since 2022, when interest rate hikes hit a balance sheet enlarged by quantitative easing (QE), the Eurosystem, which groups the European Central Bank and the central banks of euro-area countries, has been posting losses. This is primarily down to interest payments on the excess reserves banks hold with the Eurosystem. The scale of transfers is significant. At the current 2.5 percent deposit facility rate and with about €2.1 trillion in excess reserves, we estimate that the Eurosystem pays commercial banks about €53 billion per year."
+    ],
+    "link": "https://www.bruegel.org/analysis/eurosystem-losses-interest-payments-banks-and-what-do-about-them#:~:text=Since%202022%2C%20when%20interest%20rate%20hikes%20hit,commercial%20banks%20about%20%E2%82%AC53%20billion%20per%20year."
+   },
+   {
     "source": "CNBC Economy",
     "title": "Euro zone inflation eases from three-year high — but rate hike still looms",
     "url": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
@@ -985,19 +1015,6 @@
      "Despite these pressures, the overall effect on consumer behaviour is expected to be limited, with spending growth forecasted to remain around 1% annually. The resilience of the labour market and household balance sheets will play crucial roles in mitigating potential downturns."
     ],
     "link": "https://www.oxfordeconomics.com/resource/higher-eurozone-rates-to-dent-consumer-spending-but-only-slightly/#:~:text=The%20European%20Central%20Bank%27s%20ongoing%20rate%20hikes%2C,play%20crucial%20roles%20in%20mitigating%20potential%20downturns."
-   },
-   {
-    "source": "Bruegel",
-    "title": "Spare a thought for monetary policy in the ECB jobs race",
-    "url": "https://www.bruegel.org/first-glance/spare-thought-monetary-policy-ecb-jobs-race",
-    "date": "2026-11-05",
-    "quote": "But since 2022, the ECB has had to negotiate dramatic changes. Russia attacked Ukraine, inflation soared and the ECB raised rates ten times, from negative territory all the way to 4%. By 2024, it had to cut again, as economic growth slowed and took inflation with it. Rates settled at about 2% for a year, and then the ECB had to start hiking again. The energy shock from war in the Middle East and other disruptions have pushed inflation up even as growth stays subdued.",
-    "tag": null,
-    "verified": "page text",
-    "pieces": [
-     "But since 2022, the ECB has had to negotiate dramatic changes. Russia attacked Ukraine, inflation soared and the ECB raised rates ten times, from negative territory all the way to 4%. By 2024, it had to cut again, as economic growth slowed and took inflation with it. Rates settled at about 2% for a year, and then the ECB had to start hiking again. The energy shock from war in the Middle East and other disruptions have pushed inflation up even as growth stays subdued."
-    ],
-    "link": "https://www.bruegel.org/first-glance/spare-thought-monetary-policy-ecb-jobs-race#:~:text=But%20since%202022%2C%20the%20ECB%20has%20had,inflation%20up%20even%20as%20growth%20stays%20subdued."
    }
   ],
   "fed": [
@@ -1066,6 +1083,18 @@
    },
    {
     "source": "CNBC Economy",
+    "title": "The big November jobs report will be released Friday. Here's what to expect",
+    "url": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
+    "date": "2026-12-03",
+    "quote": "The big November jobs report will be released Friday. Here's what to expect. Nonfarm payrolls likely expanded by 86,000 during the month, following the October surge of 165,000.",
+    "tag": null,
+    "verified": "publisher feed",
+    "headline": "The big November jobs report will be released Friday. Here's what to expect",
+    "standfirst": "Nonfarm payrolls likely expanded by 86,000 during the month, following the October surge of 165,000.",
+    "link": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html#:~:text=The%20big%20November%20jobs%20report%20will%20be%20released%20Friday.%20Here%27s%20what%20to%20expect"
+   },
+   {
+    "source": "CNBC Economy",
     "title": "Private companies added 76,000 jobs in November, close to expectations",
     "url": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html",
     "date": "2026-12-02",
@@ -1075,19 +1104,6 @@
     "headline": "Private companies added 76,000 jobs in November, close to expectations",
     "standfirst": "The ADP report serves as a precursor for the nonfarm payrolls count that the Bureau of Labor Statistics will release Friday.",
     "link": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html#:~:text=Private%20companies%20added%2076%2C000%20jobs%20in%20November%2C%20close%20to%20expectations"
-   },
-   {
-    "source": "Tax Foundation",
-    "title": "Higher Deficits, Lower Tariff Revenue: Revisiting the CBO FY 2026 Baseline",
-    "url": "https://taxfoundation.org/blog/cbo-baseline-deficits-tariff-revenue/",
-    "date": "2026-12-01",
-    "quote": "Nominal GDP reached $32.2 trillion in FY 2026, about 1.1 percent higher than the CBO’s projected $31.9 trillion and about 5.8 percent higher than the prior year. Most of the growth in nominal GDP was due to inflation. Real GDP grew 2.3 percent in FY 2026, matching the CBO’s projected growth rate, while inflation as measured by the GDP price index averaged 3.4 percent, significantly more than the CBO’s projected 2.8 percent. Other measures of inflation, based on the PCE and CPI indices, also came in higher than projected.",
-    "tag": null,
-    "verified": "page text",
-    "pieces": [
-     "Nominal GDP reached $32.2 trillion in FY 2026, about 1.1 percent higher than the CBO’s projected $31.9 trillion and about 5.8 percent higher than the prior year. Most of the growth in nominal GDP was due to inflation. Real GDP grew 2.3 percent in FY 2026, matching the CBO’s projected growth rate, while inflation as measured by the GDP price index averaged 3.4 percent, significantly more than the CBO’s projected 2.8 percent. Other measures of inflation, based on the PCE and CPI indices, also came in higher than projected."
-    ],
-    "link": "https://taxfoundation.org/blog/cbo-baseline-deficits-tariff-revenue/#:~:text=Nominal%20GDP%20reached%20%2432.2%20trillion%20in%20FY,indices%2C%20also%20came%20in%20higher%20than%20projected."
    }
   ],
   "ust": [
@@ -1340,22 +1356,6 @@
   ],
   "fiscal": [
    {
-    "source": "BBC Business",
-    "title": "Below-inflation public sector pay would be a 'disgrace', union says",
-    "url": "https://www.bbc.co.uk/news/articles/cw8083nzje0jo",
-    "date": "2026-12-01",
-    "quote": "Government departments have been calculating how big a pay increase they might be able to afford for workers from within their own budgets next year. […] The Treasury's evidence to the pay review bodies, published last week, said those figures were all between 2.3% and 2.4% - below the current CPI inflation rate, which rose to 3.6% in the year to October. […] The Office for Budget Responsibility forecasts inflation will be 3.1% for the 2027-28 financial year, before falling to 2% the following year. […] The Treasury said no extra funding would be available, and warned departments that increases beyond what they could afford would put further pressure on already strained budgets, and could see cuts to jobs or frontline services.",
-    "tag": "No extra funding",
-    "verified": "page text",
-    "pieces": [
-     "Government departments have been calculating how big a pay increase they might be able to afford for workers from within their own budgets next year.",
-     "The Treasury's evidence to the pay review bodies, published last week, said those figures were all between 2.3% and 2.4% - below the current CPI inflation rate, which rose to 3.6% in the year to October.",
-     "The Office for Budget Responsibility forecasts inflation will be 3.1% for the 2027-28 financial year, before falling to 2% the following year.",
-     "The Treasury said no extra funding would be available, and warned departments that increases beyond what they could afford would put further pressure on already strained budgets, and could see cuts to jobs or frontline services."
-    ],
-    "link": "https://www.bbc.co.uk/news/articles/cw8083nzje0jo#:~:text=Government%20departments%20have%20been%20calculating%20how%20big,see%20cuts%20to%20jobs%20or%20frontline%20services."
-   },
-   {
     "source": "Oxford Economics",
     "title": "UK Key Themes 2027",
     "url": "https://www.oxfordeconomics.com/resource/uk-key-themes-2027/",
@@ -1436,6 +1436,20 @@
     "tag": "56% chance on rule",
     "verified": "page text",
     "link": "https://www.instituteforgovernment.org.uk/comment/john-healeys-underwhelming-budget#:~:text=Many%20small%20changes%20could%20have%20cumulated%20to,down%20from%2059%25%20at%20the%20last%20budget."
+   },
+   {
+    "source": "BBC Business",
+    "title": "OECD upgrades UK growth outlook but  says inflation risks remain",
+    "url": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo",
+    "date": "2026-12-04",
+    "quote": "The OECD said \"shock after shock\" had added to public debt in many countries at a time when borrowing costs were increasing, and that governments should ensure support measures, such as help with energy bills, were well-targeted and included a defined end date or \"sunset clause\". […] Government support and the shift to alternative energy supplies had cushioned the shock of the Middle East conflict on the global economy this year, with AI investment helping to boost growth, particularly in the US. But buffers were \"now wearing thin\", it said.",
+    "tag": null,
+    "verified": "page text",
+    "pieces": [
+     "The OECD said \"shock after shock\" had added to public debt in many countries at a time when borrowing costs were increasing, and that governments should ensure support measures, such as help with energy bills, were well-targeted and included a defined end date or \"sunset clause\".",
+     "Government support and the shift to alternative energy supplies had cushioned the shock of the Middle East conflict on the global economy this year, with AI investment helping to boost growth, particularly in the US. But buffers were \"now wearing thin\", it said."
+    ],
+    "link": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo#:~:text=The%20OECD%20said%20%22shock%20after%20shock%22%20had,buffers%20were%20%22now%20wearing%20thin%22%2C%20it%20said."
    }
   ],
   "tariff": [
