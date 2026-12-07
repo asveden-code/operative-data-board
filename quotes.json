@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T07:47Z",
+ "generated_at": "2026-12-07T10:15Z",
  "window_days": {
   "press": 14,
   "think_tanks": 60
@@ -628,6 +628,21 @@
   ],
   "brent": [
    {
+    "source": "BBC Business",
+    "title": "Warning ticket prices will rise if more budget airlines collapse",
+    "url": "https://www.bbc.co.uk/news/articles/cklyew7pg22go",
+    "date": "2026-12-07",
+    "quote": "The catalyst for Norse Atlantic's failure was a steep and sustained increase in the cost of aviation fuel this year, as a result of the conflict in the Middle East. […] When the US and Israel began their attacks on Iran in late February, refineries in the Gulf were forced to close. This reduced global supplies of aviation fuel, which led to much higher costs. […] Within weeks prices had risen from around $830 (£639) a tonne to more than $1,800. The first major casualty was the US ultra-low-cost carrier Spirit Airlines.",
+    "tag": "Jet fuel doubled",
+    "verified": "page text",
+    "pieces": [
+     "The catalyst for Norse Atlantic's failure was a steep and sustained increase in the cost of aviation fuel this year, as a result of the conflict in the Middle East.",
+     "When the US and Israel began their attacks on Iran in late February, refineries in the Gulf were forced to close. This reduced global supplies of aviation fuel, which led to much higher costs.",
+     "Within weeks prices had risen from around $830 (£639) a tonne to more than $1,800. The first major casualty was the US ultra-low-cost carrier Spirit Airlines."
+    ],
+    "link": "https://www.bbc.co.uk/news/articles/cklyew7pg22go#:~:text=The%20catalyst%20for%20Norse%20Atlantic%27s%20failure%20was,was%20the%20US%20ultra%2Dlow%2Dcost%20carrier%20Spirit%20Airlines."
+   },
+   {
     "source": "CNBC Economy",
     "title": "Brian Sullivan: Why oil could fall to $60 a barrel next year",
     "url": "https://www.cnbc.com/2026/12/04/brian-sullivan-why-oil-could-fall-to-60-a-barrel-next-year.html",
@@ -702,18 +717,6 @@
     "headline": "U.S. crude oil posts biggest monthly loss since March 2020",
     "standfirst": "Brent and WTI are on track to fall sharply in November, ending a four-month run of monthly gains.",
     "link": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html#:~:text=U.S.%20crude%20oil%20posts%20biggest%20monthly%20loss%20since%20March%202020"
-   },
-   {
-    "source": "CNBC Economy",
-    "title": "Iran war could shatter rising expectations of surplus oil supply in coming months",
-    "url": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html",
-    "date": "2026-11-28",
-    "quote": "Iran war could shatter rising expectations of surplus oil supply in coming months. Oil prices have sold off in November as investors see a recovery in Middle East exports leading to surpluses for the first time since the war began.",
-    "tag": "Surplus priced in",
-    "verified": "publisher feed",
-    "headline": "Iran war could shatter rising expectations of surplus oil supply in coming months",
-    "standfirst": "Oil prices have sold off in November as investors see a recovery in Middle East exports leading to surpluses for the first time since the war began.",
-    "link": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html#:~:text=Iran%20war%20could%20shatter%20rising%20expectations%20of%20surplus%20oil%20supply%20in%20coming%20months"
    }
   ],
   "gas": [
@@ -818,6 +821,18 @@
   "gulf": [
    {
     "source": "CNBC Economy",
+    "title": "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall",
+    "url": "https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html",
+    "date": "2026-12-07",
+    "quote": "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall. The U.S. disabled a commercial tanker for trying to breach its blockade of Iranian ports, as Gulf mediators struggled to revive stalled peace talks.",
+    "tag": "Talks stalled",
+    "verified": "publisher feed",
+    "headline": "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall",
+    "standfirst": "The U.S. disabled a commercial tanker for trying to breach its blockade of Iranian ports, as Gulf mediators struggled to revive stalled peace talks.",
+    "link": "https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html#:~:text=U.S.%20says%20it%20disabled%20tanker%20trying%20to%20run%20Iran%20blockade%20as%20Hormuz%20talks%20stall"
+   },
+   {
+    "source": "CNBC Economy",
     "title": "Hormuz disruption has cost Qatar 'billions and billions of dollars,' energy minister tells CNBC",
     "url": "https://www.cnbc.com/2026/12/05/hormuz-disruption-cost-qatar-billions-of-dollars-energy-minister.html",
     "date": "2026-12-05",
@@ -863,18 +878,6 @@
     "headline": "Iran-backed Houthis fire cruise missiles toward Riyadh, Saudi-led coalition says, as fighting escalates",
     "standfirst": "The war, initiated by the U.S. and Israel against Iran in late February, has drawn Gulf states into the broadening conflict, disrupting global energy supplies.",
     "link": "https://www.cnbc.com/2026/12/01/iran-trump-war-hormuz-oil-.html#:~:text=Iran%2Dbacked%20Houthis%20fire%20cruise%20missiles%20toward%20Riyadh%2C%20Saudi%2Dled%20coalition%20says%2C%20as%20fighting%20escalates"
-   },
-   {
-    "source": "CNBC Economy",
-    "title": "Third tanker hits naval mine in Strait of Hormuz, IRGC claims",
-    "url": "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html",
-    "date": "2026-11-30",
-    "quote": "Third tanker hits naval mine in Strait of Hormuz, IRGC claims. Iran's Revolutionary Guard said a third tanker struck a naval mine in the Strait of Hormuz, as shipping traffic remained below prewar levels.",
-    "tag": "Escalation",
-    "verified": "publisher feed",
-    "headline": "Third tanker hits naval mine in Strait of Hormuz, IRGC claims",
-    "standfirst": "Iran's Revolutionary Guard said a third tanker struck a naval mine in the Strait of Hormuz, as shipping traffic remained below prewar levels.",
-    "link": "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html#:~:text=Third%20tanker%20hits%20naval%20mine%20in%20Strait%20of%20Hormuz%2C%20IRGC%20claims"
    },
    {
     "source": "Oxford Economics",
