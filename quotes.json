@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T11:02Z",
+ "generated_at": "2026-12-09T15:20Z",
  "window_days": {
   "press": 14,
   "think_tanks": 60
@@ -819,6 +819,18 @@
   "gulf": [
    {
     "source": "CNBC Economy",
+    "title": "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions",
+    "url": "https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html",
+    "date": "2026-12-09",
+    "quote": "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions. A Houthi projectile struck Riyadh's landmark Kingdom Centre tower in the latest escalation in their fight with Saudi Arabia.",
+    "tag": "Escalation",
+    "verified": "publisher feed",
+    "headline": "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions",
+    "standfirst": "A Houthi projectile struck Riyadh's landmark Kingdom Centre tower in the latest escalation in their fight with Saudi Arabia.",
+    "link": "https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html#:~:text=Houthi%20strike%20on%20Riyadh%20tower%20injures%2013%20as%20U.S.%20doubles%20down%20on%20Iran%20oil%20sanctions"
+   },
+   {
+    "source": "CNBC Economy",
     "title": "LNG tanker attacked in Hormuz as Vance says U.S. not eyeing ‘major combat operations’ against Iran",
     "url": "https://www.cnbc.com/2026/12/08/trump-iran-war-hormuz-oil.html",
     "date": "2026-12-08",
@@ -878,18 +890,6 @@
     "link": "https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html#:~:text=Senate%20Democrats%20move%20to%20curb%20Iran%20war%20funds%20as%20oil%20slips%20past%20U.S.%20blockade"
    },
    {
-    "source": "CNBC Economy",
-    "title": "Iran-backed Houthis fire cruise missiles toward Riyadh, Saudi-led coalition says, as fighting escalates",
-    "url": "https://www.cnbc.com/2026/12/01/iran-trump-war-hormuz-oil-.html",
-    "date": "2026-12-01",
-    "quote": "Iran-backed Houthis fire cruise missiles toward Riyadh, Saudi-led coalition says, as fighting escalates. The war, initiated by the U.S. and Israel against Iran in late February, has drawn Gulf states into the broadening conflict, disrupting global energy supplies.",
-    "tag": "Escalation",
-    "verified": "publisher feed",
-    "headline": "Iran-backed Houthis fire cruise missiles toward Riyadh, Saudi-led coalition says, as fighting escalates",
-    "standfirst": "The war, initiated by the U.S. and Israel against Iran in late February, has drawn Gulf states into the broadening conflict, disrupting global energy supplies.",
-    "link": "https://www.cnbc.com/2026/12/01/iran-trump-war-hormuz-oil-.html#:~:text=Iran%2Dbacked%20Houthis%20fire%20cruise%20missiles%20toward%20Riyadh%2C%20Saudi%2Dled%20coalition%20says%2C%20as%20fighting%20escalates"
-   },
-   {
     "source": "Oxford Economics",
     "title": "MENA Key Themes 2027",
     "url": "https://www.oxfordeconomics.com/resource/mena-key-themes-2027/",
@@ -943,18 +943,6 @@
     "link": "https://www.cnbc.com/2026/11/26/pablo-hernandez-de-cos-ecb-president.html#:~:text=Spain%E2%80%99s%20Pablo%20Hern%C3%A1ndez%20de%20Cos%20set%20to%20lead%20European%20Central%20Bank"
    },
    {
-    "source": "CNBC Economy",
-    "title": "Why France is at risk of recession — and what could keep it out of one",
-    "url": "https://www.cnbc.com/2026/11/24/france-recession-risk-pmi.html",
-    "date": "2026-11-24",
-    "quote": "Why France is at risk of recession — and what could keep it out of one. Bank of France Governor Emmanuel Moulin told CNBC he still expects growth, pointing to resilience in sectors including defense, aerospace and electricity.",
-    "tag": "Recession risk",
-    "verified": "publisher feed",
-    "headline": "Why France is at risk of recession — and what could keep it out of one",
-    "standfirst": "Bank of France Governor Emmanuel Moulin told CNBC he still expects growth, pointing to resilience in sectors including defense, aerospace and electricity.",
-    "link": "https://www.cnbc.com/2026/11/24/france-recession-risk-pmi.html#:~:text=Why%20France%20is%20at%20risk%20of%20recession%20%E2%80%94%20and%20what%20could%20keep%20it%20out%20of%20one"
-   },
-   {
     "source": "Bruegel",
     "title": "What would it take for the ECB to defend French bonds?",
     "url": "https://www.bruegel.org/newsletter/what-would-it-take-ecb-defend-french-bonds",
@@ -1000,6 +988,48 @@
   "fed": [
    {
     "source": "BBC Business",
+    "title": "Fed expected to raise rates as Trump demands a cut - here's what it means",
+    "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o",
+    "date": "2026-12-09",
+    "quote": "The US Federal Reserve is expected to raise interest rates in its last meeting of the year, but President Donald Trump has urged the central bank to cut them instead. […] In its last meeting, the Fed held interest rates at 3.75% - 4%. […] But economists expect an increase to 4%-4.25% as inflation remains above the Fed's target.",
+    "tag": "Hike to 4.25% expected",
+    "verified": "page text",
+    "pieces": [
+     "The US Federal Reserve is expected to raise interest rates in its last meeting of the year, but President Donald Trump has urged the central bank to cut them instead.",
+     "In its last meeting, the Fed held interest rates at 3.75% - 4%.",
+     "But economists expect an increase to 4%-4.25% as inflation remains above the Fed's target."
+    ],
+    "link": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o#:~:text=The%20US%20Federal%20Reserve%20is%20expected%20to,as%20inflation%20remains%20above%20the%20Fed%27s%20target."
+   },
+   {
+    "source": "BBC Business",
+    "title": "Fed expected to raise rates as Trump demands a cut - here's what it means",
+    "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o",
+    "date": "2026-12-09",
+    "quote": "The US economy grew by 4.3% on an annualised basis in the three months to September, revised up from 3.4% - which was already stronger than analysts had expected. […] That revision was driven by stronger consumer and private investment than initially recorded. […] Personal spending grew by 4.2% on an annualised basis, up from the original 3.8%.",
+    "tag": "Growth revised to 4.3%",
+    "verified": "page text",
+    "pieces": [
+     "The US economy grew by 4.3% on an annualised basis in the three months to September, revised up from 3.4% - which was already stronger than analysts had expected.",
+     "That revision was driven by stronger consumer and private investment than initially recorded.",
+     "Personal spending grew by 4.2% on an annualised basis, up from the original 3.8%."
+    ],
+    "link": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o#:~:text=The%20US%20economy%20grew%20by%204.3%25%20on,annualised%20basis%2C%20up%20from%20the%20original%203.8%25."
+   },
+   {
+    "source": "CNBC Economy",
+    "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
+    "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
+    "date": "2026-12-08",
+    "quote": "Fed survey: After a December hike, inflation worries point to another one by spring. Most of the survey respondents are convinced that the inflation problem facing Kevin Warsh and his Fed colleagues is broader than just energy.",
+    "tag": "Another hike by spring",
+    "verified": "publisher feed",
+    "headline": "Fed survey: After a December hike, inflation worries point to another one by spring",
+    "standfirst": "Most of the survey respondents are convinced that the inflation problem facing Kevin Warsh and his Fed colleagues is broader than just energy.",
+    "link": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html#:~:text=Fed%20survey%3A%20After%20a%20December%20hike%2C%20inflation%20worries%20point%20to%20another%20one%20by%20spring"
+   },
+   {
+    "source": "BBC Business",
     "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
     "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo",
     "date": "2026-12-04",
@@ -1037,18 +1067,6 @@
     "link": "https://www.cnbc.com/2026/11/25/pce-inflation-report-october-2026.html#:~:text=Fed%E2%80%99s%20preferred%20inflation%20gauge%20accelerated%20to%203.8%25%20in%20October%2C%20raising%20the%202027%20stakes%20for%20the%20central%20bank"
    },
    {
-    "source": "CNBC Economy",
-    "title": "Consumer confidence shoots up after Democrats' midterm victories — though inflation worries persist",
-    "url": "https://www.cnbc.com/2026/11/24/consumer-confidence-november-election-midterm.html",
-    "date": "2026-11-24",
-    "quote": "Consumer confidence shoots up after Democrats' midterm victories — though inflation worries persist. The Conference Board survey released Tuesday showed improvement across the board, with the headline confidence index jumping to 103.3.",
-    "tag": "Confidence jumps",
-    "verified": "publisher feed",
-    "headline": "Consumer confidence shoots up after Democrats' midterm victories — though inflation worries persist",
-    "standfirst": "The Conference Board survey released Tuesday showed improvement across the board, with the headline confidence index jumping to 103.3.",
-    "link": "https://www.cnbc.com/2026/11/24/consumer-confidence-november-election-midterm.html#:~:text=Consumer%20confidence%20shoots%20up%20after%20Democrats%27%20midterm%20victories%20%E2%80%94%20though%20inflation%20worries%20persist"
-   },
-   {
     "source": "Oxford Economics",
     "title": "US Key Themes 2027",
     "url": "https://www.oxfordeconomics.com/resource/us-key-themes-2027/",
@@ -1060,34 +1078,6 @@
      "The US economy heads into 2027 after absorbing an energy price shock, a hawkish shift from the Federal Reserve, and a change of control in Congress. We expect GDP growth to strengthen to 2.5% from 2.4% in 2026, well above the consensus forecast of 2.1%. That resilience masks an economy that’s reliant on a single engine."
     ],
     "link": "https://www.oxfordeconomics.com/resource/us-key-themes-2027/#:~:text=The%20US%20economy%20heads%20into%202027%20after,economy%20that%E2%80%99s%20reliant%20on%20a%20single%20engine."
-   },
-   {
-    "source": "Oxford Economics",
-    "title": "US PCE nowcast – Broadening pressures lock in December rate hike",
-    "url": "https://www.oxfordeconomics.com/resource/us-pce-nowcast-broadening-pressures-lock-in-december-rate-hike/",
-    "date": "2026-11-16",
-    "quote": "Our nowcast is for headline PCE inflation to rise to 3.8% y/y in October, up from 3.6% y/y in September. The details suggest high energy prices are lifting food inflation and bleeding into core inflation. This will be discomforting to the Federal Reserve and bolster our expectation for a 25bp rate hike at the December Federal Open Market Committee meeting; we think markets are overpricing the odds of a 50bp hike. […] Recent declines in oil prices bode well for our forecast for headline inflation to peak in Q4, and the pass-through from higher energy prices to core inflation will ease over 2027. Muted equity markets, lower demand for homebuying, and modest wage growth should keep services inflation benign.",
-    "tag": "December hike expected",
-    "verified": "page text",
-    "pieces": [
-     "Our nowcast is for headline PCE inflation to rise to 3.8% y/y in October, up from 3.6% y/y in September. The details suggest high energy prices are lifting food inflation and bleeding into core inflation. This will be discomforting to the Federal Reserve and bolster our expectation for a 25bp rate hike at the December Federal Open Market Committee meeting; we think markets are overpricing the odds of a 50bp hike.",
-     "Recent declines in oil prices bode well for our forecast for headline inflation to peak in Q4, and the pass-through from higher energy prices to core inflation will ease over 2027. Muted equity markets, lower demand for homebuying, and modest wage growth should keep services inflation benign."
-    ],
-    "link": "https://www.oxfordeconomics.com/resource/us-pce-nowcast-broadening-pressures-lock-in-december-rate-hike/#:~:text=Our%20nowcast%20is%20for%20headline%20PCE%20inflation,wage%20growth%20should%20keep%20services%20inflation%20benign."
-   },
-   {
-    "source": "BBC Business",
-    "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
-    "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo",
-    "date": "2026-12-04",
-    "quote": "Over the past 12 months, average hourly earnings increased by 3%. […] With inflation at 3.7%, it means hourly earnings are not keeping pace with price rises - another factor that will make the Fed \"less gung ho\" about plans to raise interest rates, according to James Bentley, director at Financial Markets Online.",
-    "tag": null,
-    "verified": "page text",
-    "pieces": [
-     "Over the past 12 months, average hourly earnings increased by 3%.",
-     "With inflation at 3.7%, it means hourly earnings are not keeping pace with price rises - another factor that will make the Fed \"less gung ho\" about plans to raise interest rates, according to James Bentley, director at Financial Markets Online."
-    ],
-    "link": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo#:~:text=Over%20the%20past%2012%20months%2C%20average%20hourly,James%20Bentley%2C%20director%20at%20Financial%20Markets%20Online."
    }
   ],
   "ust": [
@@ -1283,6 +1273,20 @@
   "food": [
    {
     "source": "BBC Business",
+    "title": "Could climate change push up sugar prices?",
+    "url": "https://www.bbc.co.uk/news/articles/cj4gndlx5e7wo",
+    "date": "2026-12-09",
+    "quote": "A sugar factory says it anticipates an increase in sugar prices globally in 2027 which it says is partly due to climate change and the El Niño weather phenomenon. […] Ragus Sugar Ltd, which has called Slough home for 98 years, said that globally \"prices this year have gone up 34% and potentially we are looking at another 14-15% [next year]\".",
+    "tag": "Sugar up 34%",
+    "verified": "page text",
+    "pieces": [
+     "A sugar factory says it anticipates an increase in sugar prices globally in 2027 which it says is partly due to climate change and the El Niño weather phenomenon.",
+     "Ragus Sugar Ltd, which has called Slough home for 98 years, said that globally \"prices this year have gone up 34% and potentially we are looking at another 14-15% [next year]\"."
+    ],
+    "link": "https://www.bbc.co.uk/news/articles/cj4gndlx5e7wo#:~:text=A%20sugar%20factory%20says%20it%20anticipates%20an,are%20looking%20at%20another%2014%2D15%25%20%5Bnext%20year%5D%22."
+   },
+   {
+    "source": "BBC Business",
     "title": "The rising cost of putting food on the table in India",
     "url": "https://www.bbc.co.uk/news/articles/cmy0xj41kl50o",
     "date": "2026-11-25",
@@ -1295,6 +1299,20 @@
      "But look more closely at food inflation. It has surged to 8.94%."
     ],
     "link": "https://www.bbc.co.uk/news/articles/cmy0xj41kl50o#:~:text=India%27s%20inflation%20is%20rising%20again.%20And%20the,food%20inflation.%20It%20has%20surged%20to%208.94%25."
+   },
+   {
+    "source": "BBC Business",
+    "title": "Could climate change push up sugar prices?",
+    "url": "https://www.bbc.co.uk/news/articles/cj4gndlx5e7wo",
+    "date": "2026-12-09",
+    "quote": "Carol Wagstaff, professor of crop quality for health at the University of Reading, said that climate change had created a \"double whammy\" as it is affecting both sugar cane grown in the tropical countries and sugar beet that is grown in the UK and Europe. […] She added: \"We're absolutely expecting food prices to go up across the board. Sugar, as a globally traded commodity will be one of those affected and the price will go up.\"",
+    "tag": null,
+    "verified": "page text",
+    "pieces": [
+     "Carol Wagstaff, professor of crop quality for health at the University of Reading, said that climate change had created a \"double whammy\" as it is affecting both sugar cane grown in the tropical countries and sugar beet that is grown in the UK and Europe.",
+     "She added: \"We're absolutely expecting food prices to go up across the board. Sugar, as a globally traded commodity will be one of those affected and the price will go up.\""
+    ],
+    "link": "https://www.bbc.co.uk/news/articles/cj4gndlx5e7wo#:~:text=Carol%20Wagstaff%2C%20professor%20of%20crop%20quality%20for,affected%20and%20the%20price%20will%20go%20up.%22"
    },
    {
     "source": "Bruegel",
@@ -1408,6 +1426,21 @@
   ],
   "tariff": [
    {
+    "source": "BBC Business",
+    "title": "India to release bulk whisky held in trade tariff row",
+    "url": "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo",
+    "date": "2026-12-08",
+    "quote": "India has asked its customs officials to provisionally release bulk imports of Scotch whisky held up in a tariff row following the UK and India trade agreement. […] Following the trade deal which took effect in July, India halved the levy on bottled Scotch to 75%, but it had kept it at the old rate of 150% for bulk consignments. […] For now the bulk shipments will be taxed at the lower rate, but drinks giants including Pernod Ricard and Diageo must pay the remaining duty if India prevails in the dispute.",
+    "tag": "Scotch tariff row",
+    "verified": "page text",
+    "pieces": [
+     "India has asked its customs officials to provisionally release bulk imports of Scotch whisky held up in a tariff row following the UK and India trade agreement.",
+     "Following the trade deal which took effect in July, India halved the levy on bottled Scotch to 75%, but it had kept it at the old rate of 150% for bulk consignments.",
+     "For now the bulk shipments will be taxed at the lower rate, but drinks giants including Pernod Ricard and Diageo must pay the remaining duty if India prevails in the dispute."
+    ],
+    "link": "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo#:~:text=India%20has%20asked%20its%20customs%20officials%20to,duty%20if%20India%20prevails%20in%20the%20dispute."
+   },
+   {
     "source": "Tax Foundation",
     "title": "IEEPA Tariffs Had Less Impact on Imports and Producer Prices than Trump’s Other Tariffs, Study Finds",
     "url": "https://taxfoundation.org/blog/tariff-pass-through-producer-prices-ieepa/",
@@ -1462,20 +1495,6 @@
      "The Chinese rate of 20% is the truce rate from last year's Trump-Xi deal. The truce is due to expire in mid-January. Beijing's response was muted, no retaliation, criticism of industrial overcapacity as a \"false issue\", and a call to implement the Xi-Trump deal. The leverage over China has weakened, with the US share of its exports dropping to around 10% this year, down from 15%, just two years ago, and 19% in 2018."
     ],
     "link": "https://www.bbc.co.uk/news/articles/c6r7g4e3yep1o#:~:text=The%20Chinese%20rate%20of%2020%25%20is%20the,two%20years%20ago%2C%20and%2019%25%20in%202018."
-   },
-   {
-    "source": "Bruegel",
-    "title": "Moving closer: the EU-UK economic and security relationship",
-    "url": "https://www.bruegel.org/first-glance/moving-closer-eu-uk-economic-and-security-relationship",
-    "date": "2026-11-24",
-    "quote": "The second European Union-United Kingdom summit on 20 November 2026 was notable for the clarity it created. Negotiations were completed on a veterinary agreement, which will mean an easing of border checks on animals, plants and food, and on linking emissions trading schemes. A youth mobility scheme was also agreed. The broader political context has also turned more positive, with British Prime Minister Andy Burnham extolling the value of closer UK-EU ties and even raising the possibility of reversing Brexit. […] The agreements at the summit determine the workplan for 2027: implement the agreements, while also reaching a deal on university fees and electricity trade, and finding a solution to include the UK in ‘Made in EU’ requirements that will be a condition of public contracts and support. An EU/UK Common Sanitary and Phytosanitary Area will eliminate certificates and checks on most agriculture and fisheries trade. The emission trading link will provide for the mutual recognition of emission allowances and eliminate border carbon measures on EU-UK trade.",
-    "tag": "Deal agreed",
-    "verified": "page text",
-    "pieces": [
-     "The second European Union-United Kingdom summit on 20 November 2026 was notable for the clarity it created. Negotiations were completed on a veterinary agreement, which will mean an easing of border checks on animals, plants and food, and on linking emissions trading schemes. A youth mobility scheme was also agreed. The broader political context has also turned more positive, with British Prime Minister Andy Burnham extolling the value of closer UK-EU ties and even raising the possibility of reversing Brexit.",
-     "The agreements at the summit determine the workplan for 2027: implement the agreements, while also reaching a deal on university fees and electricity trade, and finding a solution to include the UK in ‘Made in EU’ requirements that will be a condition of public contracts and support. An EU/UK Common Sanitary and Phytosanitary Area will eliminate certificates and checks on most agriculture and fisheries trade. The emission trading link will provide for the mutual recognition of emission allowances and eliminate border carbon measures on EU-UK trade."
-    ],
-    "link": "https://www.bruegel.org/first-glance/moving-closer-eu-uk-economic-and-security-relationship#:~:text=The%20second%20European%20Union%2DUnited%20Kingdom%20summit%20on,eliminate%20border%20carbon%20measures%20on%20EU%2DUK%20trade."
    },
    {
     "source": "Tax Foundation",
