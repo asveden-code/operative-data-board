@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T11:31Z",
+ "generated_at": "2026-12-17T09:04Z",
  "window_days": {
   "press": 14,
   "think_tanks": 60
@@ -317,21 +317,6 @@
     "link": "https://www.resolutionfoundation.org/comment/stocking-up-backing-up-and-slimming-down/#:~:text=Vibe%20check.%20Is%20Britain%20in%20a%20%E2%80%9Cvibecession%E2%80%9D%2C,improve%20and%20everyone%20feels%20a%20bit%20richer."
    },
    {
-    "source": "BBC Business",
-    "title": "Below-inflation public sector pay would be a 'disgrace', union says",
-    "url": "https://www.bbc.co.uk/news/articles/cw8083nzje0jo",
-    "date": "2026-12-01",
-    "quote": "Government departments have been calculating how big a pay increase they might be able to afford for workers from within their own budgets next year. […] The Treasury's evidence to the pay review bodies, published last week, said those figures were all between 2.3% and 2.4% - below the current CPI inflation rate, which rose to 3.6% in the year to October. […] The Office for Budget Responsibility forecasts inflation will be 3.1% for the 2027-28 financial year, before falling to 2% the following year.",
-    "tag": "Pay offers below CPI",
-    "verified": "page text",
-    "pieces": [
-     "Government departments have been calculating how big a pay increase they might be able to afford for workers from within their own budgets next year.",
-     "The Treasury's evidence to the pay review bodies, published last week, said those figures were all between 2.3% and 2.4% - below the current CPI inflation rate, which rose to 3.6% in the year to October.",
-     "The Office for Budget Responsibility forecasts inflation will be 3.1% for the 2027-28 financial year, before falling to 2% the following year."
-    ],
-    "link": "https://www.bbc.co.uk/news/articles/cw8083nzje0jo#:~:text=Government%20departments%20have%20been%20calculating%20how%20big,before%20falling%20to%202%25%20the%20following%20year."
-   },
-   {
     "source": "Resolution Foundation",
     "title": "You’ve got mail (finally): your Milburn cram sheet inside",
     "url": "https://www.resolutionfoundation.org/comment/youve-got-mail-finally-your-milburn-cram-sheet-inside/",
@@ -376,6 +361,34 @@
   "boe": [
    {
     "source": "BBC Business",
+    "title": "Interest rate vote on knife-edge ahead of decision",
+    "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o",
+    "date": "2026-12-17",
+    "quote": "Most analysts and traders are expecting a pre-Christmas hike in the UK's base rate from 4% to 4.25%, which influences the rates set by banks and other lenders for mortgages, loans, credit cards and savings accounts. […] But with data this week showing inflation holding steady and price rises outpacing wages, an increase in rates is not nailed on.",
+    "tag": "Knife-edge vote",
+    "verified": "page text",
+    "pieces": [
+     "Most analysts and traders are expecting a pre-Christmas hike in the UK's base rate from 4% to 4.25%, which influences the rates set by banks and other lenders for mortgages, loans, credit cards and savings accounts.",
+     "But with data this week showing inflation holding steady and price rises outpacing wages, an increase in rates is not nailed on."
+    ],
+    "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o#:~:text=Most%20analysts%20and%20traders%20are%20expecting%20a,increase%20in%20rates%20is%20not%20nailed%20on."
+   },
+   {
+    "source": "BBC Business",
+    "title": "Interest rate vote on knife-edge ahead of decision",
+    "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o",
+    "date": "2026-12-17",
+    "quote": "Paul Dales, chief economist at Capital Economics, said a rate rise to 4.25% remained \"more likely than not\" on Thursday, despite the UK's inflation rate remaining at 3.6% in November. […] \"If the Bank of England does indeed raise interest rates... it may be the last hike and interest rates may well be falling again by the end of 2027,\" he added.",
+    "tag": "Possibly the last hike",
+    "verified": "page text",
+    "pieces": [
+     "Paul Dales, chief economist at Capital Economics, said a rate rise to 4.25% remained \"more likely than not\" on Thursday, despite the UK's inflation rate remaining at 3.6% in November.",
+     "\"If the Bank of England does indeed raise interest rates... it may be the last hike and interest rates may well be falling again by the end of 2027,\" he added."
+    ],
+    "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o#:~:text=Paul%20Dales%2C%20chief%20economist%20at%20Capital%20Economics%2C,by%20the%20end%20of%202027%2C%22%20he%20added."
+   },
+   {
+    "source": "BBC Business",
     "title": "UK inflation rate remains at 3.6% as cheaper fuel offsets higher food costs",
     "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo",
     "date": "2026-12-16",
@@ -388,21 +401,6 @@
      "However, lower international oil and gas prices in the last couple of months, and some weaker economic indicators in the UK are likely to give them pause for thought."
     ],
     "link": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo#:~:text=The%20lower%2Dthan%2Dexpected%20inflation%20figure%20muddies%20the%20waters,likely%20to%20give%20them%20pause%20for%20thought."
-   },
-   {
-    "source": "BBC Business",
-    "title": "Pay growth fails to outstrip price rises for first time in more than three years",
-    "url": "https://www.bbc.co.uk/news/articles/c65y150d1n3go",
-    "date": "2026-12-15",
-    "quote": "\"Painful real wage squeezes are becoming all too common in modern Britain – with four in the past two decades compared to just two in the 50 years before that,\" said  Nye Cominetti, principal economist at the Resolution Foundation. […] \"The only consolation is that by taking this inflation hit in their pay packets, workers are assisting the Bank in getting the effects of inflation out of the economy and easing the pressure to raise interest rates further.\" […] Many economists are expecting the Bank of England to raise interest rates to 4.25% on Thursday as it seeks to tackle rising inflation, although some think rates could be left unchanged at 4%.",
-    "tag": "4.25% expected Thursday",
-    "verified": "page text",
-    "pieces": [
-     "\"Painful real wage squeezes are becoming all too common in modern Britain – with four in the past two decades compared to just two in the 50 years before that,\" said  Nye Cominetti, principal economist at the Resolution Foundation.",
-     "\"The only consolation is that by taking this inflation hit in their pay packets, workers are assisting the Bank in getting the effects of inflation out of the economy and easing the pressure to raise interest rates further.\"",
-     "Many economists are expecting the Bank of England to raise interest rates to 4.25% on Thursday as it seeks to tackle rising inflation, although some think rates could be left unchanged at 4%."
-    ],
-    "link": "https://www.bbc.co.uk/news/articles/c65y150d1n3go#:~:text=%22Painful%20real%20wage%20squeezes%20are%20becoming%20all,rates%20could%20be%20left%20unchanged%20at%204%25."
    },
    {
     "source": "BBC Business",
@@ -461,21 +459,6 @@
      "The central projection is not, however, a description of what the Committee expects to do, and the minutes say so. Most members describe a further increase or two as likely or possible and the path thereafter as conditional; Alan Taylor calls the November move “one-for-now” and says the next “could be up, down, or sideways”. The Bank’s survey of market participants says the same from outside: the median respondent expects Bank Rate to peak at 4.25 per cent in February and to be back at 3.5 per cent two years out, against a curve at 4.9 per cent. The Bank attributes the difference to risk premia."
     ],
     "link": "https://niesr.ac.uk/blog/how-worried-mpc-about-risk-sticky-inflation#:~:text=The%20central%20projection%20is%20not%2C%20however%2C%20a,Bank%20attributes%20the%20difference%20to%20risk%20premia."
-   },
-   {
-    "source": "Oxford Economics",
-    "title": "UK: Hawkish Monetary Policy Committee puts a December hike on the table",
-    "url": "https://www.oxfordeconomics.com/resource/uk-hawkish-monetary-policy-committee-puts-a-december-hike-on-the-table/",
-    "date": "2026-11-05",
-    "quote": "The Monetary Policy Committee raised Bank Rate by 25bps to 4% on Thursday. December’s meeting now looks like a coin flip, with the path of oil and natural gas prices set to be the decisive factor […] The committee’s messaging was more hawkish than before. Higher energy futures prices and more evidence of domestic resilience both increase the risk of second-round effects emerging. The degree of inflationary pressure already in the system means another hike is likely, in December or February. […] The majority gave the impression that once Bank Rate reaches 4.25%, subsequent decisions will be a closer call. We continue to think that second-round effects on pay and margins will prove limited, so we maintain our forecast that Bank Rate will peak at 4.25%, but the risks are skewed to the upside.",
-    "tag": "December hike possible",
-    "verified": "page text",
-    "pieces": [
-     "The Monetary Policy Committee raised Bank Rate by 25bps to 4% on Thursday. December’s meeting now looks like a coin flip, with the path of oil and natural gas prices set to be the decisive factor",
-     "The committee’s messaging was more hawkish than before. Higher energy futures prices and more evidence of domestic resilience both increase the risk of second-round effects emerging. The degree of inflationary pressure already in the system means another hike is likely, in December or February.",
-     "The majority gave the impression that once Bank Rate reaches 4.25%, subsequent decisions will be a closer call. We continue to think that second-round effects on pay and margins will prove limited, so we maintain our forecast that Bank Rate will peak at 4.25%, but the risks are skewed to the upside."
-    ],
-    "link": "https://www.oxfordeconomics.com/resource/uk-hawkish-monetary-policy-committee-puts-a-december-hike-on-the-table/#:~:text=The%20Monetary%20Policy%20Committee%20raised%20Bank%20Rate,the%20risks%20are%20skewed%20to%20the%20upside."
    }
   ],
   "cpi": [
@@ -551,22 +534,6 @@
     "link": "https://niesr.ac.uk/blog/bank-england-monetary-policy-independence-still-fit-purpose#:~:text=Breakeven%20inflation%20averaged%203.4%20per%20cent%20between,3.2%20and%203.9%20per%20cent%20this%20year."
    },
    {
-    "source": "BBC Business",
-    "title": "Petrol prices fall 16p in November in biggest monthly drop on record",
-    "url": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo",
-    "date": "2026-12-03",
-    "quote": "Petrol prices saw their biggest monthly fall in more than two decades in November, according to analysis by the RAC. […] The average price per litre dropped by 16p over the month - welcome news for some drivers in the run-up to Christmas. […] It is the largest monthly decrease since the RAC's records began in 2000, although the figures are not adjusted for inflation. […] Despite the reduction, petrol and diesel remain much more expensive than they were before the US-Israel conflict with Iran which broke out earlier this year, sending prices spiralling.",
-    "tag": "Record petrol fall",
-    "verified": "page text",
-    "pieces": [
-     "Petrol prices saw their biggest monthly fall in more than two decades in November, according to analysis by the RAC.",
-     "The average price per litre dropped by 16p over the month - welcome news for some drivers in the run-up to Christmas.",
-     "It is the largest monthly decrease since the RAC's records began in 2000, although the figures are not adjusted for inflation.",
-     "Despite the reduction, petrol and diesel remain much more expensive than they were before the US-Israel conflict with Iran which broke out earlier this year, sending prices spiralling."
-    ],
-    "link": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo#:~:text=Petrol%20prices%20saw%20their%20biggest%20monthly%20fall,out%20earlier%20this%20year%2C%20sending%20prices%20spiralling."
-   },
-   {
     "source": "Resolution Foundation",
     "title": "Ignore the rate rise, worry about the forecast",
     "url": "https://www.resolutionfoundation.org/comment/ignore-the-rate-rise-worry-about-the-forecast/",
@@ -579,6 +546,20 @@
      "And getting inflation down won’t come cheap. In the Bank’s forecast, it hikes interest rates to nearly 5 per cent (although it has been at pains to stress that this is not a guide to future policy). Higher rates mean that growth is now expected to average a feeble 1.1 per cent annual pace over the next two years. More inflation and less growth add up to a nasty outlook for pay. Private-sector earnings are forecast to fall by 0.5 per cent in real terms next year, meaning the average worker in 2027 is set to be paid £390 less in real terms than they were in 2025."
     ],
     "link": "https://www.resolutionfoundation.org/comment/ignore-the-rate-rise-worry-about-the-forecast/#:~:text=The%20bigger%20story%20this%20week%20wasn%E2%80%99t%20the,real%20terms%20than%20they%20were%20in%202025."
+   },
+   {
+    "source": "BBC Business",
+    "title": "Interest rate vote on knife-edge ahead of decision",
+    "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o",
+    "date": "2026-12-17",
+    "quote": "With inflation currently at 3.6% it is well below its peak of a few years ago, but remains above the central bank's 2% target, and is expected to increase further next year as energy bills rise. […] While the UK cannot control global energy prices, the Bank has raised rates previously in order to limit the knock-on effects of high energy prices resulting in inflation going up across the board.",
+    "tag": null,
+    "verified": "page text",
+    "pieces": [
+     "With inflation currently at 3.6% it is well below its peak of a few years ago, but remains above the central bank's 2% target, and is expected to increase further next year as energy bills rise.",
+     "While the UK cannot control global energy prices, the Bank has raised rates previously in order to limit the knock-on effects of high energy prices resulting in inflation going up across the board."
+    ],
+    "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o#:~:text=With%20inflation%20currently%20at%203.6%25%20it%20is,in%20inflation%20going%20up%20across%20the%20board."
    }
   ],
   "gilt": [
@@ -932,6 +913,18 @@
   ],
   "ecb": [
    {
+    "source": "CNBC Economy",
+    "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
+    "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
+    "date": "2026-12-17",
+    "quote": "Europe’s major central banks poised to follow the Fed with year-end rate hikes. Markets expect quarter-point hikes from the Bank of England and ECB on Thursday, taking their key rates to 4.25% and 2.75%, respectively.",
+    "tag": "Hike to 2.75% expected",
+    "verified": "publisher feed",
+    "headline": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
+    "standfirst": "Markets expect quarter-point hikes from the Bank of England and ECB on Thursday, taking their key rates to 4.25% and 2.75%, respectively.",
+    "link": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html#:~:text=Europe%E2%80%99s%20major%20central%20banks%20poised%20to%20follow%20the%20Fed%20with%20year%2Dend%20rate%20hikes"
+   },
+   {
     "source": "Bruegel",
     "title": "Eurosystem losses on interest payments to banks and what to do about them",
     "url": "https://www.bruegel.org/analysis/eurosystem-losses-interest-payments-banks-and-what-do-about-them",
@@ -987,6 +980,20 @@
    }
   ],
   "fed": [
+   {
+    "source": "Oxford Economics",
+    "title": "US PCE nowcast – Broad inflation pressures strengthen case for January rate hike",
+    "url": "https://www.oxfordeconomics.com/resource/us-pce-nowcast-broad-inflation-pressures-strengthen-case-for-january-rate-hike/",
+    "date": "2026-12-16",
+    "quote": "Broad strength in core inflation will encourage the Federal Reserve to hike interest rates by 25bps at the January and March Federal Open Market Committee meetings. […] Our nowcast is for headline PCE inflation to ease to 3.7% y/y in November from 3.8% y/y in October, but there will be no relief in core inflation. The three supply-side shocks that drove inflation higher in 2026 will subside next year. We expect headline PCE to average 2.8% and core PCE to average 2.7% in 2027.",
+    "tag": "Hikes in January and March",
+    "verified": "page text",
+    "pieces": [
+     "Broad strength in core inflation will encourage the Federal Reserve to hike interest rates by 25bps at the January and March Federal Open Market Committee meetings.",
+     "Our nowcast is for headline PCE inflation to ease to 3.7% y/y in November from 3.8% y/y in October, but there will be no relief in core inflation. The three supply-side shocks that drove inflation higher in 2026 will subside next year. We expect headline PCE to average 2.8% and core PCE to average 2.7% in 2027."
+    ],
+    "link": "https://www.oxfordeconomics.com/resource/us-pce-nowcast-broad-inflation-pressures-strengthen-case-for-january-rate-hike/#:~:text=Broad%20strength%20in%20core%20inflation%20will%20encourage,core%20PCE%20to%20average%202.7%25%20in%202027."
+   },
    {
     "source": "CNBC Economy",
     "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
@@ -1054,18 +1061,6 @@
      "Personal spending grew by 4.2% on an annualised basis, up from the original 3.8%."
     ],
     "link": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o#:~:text=The%20US%20economy%20grew%20by%204.3%25%20on,annualised%20basis%2C%20up%20from%20the%20original%203.8%25."
-   },
-   {
-    "source": "CNBC Economy",
-    "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
-    "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
-    "date": "2026-12-08",
-    "quote": "Fed survey: After a December hike, inflation worries point to another one by spring. Most of the survey respondents are convinced that the inflation problem facing Kevin Warsh and his Fed colleagues is broader than just energy.",
-    "tag": "Another hike by spring",
-    "verified": "publisher feed",
-    "headline": "Fed survey: After a December hike, inflation worries point to another one by spring",
-    "standfirst": "Most of the survey respondents are convinced that the inflation problem facing Kevin Warsh and his Fed colleagues is broader than just energy.",
-    "link": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html#:~:text=Fed%20survey%3A%20After%20a%20December%20hike%2C%20inflation%20worries%20point%20to%20another%20one%20by%20spring"
    },
    {
     "source": "BBC Business",
@@ -1446,6 +1441,20 @@
   "tariff": [
    {
     "source": "BBC Business",
+    "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+    "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do",
+    "date": "2026-12-17",
+    "quote": "India and the European Union have finally sealed a trade agreement nearly two decades in the making, capping an extraordinary week of trade diplomacy for a country that was once regarded as one of the world's most reluctant champions of free trade. […] The agreement, signed in Brussels on Wednesday, brings together two economic powerhouses at a time when Donald Trump's tariff wars, China's dominance of critical supply chains and growing geopolitical uncertainty are forcing countries to rethink their trading relationships.",
+    "tag": "India–EU deal signed",
+    "verified": "page text",
+    "pieces": [
+     "India and the European Union have finally sealed a trade agreement nearly two decades in the making, capping an extraordinary week of trade diplomacy for a country that was once regarded as one of the world's most reluctant champions of free trade.",
+     "The agreement, signed in Brussels on Wednesday, brings together two economic powerhouses at a time when Donald Trump's tariff wars, China's dominance of critical supply chains and growing geopolitical uncertainty are forcing countries to rethink their trading relationships."
+    ],
+    "link": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do#:~:text=India%20and%20the%20European%20Union%20have%20finally,forcing%20countries%20to%20rethink%20their%20trading%20relationships."
+   },
+   {
+    "source": "BBC Business",
     "title": "US signs trade deals with Vietnam and India at G20",
     "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o",
     "date": "2026-12-15",
@@ -1477,21 +1486,6 @@
     "link": "https://taxfoundation.org/blog/section-338-tariffs-canada/#:~:text=In%20the%20aggregate%2C%20the%20Section%20338%20tariffs,furniture%20%2811%20percent%29%2C%20and%20lumber%20%2810%20percent%29."
    },
    {
-    "source": "BBC Business",
-    "title": "India to release bulk whisky held in trade tariff row",
-    "url": "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo",
-    "date": "2026-12-08",
-    "quote": "India has asked its customs officials to provisionally release bulk imports of Scotch whisky held up in a tariff row following the UK and India trade agreement. […] Following the trade deal which took effect in July, India halved the levy on bottled Scotch to 75%, but it had kept it at the old rate of 150% for bulk consignments. […] For now the bulk shipments will be taxed at the lower rate, but drinks giants including Pernod Ricard and Diageo must pay the remaining duty if India prevails in the dispute.",
-    "tag": "Scotch tariff row",
-    "verified": "page text",
-    "pieces": [
-     "India has asked its customs officials to provisionally release bulk imports of Scotch whisky held up in a tariff row following the UK and India trade agreement.",
-     "Following the trade deal which took effect in July, India halved the levy on bottled Scotch to 75%, but it had kept it at the old rate of 150% for bulk consignments.",
-     "For now the bulk shipments will be taxed at the lower rate, but drinks giants including Pernod Ricard and Diageo must pay the remaining duty if India prevails in the dispute."
-    ],
-    "link": "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo#:~:text=India%20has%20asked%20its%20customs%20officials%20to,duty%20if%20India%20prevails%20in%20the%20dispute."
-   },
-   {
     "source": "Tax Foundation",
     "title": "IEEPA Tariffs Had Less Impact on Imports and Producer Prices than Trump’s Other Tariffs, Study Finds",
     "url": "https://taxfoundation.org/blog/tariff-pass-through-producer-prices-ieepa/",
@@ -1520,6 +1514,21 @@
    },
    {
     "source": "BBC Business",
+    "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+    "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do",
+    "date": "2026-12-17",
+    "quote": "India has agreed to open up its traditionally protected automobile market to European manufacturers, allowing preferential access for imported vehicles. […] The preferential quota for European vehicles, including fully built cars and kits for local assembly, will rise from 175,000 in the first year to 300,000 annually by the 14th year. […] European wines will also become considerably cheaper, with duties on premium varieties falling from 150% to 20%. Olive oil tariffs will fall to zero and processed food duties from 50% to zero.",
+    "tag": null,
+    "verified": "page text",
+    "pieces": [
+     "India has agreed to open up its traditionally protected automobile market to European manufacturers, allowing preferential access for imported vehicles.",
+     "The preferential quota for European vehicles, including fully built cars and kits for local assembly, will rise from 175,000 in the first year to 300,000 annually by the 14th year.",
+     "European wines will also become considerably cheaper, with duties on premium varieties falling from 150% to 20%. Olive oil tariffs will fall to zero and processed food duties from 50% to zero."
+    ],
+    "link": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do#:~:text=India%20has%20agreed%20to%20open%20up%20its,processed%20food%20duties%20from%2050%25%20to%20zero."
+   },
+   {
+    "source": "BBC Business",
     "title": "US signs trade deals with Vietnam and India at G20",
     "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o",
     "date": "2026-12-15",
@@ -1533,20 +1542,6 @@
      "On Monday, US Trade Representative Jamieson Greer said that the deal \"advances the shared goal of increasing annual bilateral trade to $500 billion by 2030\"."
     ],
     "link": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o#:~:text=Separately%2C%20Trump%20also%20announced%20an%20interim%20trade,bilateral%20trade%20to%20%24500%20billion%20by%202030%22."
-   },
-   {
-    "source": "Tax Foundation",
-    "title": "Trump’s Newly Proposed Section 301 Tariffs Would Cost Households $130 in 2027",
-    "url": "https://taxfoundation.org/blog/trump-301-tariffs-cost-us-households-130-2027/",
-    "date": "2026-12-01",
-    "quote": "We estimate that if the excess capacity tariffs go into effect beginning in February 2027, they would increase taxes on US households by $130, bringing the total impact of all the tariffs to nearly $1,100 in 2027. We estimate they would increase conventional revenue over the next decade by $227 billion, raising total conventional tariff revenue to $1.7 trillion from 2027 through 2036. After accounting for the negative economic effects of the tariffs, we estimate that total revenue would fall to $1.2 trillion on a dynamic basis. […] We estimate that the proposed excess capacity tariffs would reduce long-run gross domestic product (GDP) by 0.1 percent and reduce hours worked by 74,000 full-time equivalent (FTE) jobs. Accounting for all the tariffs currently imposed, long-run GDP would fall by 0.4 percent and hours worked would decline by 418,000 FTE jobs.",
-    "tag": null,
-    "verified": "page text",
-    "pieces": [
-     "We estimate that if the excess capacity tariffs go into effect beginning in February 2027, they would increase taxes on US households by $130, bringing the total impact of all the tariffs to nearly $1,100 in 2027. We estimate they would increase conventional revenue over the next decade by $227 billion, raising total conventional tariff revenue to $1.7 trillion from 2027 through 2036. After accounting for the negative economic effects of the tariffs, we estimate that total revenue would fall to $1.2 trillion on a dynamic basis.",
-     "We estimate that the proposed excess capacity tariffs would reduce long-run gross domestic product (GDP) by 0.1 percent and reduce hours worked by 74,000 full-time equivalent (FTE) jobs. Accounting for all the tariffs currently imposed, long-run GDP would fall by 0.4 percent and hours worked would decline by 418,000 FTE jobs."
-    ],
-    "link": "https://taxfoundation.org/blog/trump-301-tariffs-cost-us-households-130-2027/#:~:text=We%20estimate%20that%20if%20the%20excess%20capacity,worked%20would%20decline%20by%20418%2C000%20FTE%20jobs."
    }
   ]
  }
