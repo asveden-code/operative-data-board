@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T09:04Z",
+ "generated_at": "2026-12-18T09:34Z",
  "window_days": {
   "press": 14,
   "think_tanks": 60
@@ -361,46 +361,47 @@
   "boe": [
    {
     "source": "BBC Business",
-    "title": "Interest rate vote on knife-edge ahead of decision",
+    "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
     "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o",
     "date": "2026-12-17",
-    "quote": "Most analysts and traders are expecting a pre-Christmas hike in the UK's base rate from 4% to 4.25%, which influences the rates set by banks and other lenders for mortgages, loans, credit cards and savings accounts. […] But with data this week showing inflation holding steady and price rises outpacing wages, an increase in rates is not nailed on.",
-    "tag": "Knife-edge vote",
+    "quote": "Interest rates have been held in a knife-edge vote by the Bank of England but policymakers have warned an increase \"as soon as February is possible\". […] Rate-setters voted 5-4 in favour of keeping rates at 4%, despite many analysts expecting that borrowing costs would be increased in a bid to curb rising prices. […] Andrew Bailey, governor of the Bank of England, who backed keeping rates on hold, said the current level was \"appropriate for the moment\" but warned he could not rule out a further rise.",
+    "tag": "Surprise hold, 5–4 vote",
     "verified": "page text",
     "pieces": [
-     "Most analysts and traders are expecting a pre-Christmas hike in the UK's base rate from 4% to 4.25%, which influences the rates set by banks and other lenders for mortgages, loans, credit cards and savings accounts.",
-     "But with data this week showing inflation holding steady and price rises outpacing wages, an increase in rates is not nailed on."
+     "Interest rates have been held in a knife-edge vote by the Bank of England but policymakers have warned an increase \"as soon as February is possible\".",
+     "Rate-setters voted 5-4 in favour of keeping rates at 4%, despite many analysts expecting that borrowing costs would be increased in a bid to curb rising prices.",
+     "Andrew Bailey, governor of the Bank of England, who backed keeping rates on hold, said the current level was \"appropriate for the moment\" but warned he could not rule out a further rise."
     ],
-    "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o#:~:text=Most%20analysts%20and%20traders%20are%20expecting%20a,increase%20in%20rates%20is%20not%20nailed%20on."
+    "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o#:~:text=Interest%20rates%20have%20been%20held%20in%20a,could%20not%20rule%20out%20a%20further%20rise."
    },
    {
     "source": "BBC Business",
-    "title": "Interest rate vote on knife-edge ahead of decision",
+    "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
     "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o",
     "date": "2026-12-17",
-    "quote": "Paul Dales, chief economist at Capital Economics, said a rate rise to 4.25% remained \"more likely than not\" on Thursday, despite the UK's inflation rate remaining at 3.6% in November. […] \"If the Bank of England does indeed raise interest rates... it may be the last hike and interest rates may well be falling again by the end of 2027,\" he added.",
-    "tag": "Possibly the last hike",
+    "quote": "Bailey said evidence since the Bank previously raised rates in November did not add up to a \"strong enough case for a back-to-back rate increase this month\", adding that he deemed inflation had eased. […] But he later told broadcasters that policymakers \"can't rule out that we will have to raise interest rates\". […] The Bank's monetary policy committee (MPC) said it expected inflation to rise next year, but peak at around 4%, lower than the 4.9% previously forecast.",
+    "tag": "Peak cut to 4%",
     "verified": "page text",
     "pieces": [
-     "Paul Dales, chief economist at Capital Economics, said a rate rise to 4.25% remained \"more likely than not\" on Thursday, despite the UK's inflation rate remaining at 3.6% in November.",
-     "\"If the Bank of England does indeed raise interest rates... it may be the last hike and interest rates may well be falling again by the end of 2027,\" he added."
+     "Bailey said evidence since the Bank previously raised rates in November did not add up to a \"strong enough case for a back-to-back rate increase this month\", adding that he deemed inflation had eased.",
+     "But he later told broadcasters that policymakers \"can't rule out that we will have to raise interest rates\".",
+     "The Bank's monetary policy committee (MPC) said it expected inflation to rise next year, but peak at around 4%, lower than the 4.9% previously forecast."
     ],
-    "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o#:~:text=Paul%20Dales%2C%20chief%20economist%20at%20Capital%20Economics%2C,by%20the%20end%20of%202027%2C%22%20he%20added."
+    "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o#:~:text=Bailey%20said%20evidence%20since%20the%20Bank%20previously,4%25%2C%20lower%20than%20the%204.9%25%20previously%20forecast."
    },
    {
     "source": "BBC Business",
-    "title": "UK inflation rate remains at 3.6% as cheaper fuel offsets higher food costs",
-    "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo",
-    "date": "2026-12-16",
-    "quote": "The lower-than-expected inflation figure muddies the waters for policymakers at the Bank of England, who will decide whether to put up interest rates this week. […] The central bank was expected to raise interest rates to get ahead of higher prices already expected next year, including a big jump in January's household energy price cap. […] However, lower international oil and gas prices in the last couple of months, and some weaker economic indicators in the UK are likely to give them pause for thought.",
-    "tag": "Hike less certain",
+    "title": "What's happening to UK interest rates and what does it mean for mortgages?",
+    "url": "https://www.bbc.co.uk/news/articles/c3dky111m40o",
+    "date": "2026-12-17",
+    "quote": "The hold in December was the result of a close 5-4 vote among the members of the rate-setting Monetary Policy Committee. […] A hefty 26% rise in domestic energy prices for millions of households in January is expected to push up the inflation rate further and perhaps bring another rate rise. An increase \"as soon as February is possible\", according to the Bank.",
+    "tag": "February rise possible",
     "verified": "page text",
     "pieces": [
-     "The lower-than-expected inflation figure muddies the waters for policymakers at the Bank of England, who will decide whether to put up interest rates this week.",
-     "The central bank was expected to raise interest rates to get ahead of higher prices already expected next year, including a big jump in January's household energy price cap.",
-     "However, lower international oil and gas prices in the last couple of months, and some weaker economic indicators in the UK are likely to give them pause for thought."
+     "The hold in December was the result of a close 5-4 vote among the members of the rate-setting Monetary Policy Committee.",
+     "A hefty 26% rise in domestic energy prices for millions of households in January is expected to push up the inflation rate further and perhaps bring another rate rise. An increase \"as soon as February is possible\", according to the Bank."
     ],
-    "link": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo#:~:text=The%20lower%2Dthan%2Dexpected%20inflation%20figure%20muddies%20the%20waters,likely%20to%20give%20them%20pause%20for%20thought."
+    "link": "https://www.bbc.co.uk/news/articles/c3dky111m40o#:~:text=The%20hold%20in%20December%20was%20the%20result,February%20is%20possible%22%2C%20according%20to%20the%20Bank."
    },
    {
     "source": "BBC Business",
@@ -448,20 +449,50 @@
     "link": "https://niesr.ac.uk/blog/how-worried-mpc-about-risk-sticky-inflation#:~:text=The%20Bank%20of%20England%20raised%20Bank%20Rate,consistent%20with%20the%202%20per%20cent%20target."
    },
    {
-    "source": "NIESR",
-    "title": "How Worried Is The MPC About The Risk Of ‘Sticky’ Inflation?",
-    "url": "https://niesr.ac.uk/blog/how-worried-mpc-about-risk-sticky-inflation",
-    "date": "2026-11-06",
-    "quote": "The central projection is not, however, a description of what the Committee expects to do, and the minutes say so. Most members describe a further increase or two as likely or possible and the path thereafter as conditional; Alan Taylor calls the November move “one-for-now” and says the next “could be up, down, or sideways”. The Bank’s survey of market participants says the same from outside: the median respondent expects Bank Rate to peak at 4.25 per cent in February and to be back at 3.5 per cent two years out, against a curve at 4.9 per cent. The Bank attributes the difference to risk premia.",
-    "tag": "Peak 4.25% expected",
+    "source": "BBC Business",
+    "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
+    "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o",
+    "date": "2026-12-17",
+    "quote": "Those policymakers who backed a rate rise argued that borrowing costs needed to be higher to put \"greater downward pressure on inflation\". […] \"Households and businesses are expected to experience inflation that will still be above target for a substantial period, raising the risks of effects on broader price and wage setting,\" said MPC member Clare Lombardelli.",
+    "tag": null,
     "verified": "page text",
     "pieces": [
-     "The central projection is not, however, a description of what the Committee expects to do, and the minutes say so. Most members describe a further increase or two as likely or possible and the path thereafter as conditional; Alan Taylor calls the November move “one-for-now” and says the next “could be up, down, or sideways”. The Bank’s survey of market participants says the same from outside: the median respondent expects Bank Rate to peak at 4.25 per cent in February and to be back at 3.5 per cent two years out, against a curve at 4.9 per cent. The Bank attributes the difference to risk premia."
+     "Those policymakers who backed a rate rise argued that borrowing costs needed to be higher to put \"greater downward pressure on inflation\".",
+     "\"Households and businesses are expected to experience inflation that will still be above target for a substantial period, raising the risks of effects on broader price and wage setting,\" said MPC member Clare Lombardelli."
     ],
-    "link": "https://niesr.ac.uk/blog/how-worried-mpc-about-risk-sticky-inflation#:~:text=The%20central%20projection%20is%20not%2C%20however%2C%20a,Bank%20attributes%20the%20difference%20to%20risk%20premia."
+    "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o#:~:text=Those%20policymakers%20who%20backed%20a%20rate%20rise,wage%20setting%2C%22%20said%20MPC%20member%20Clare%20Lombardelli."
    }
   ],
   "cpi": [
+   {
+    "source": "BBC Business",
+    "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
+    "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o",
+    "date": "2026-12-17",
+    "quote": "The Bank's monetary policy committee (MPC) said it expected inflation to rise next year, but peak at around 4%, lower than the 4.9% previously forecast. […] Bailey said the cost of living in 2027 would \"depend on what happens with energy prices, and the extent to which those energy prices affect the prices of other goods and services\". […] He stressed the Bank's job was to ensure inflation falls back to its 2% target \"after the worst of the energy price shock has passed\".",
+    "tag": "Peak cut to 4%",
+    "verified": "page text",
+    "pieces": [
+     "The Bank's monetary policy committee (MPC) said it expected inflation to rise next year, but peak at around 4%, lower than the 4.9% previously forecast.",
+     "Bailey said the cost of living in 2027 would \"depend on what happens with energy prices, and the extent to which those energy prices affect the prices of other goods and services\".",
+     "He stressed the Bank's job was to ensure inflation falls back to its 2% target \"after the worst of the energy price shock has passed\"."
+    ],
+    "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o#:~:text=The%20Bank%27s%20monetary%20policy%20committee%20%28MPC%29%20said,of%20the%20energy%20price%20shock%20has%20passed%22."
+   },
+   {
+    "source": "BBC Business",
+    "title": "What's happening to UK interest rates and what does it mean for mortgages?",
+    "url": "https://www.bbc.co.uk/news/articles/c3dky111m40o",
+    "date": "2026-12-17",
+    "quote": "The hold in December was the result of a close 5-4 vote among the members of the rate-setting Monetary Policy Committee. […] A hefty 26% rise in domestic energy prices for millions of households in January is expected to push up the inflation rate further and perhaps bring another rate rise. An increase \"as soon as February is possible\", according to the Bank.",
+    "tag": "Energy bills +26%",
+    "verified": "page text",
+    "pieces": [
+     "The hold in December was the result of a close 5-4 vote among the members of the rate-setting Monetary Policy Committee.",
+     "A hefty 26% rise in domestic energy prices for millions of households in January is expected to push up the inflation rate further and perhaps bring another rate rise. An increase \"as soon as February is possible\", according to the Bank."
+    ],
+    "link": "https://www.bbc.co.uk/news/articles/c3dky111m40o#:~:text=The%20hold%20in%20December%20was%20the%20result,February%20is%20possible%22%2C%20according%20to%20the%20Bank."
+   },
    {
     "source": "BBC Business",
     "title": "UK inflation rate remains at 3.6% as cheaper fuel offsets higher food costs",
@@ -493,21 +524,6 @@
    },
    {
     "source": "BBC Business",
-    "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
-    "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o",
-    "date": "2026-12-11",
-    "quote": "Oil prices have fallen sharply to their lowest levels since August on hopes of a resolution to the Iran war, which has disrupted global energy supplies. […] The price of Brent crude sank 6% at one point on Friday to below $85 a barrel following a US congress vote to curb the conflict in the Middle East, and the toppling of Benjamin Netanyahu as Israel's prime minister. […] Despite the fall, oil still remains above the level of about $72 it stood at before the war began.",
-    "tag": "Oil lowest since August",
-    "verified": "page text",
-    "pieces": [
-     "Oil prices have fallen sharply to their lowest levels since August on hopes of a resolution to the Iran war, which has disrupted global energy supplies.",
-     "The price of Brent crude sank 6% at one point on Friday to below $85 a barrel following a US congress vote to curb the conflict in the Middle East, and the toppling of Benjamin Netanyahu as Israel's prime minister.",
-     "Despite the fall, oil still remains above the level of about $72 it stood at before the war began."
-    ],
-    "link": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o#:~:text=Oil%20prices%20have%20fallen%20sharply%20to%20their,it%20stood%20at%20before%20the%20war%20began."
-   },
-   {
-    "source": "BBC Business",
     "title": "OECD upgrades UK growth outlook but  says inflation risks remain",
     "url": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo",
     "date": "2026-12-04",
@@ -534,32 +550,19 @@
     "link": "https://niesr.ac.uk/blog/bank-england-monetary-policy-independence-still-fit-purpose#:~:text=Breakeven%20inflation%20averaged%203.4%20per%20cent%20between,3.2%20and%203.9%20per%20cent%20this%20year."
    },
    {
-    "source": "Resolution Foundation",
-    "title": "Ignore the rate rise, worry about the forecast",
-    "url": "https://www.resolutionfoundation.org/comment/ignore-the-rate-rise-worry-about-the-forecast/",
-    "date": "2026-11-06",
-    "quote": "The bigger story this week wasn’t the rate rise, it was the Bank’s new economic outlook. Inflation is now forecast to peak at 4.9 per cent next spring and not to get back to the 2 per cent target until the third quarter of 2028. That’s a full two years later than the Bank expected back in the halcyon days of February. […] And getting inflation down won’t come cheap. In the Bank’s forecast, it hikes interest rates to nearly 5 per cent (although it has been at pains to stress that this is not a guide to future policy). Higher rates mean that growth is now expected to average a feeble 1.1 per cent annual pace over the next two years. More inflation and less growth add up to a nasty outlook for pay. Private-sector earnings are forecast to fall by 0.5 per cent in real terms next year, meaning the average worker in 2027 is set to be paid £390 less in real terms than they were in 2025.",
-    "tag": "Target not until 2028",
-    "verified": "page text",
-    "pieces": [
-     "The bigger story this week wasn’t the rate rise, it was the Bank’s new economic outlook. Inflation is now forecast to peak at 4.9 per cent next spring and not to get back to the 2 per cent target until the third quarter of 2028. That’s a full two years later than the Bank expected back in the halcyon days of February.",
-     "And getting inflation down won’t come cheap. In the Bank’s forecast, it hikes interest rates to nearly 5 per cent (although it has been at pains to stress that this is not a guide to future policy). Higher rates mean that growth is now expected to average a feeble 1.1 per cent annual pace over the next two years. More inflation and less growth add up to a nasty outlook for pay. Private-sector earnings are forecast to fall by 0.5 per cent in real terms next year, meaning the average worker in 2027 is set to be paid £390 less in real terms than they were in 2025."
-    ],
-    "link": "https://www.resolutionfoundation.org/comment/ignore-the-rate-rise-worry-about-the-forecast/#:~:text=The%20bigger%20story%20this%20week%20wasn%E2%80%99t%20the,real%20terms%20than%20they%20were%20in%202025."
-   },
-   {
     "source": "BBC Business",
-    "title": "Interest rate vote on knife-edge ahead of decision",
+    "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
     "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o",
     "date": "2026-12-17",
-    "quote": "With inflation currently at 3.6% it is well below its peak of a few years ago, but remains above the central bank's 2% target, and is expected to increase further next year as energy bills rise. […] While the UK cannot control global energy prices, the Bank has raised rates previously in order to limit the knock-on effects of high energy prices resulting in inflation going up across the board.",
+    "quote": "While the UK cannot control global energy prices, the Bank raised rates in November for the first time in three years in an attempt to limit the knock-on effects of high energy prices leading inflation to rise across the board. […] Higher costs faced by businesses can lead to prices rising for a host of goods and staples for households. […] But Bailey said there continued to be \"limited evidence\" of any knock-on effects from the higher energy prices, though warned it was \"early days\".",
     "tag": null,
     "verified": "page text",
     "pieces": [
-     "With inflation currently at 3.6% it is well below its peak of a few years ago, but remains above the central bank's 2% target, and is expected to increase further next year as energy bills rise.",
-     "While the UK cannot control global energy prices, the Bank has raised rates previously in order to limit the knock-on effects of high energy prices resulting in inflation going up across the board."
+     "While the UK cannot control global energy prices, the Bank raised rates in November for the first time in three years in an attempt to limit the knock-on effects of high energy prices leading inflation to rise across the board.",
+     "Higher costs faced by businesses can lead to prices rising for a host of goods and staples for households.",
+     "But Bailey said there continued to be \"limited evidence\" of any knock-on effects from the higher energy prices, though warned it was \"early days\"."
     ],
-    "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o#:~:text=With%20inflation%20currently%20at%203.6%25%20it%20is,in%20inflation%20going%20up%20across%20the%20board."
+    "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o#:~:text=While%20the%20UK%20cannot%20control%20global%20energy,prices%2C%20though%20warned%20it%20was%20%22early%20days%22."
    }
   ],
   "gilt": [
@@ -661,6 +664,18 @@
   ],
   "brent": [
    {
+    "source": "CNBC Economy",
+    "title": "Oil prices surge 4% as Iran escalates attacks on Middle East tankers",
+    "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
+    "date": "2026-12-17",
+    "quote": "Oil prices surge 4% as Iran escalates attacks on Middle East tankers. At least five tankers have come under attack in the Persian Gulf and Strait of Hormuz over the past day, according to maritime security agencies.",
+    "tag": "Oil +4% on tanker attacks",
+    "verified": "publisher feed",
+    "headline": "Oil prices surge 4% as Iran escalates attacks on Middle East tankers",
+    "standfirst": "At least five tankers have come under attack in the Persian Gulf and Strait of Hormuz over the past day, according to maritime security agencies.",
+    "link": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html#:~:text=Oil%20prices%20surge%204%25%20as%20Iran%20escalates%20attacks%20on%20Middle%20East%20tankers"
+   },
+   {
     "source": "Oxford Economics",
     "title": "Commodity Key Themes 2027",
     "url": "https://www.oxfordeconomics.com/resource/commodity-key-themes-2027/",
@@ -739,18 +754,6 @@
      "Within weeks prices had risen from around $830 (£639) a tonne to more than $1,800. The first major casualty was the US ultra-low-cost carrier Spirit Airlines."
     ],
     "link": "https://www.bbc.co.uk/news/articles/cklyew7pg22go#:~:text=The%20catalyst%20for%20Norse%20Atlantic%27s%20failure%20was,was%20the%20US%20ultra%2Dlow%2Dcost%20carrier%20Spirit%20Airlines."
-   },
-   {
-    "source": "CNBC Economy",
-    "title": "Brian Sullivan: Why oil could fall to $60 a barrel next year",
-    "url": "https://www.cnbc.com/2026/12/04/brian-sullivan-why-oil-could-fall-to-60-a-barrel-next-year.html",
-    "date": "2026-12-04",
-    "quote": "Brian Sullivan: Why oil could fall to $60 a barrel next year. Between record U.S. production, a South American energy renewal, OPEC boosting output, and now non-OPEC member UAE raising volumes, 2027 is a year that could bring a lot of oil to market.",
-    "tag": "Forecast $60 in 2027",
-    "verified": "publisher feed",
-    "headline": "Brian Sullivan: Why oil could fall to $60 a barrel next year",
-    "standfirst": "Between record U.S. production, a South American energy renewal, OPEC boosting output, and now non-OPEC member UAE raising volumes, 2027 is a year that could bring a lot of oil to market.",
-    "link": "https://www.cnbc.com/2026/12/04/brian-sullivan-why-oil-could-fall-to-60-a-barrel-next-year.html#:~:text=Brian%20Sullivan%3A%20Why%20oil%20could%20fall%20to%20%2460%20a%20barrel%20next%20year"
    }
   ],
   "gas": [
@@ -822,6 +825,18 @@
   "gulf": [
    {
     "source": "CNBC Economy",
+    "title": "Oil prices surge 4% as Iran escalates attacks on Middle East tankers",
+    "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
+    "date": "2026-12-17",
+    "quote": "Oil prices surge 4% as Iran escalates attacks on Middle East tankers. At least five tankers have come under attack in the Persian Gulf and Strait of Hormuz over the past day, according to maritime security agencies.",
+    "tag": "Five tankers attacked",
+    "verified": "publisher feed",
+    "headline": "Oil prices surge 4% as Iran escalates attacks on Middle East tankers",
+    "standfirst": "At least five tankers have come under attack in the Persian Gulf and Strait of Hormuz over the past day, according to maritime security agencies.",
+    "link": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html#:~:text=Oil%20prices%20surge%204%25%20as%20Iran%20escalates%20attacks%20on%20Middle%20East%20tankers"
+   },
+   {
+    "source": "CNBC Economy",
     "title": "'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran",
     "url": "https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html",
     "date": "2026-12-14",
@@ -885,18 +900,6 @@
     "link": "https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html#:~:text=Houthi%20strike%20on%20Riyadh%20tower%20injures%2013%20as%20U.S.%20doubles%20down%20on%20Iran%20oil%20sanctions"
    },
    {
-    "source": "CNBC Economy",
-    "title": "LNG tanker attacked in Hormuz as Vance says U.S. not eyeing ‘major combat operations’ against Iran",
-    "url": "https://www.cnbc.com/2026/12/08/trump-iran-war-hormuz-oil.html",
-    "date": "2026-12-08",
-    "headline": "LNG tanker attacked in Hormuz as Vance says U.S. not eyeing ‘major combat operations’ against Iran",
-    "standfirst": "Any escalation of military action in the Strait of Hormuz would lead to a decline in oil flows and put pressure on rates while boosting risk premia on vessels.",
-    "tag": "LNG tanker attacked",
-    "verified": "publisher feed",
-    "quote": "LNG tanker attacked in Hormuz as Vance says U.S. not eyeing ‘major combat operations’ against Iran. Any escalation of military action in the Strait of Hormuz would lead to a decline in oil flows and put pressure on rates while boosting risk premia on vessels.",
-    "link": "https://www.cnbc.com/2026/12/08/trump-iran-war-hormuz-oil.html#:~:text=LNG%20tanker%20attacked%20in%20Hormuz%20as%20Vance%20says%20U.S.%20not%20eyeing%20%E2%80%98major%20combat%20operations%E2%80%99%20against%20Iran"
-   },
-   {
     "source": "Oxford Economics",
     "title": "MENA Key Themes 2027",
     "url": "https://www.oxfordeconomics.com/resource/mena-key-themes-2027/",
@@ -914,15 +917,44 @@
   "ecb": [
    {
     "source": "CNBC Economy",
-    "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
-    "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
+    "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
+    "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
     "date": "2026-12-17",
-    "quote": "Europe’s major central banks poised to follow the Fed with year-end rate hikes. Markets expect quarter-point hikes from the Bank of England and ECB on Thursday, taking their key rates to 4.25% and 2.75%, respectively.",
-    "tag": "Hike to 2.75% expected",
+    "quote": "European Central Bank follows Fed with rate hike after surprise UK hold. In new staff macroeconomic projections, the ECB forecast inflation would average 3.1% in 2026 and 2027, not returning to its 2% target until 2029.",
+    "tag": "Target not until 2029",
     "verified": "publisher feed",
-    "headline": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
-    "standfirst": "Markets expect quarter-point hikes from the Bank of England and ECB on Thursday, taking their key rates to 4.25% and 2.75%, respectively.",
-    "link": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html#:~:text=Europe%E2%80%99s%20major%20central%20banks%20poised%20to%20follow%20the%20Fed%20with%20year%2Dend%20rate%20hikes"
+    "headline": "European Central Bank follows Fed with rate hike after surprise UK hold",
+    "standfirst": "In new staff macroeconomic projections, the ECB forecast inflation would average 3.1% in 2026 and 2027, not returning to its 2% target until 2029.",
+    "link": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html#:~:text=European%20Central%20Bank%20follows%20Fed%20with%20rate%20hike%20after%20surprise%20UK%20hold"
+   },
+   {
+    "source": "BBC Business",
+    "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
+    "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o",
+    "date": "2026-12-17",
+    "quote": "The Bank of England decision to hold rates sets it apart from other central banks and in response, sterling fell against the dollar and euro. […] The European Central Bank raised rates to 2.75% on Thursday and, last week, the Federal Reserve increased US interest rates to 4%-4.25%.",
+    "tag": "Hike to 2.75%",
+    "verified": "page text",
+    "pieces": [
+     "The Bank of England decision to hold rates sets it apart from other central banks and in response, sterling fell against the dollar and euro.",
+     "The European Central Bank raised rates to 2.75% on Thursday and, last week, the Federal Reserve increased US interest rates to 4%-4.25%."
+    ],
+    "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o#:~:text=The%20Bank%20of%20England%20decision%20to%20hold,Reserve%20increased%20US%20interest%20rates%20to%204%25%2D4.25%25."
+   },
+   {
+    "source": "BBC Business",
+    "title": "What's happening to UK interest rates and what does it mean for mortgages?",
+    "url": "https://www.bbc.co.uk/news/articles/c3dky111m40o",
+    "date": "2026-12-17",
+    "quote": "In June 2024, the European Central Bank (ECB) started cutting the main interest rate for the eurozone from an all-time high of 4%, falling to 2% in June 2025. […] However, in June 2026, the ECB raised rates to 2.25% as it reacted to the Iran war, before raising them again to 2.5% in September, and then again to 2.75% in December. […] The bank said that the energy shock linked to the war in the Middle East \"has proved more persistent over recent months\" and would lead to \"stronger inflationary measures\" in the near term.",
+    "tag": "Energy shock more persistent",
+    "verified": "page text",
+    "pieces": [
+     "In June 2024, the European Central Bank (ECB) started cutting the main interest rate for the eurozone from an all-time high of 4%, falling to 2% in June 2025.",
+     "However, in June 2026, the ECB raised rates to 2.25% as it reacted to the Iran war, before raising them again to 2.5% in September, and then again to 2.75% in December.",
+     "The bank said that the energy shock linked to the war in the Middle East \"has proved more persistent over recent months\" and would lead to \"stronger inflationary measures\" in the near term."
+    ],
+    "link": "https://www.bbc.co.uk/news/articles/c3dky111m40o#:~:text=In%20June%202024%2C%20the%20European%20Central%20Bank,%22stronger%20inflationary%20measures%22%20in%20the%20near%20term."
    },
    {
     "source": "Bruegel",
@@ -985,12 +1017,12 @@
     "title": "US PCE nowcast – Broad inflation pressures strengthen case for January rate hike",
     "url": "https://www.oxfordeconomics.com/resource/us-pce-nowcast-broad-inflation-pressures-strengthen-case-for-january-rate-hike/",
     "date": "2026-12-16",
-    "quote": "Broad strength in core inflation will encourage the Federal Reserve to hike interest rates by 25bps at the January and March Federal Open Market Committee meetings. […] Our nowcast is for headline PCE inflation to ease to 3.7% y/y in November from 3.8% y/y in October, but there will be no relief in core inflation. The three supply-side shocks that drove inflation higher in 2026 will subside next year. We expect headline PCE to average 2.8% and core PCE to average 2.7% in 2027.",
+    "quote": "Broad strength in core inflation will encourage the Federal Reserve to hike interest rates by 25bps at the January and March Federal Open Market Committee meetings. […] Our nowcast is for headline Personal Consumption Expenditures (PCE) inflation to ease to 3.7% y/y in November from 3.8% y/y in October, but there will be no relief in core inflation. The three supply-side shocks that drove inflation higher in 2026 will subside next year. We expect headline PCE to average 2.8% and core PCE to average 2.7% in 2027.",
     "tag": "Hikes in January and March",
     "verified": "page text",
     "pieces": [
      "Broad strength in core inflation will encourage the Federal Reserve to hike interest rates by 25bps at the January and March Federal Open Market Committee meetings.",
-     "Our nowcast is for headline PCE inflation to ease to 3.7% y/y in November from 3.8% y/y in October, but there will be no relief in core inflation. The three supply-side shocks that drove inflation higher in 2026 will subside next year. We expect headline PCE to average 2.8% and core PCE to average 2.7% in 2027."
+     "Our nowcast is for headline Personal Consumption Expenditures (PCE) inflation to ease to 3.7% y/y in November from 3.8% y/y in October, but there will be no relief in core inflation. The three supply-side shocks that drove inflation higher in 2026 will subside next year. We expect headline PCE to average 2.8% and core PCE to average 2.7% in 2027."
     ],
     "link": "https://www.oxfordeconomics.com/resource/us-pce-nowcast-broad-inflation-pressures-strengthen-case-for-january-rate-hike/#:~:text=Broad%20strength%20in%20core%20inflation%20will%20encourage,core%20PCE%20to%20average%202.7%25%20in%202027."
    },
@@ -1440,6 +1472,19 @@
   ],
   "tariff": [
    {
+    "source": "Bruegel",
+    "title": "A stuttering summit: the G20 in a fractured world",
+    "url": "https://www.bruegel.org/first-glance/stuttering-summit-g20-fractured-world",
+    "date": "2026-12-18",
+    "quote": "The truce paused higher US tariffs and Chinese export controls on rare earths, but is due to expire on 10 January – though the two sides are negotiating an extension. Since Busan, the arrangement has been rolled over in short increments, leaving the US with the ability to tighten chip access and China the ability to tighten rare-earth flows at short notice. Such a situation is good neither for companies nor markets. Companies cannot plan capital expenditure without some form of stable outlook, and their supply chains must pay an uncertainty premium.",
+    "tag": "Truce expires 10 Jan",
+    "verified": "page text",
+    "pieces": [
+     "The truce paused higher US tariffs and Chinese export controls on rare earths, but is due to expire on 10 January – though the two sides are negotiating an extension. Since Busan, the arrangement has been rolled over in short increments, leaving the US with the ability to tighten chip access and China the ability to tighten rare-earth flows at short notice. Such a situation is good neither for companies nor markets. Companies cannot plan capital expenditure without some form of stable outlook, and their supply chains must pay an uncertainty premium."
+    ],
+    "link": "https://www.bruegel.org/first-glance/stuttering-summit-g20-fractured-world#:~:text=The%20truce%20paused%20higher%20US%20tariffs%20and,supply%20chains%20must%20pay%20an%20uncertainty%20premium."
+   },
+   {
     "source": "BBC Business",
     "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
     "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do",
@@ -1498,19 +1543,6 @@
      "This finding also has implications for the pass-through of tariffs to producer prices, the prices that domestic firms charge for their output. Tariffs can raise producer prices in two ways. One, producers increase the prices of their outputs (think domestic auto manufacturers) when they are shieled from foreign competition. Or, tariffs increase the prices of inputs for import-using firms (those same auto manufacturers when they buy steel and rubber), leading them to increase the prices of their outputs (cars). For this latter channel, which is the larger of the two, the authors find that while about 93 percent of the Section 232 tariffs passed through to producer prices, only about 40 percent of the IEEPA tariffs passed through to producer prices."
     ],
     "link": "https://taxfoundation.org/blog/tariff-pass-through-producer-prices-ieepa/#:~:text=Given%20the%20uncertainty%2C%20it%20is%20plausible%20that,IEEPA%20tariffs%20passed%20through%20to%20producer%20prices."
-   },
-   {
-    "source": "Tax Foundation",
-    "title": "Trump’s Newly Proposed Section 301 Tariffs Would Cost Households $130 in 2027",
-    "url": "https://taxfoundation.org/blog/trump-301-tariffs-cost-us-households-130-2027/",
-    "date": "2026-12-01",
-    "quote": "On November 25, the United States Trade Representative (USTR) recommended increasing tariffs on 14 economies as part of its Section 301 investigations into “structural excess capacity.” The process first requires a public comment period, but we estimate that if the proposed tariffs are ultimately imposed, they would increase costs for US households by $130 in 2027. This would increase the estimated 2027 household impact of President Trump’s second term tariffs to nearly $1,100.",
-    "tag": "$130 per household",
-    "verified": "page text",
-    "pieces": [
-     "On November 25, the United States Trade Representative (USTR) recommended increasing tariffs on 14 economies as part of its Section 301 investigations into “structural excess capacity.” The process first requires a public comment period, but we estimate that if the proposed tariffs are ultimately imposed, they would increase costs for US households by $130 in 2027. This would increase the estimated 2027 household impact of President Trump’s second term tariffs to nearly $1,100."
-    ],
-    "link": "https://taxfoundation.org/blog/trump-301-tariffs-cost-us-households-130-2027/#:~:text=On%20November%2025%2C%20the%20United%20States%20Trade,Trump%E2%80%99s%20second%20term%20tariffs%20to%20nearly%20%241%2C100."
    },
    {
     "source": "BBC Business",
